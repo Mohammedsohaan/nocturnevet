@@ -1,0 +1,260 @@
+[
+  {
+    "card_id": "cat_urinary_blockage_01",
+    "title": "Male Cat Urinary Obstruction (Blocked Bladder)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "A complete urinary blockage—most common in male cats—prevents urine from leaving the bladder and causes fatal toxin and potassium buildup within 24 to 48 hours. It is always a true emergency.",
+    "safe_steps_tonight": [
+      "Transport your cat gently in a secure carrier to a 24/7 emergency veterinarian right now.",
+      "Call the clinic en route so they can prepare immediately.",
+      "Note the last time you saw a normal-sized urine clump in the litter box."
+    ],
+    "do_not_do": [
+      "Do NOT press, squeeze, or massage your cat's belly or bladder.",
+      "Do NOT wait until morning to see if urine passes.",
+      "Do NOT give human painkillers or unprescribed diuretics."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated empty trips to the litter box or dry litter box",
+      "Straining, squatting with nothing coming out, or crying in the box",
+      "Lethargy, vomiting, or hiding after straining"
+    ],
+    "keywords": ["urinary blockage", "blocked bladder", "urinary obstruction", "not peeing", "cant pee", "no urine", "dry litter box", "straining", "susu", "peshab", "susu nahi aa raha", "male cat", "tomcat"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_respiratory_01",
+    "title": "Respiratory Distress (Open-Mouth Breathing, Pale or Blue Gums)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Unlike dogs, resting cats do not normally breathe with their mouths open. Open-mouth breathing, heavy belly effort, extended neck posture, or pale/blue/white gums indicate critical oxygen distress.",
+    "safe_steps_tonight": [
+      "Place your cat gently into a well-ventilated carrier and go straight to a 24/7 emergency vet.",
+      "Minimize noise, handling, and stress during the trip; stress rapidly worsens breathing distress.",
+      "Call ahead so oxygen support can be ready on arrival."
+    ],
+    "do_not_do": [
+      "Do NOT force food, water, or medicine into your cat's mouth.",
+      "Do NOT hold your cat on its back or restrain it tightly.",
+      "Do NOT wait at home hoping breathing slows down."
+    ],
+    "red_flags_to_escalate": [
+      "Open-mouth breathing or panting like a dog",
+      "Abdominal/belly breathing or gasping",
+      "Blue, purple, white, or very pale gums"
+    ],
+    "keywords": ["open-mouth breathing", "open mouth breathing", "panting", "belly breathing", "gasping", "blue gums", "pale gums", "white gums", "not breathing", "saans", "saans phool rahi", "dyspnea"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/breathing-difficulties-in-cats/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_saddle_thrombus_01",
+    "title": "Sudden Hind-Leg Paralysis / Saddle Thrombus (ATE)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Aortic thromboembolism (saddle thrombus) occurs when a blood clot blocks circulation to a cat's back legs, causing sudden paralysis, severe pain, and cool or pale rear paw pads.",
+    "safe_steps_tonight": [
+      "Lay your cat carefully on a flat towel inside a carrier without twisting the back or legs.",
+      "Go immediately to a 24/7 emergency vet for urgent pain relief and stabilization.",
+      "Record the exact time the sudden paralysis or crying began."
+    ],
+    "do_not_do": [
+      "Do NOT pull, stretch, or vigorously rub the paralyzed legs.",
+      "Do NOT give aspirin, paracetamol, or any human pain medicine.",
+      "Do NOT wait until morning."
+    ],
+    "red_flags_to_escalate": [
+      "Sudden inability to walk or stand on hind legs",
+      "Dragging back legs with loud crying or distress",
+      "Cold or bluish hind paw pads"
+    ],
+    "keywords": ["saddle thrombus", "hind leg paralysis", "back legs paralyzed", "dragging back legs", "cold paws", "cold back paws", "unable to walk", "cannot stand", "blood clot", "ate"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_seizure_01",
+    "title": "Active Seizures / Fits (Daura, Mirgi)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Seizures in cats can stem from toxins, low blood sugar, head trauma, or underlying brain/organ disease. Prolonged or repeated seizures require immediate emergency care.",
+    "safe_steps_tonight": [
+      "Move hard objects, stairs, and sharp edges away from your cat without holding the cat down.",
+      "Time the seizure duration and take a short video on your phone if safe to show the vet.",
+      "Once the episode eases, place your cat in a padded carrier and travel to a 24/7 emergency vet."
+    ],
+    "do_not_do": [
+      "Do NOT put fingers, spoons, or towels inside a seizing cat's mouth.",
+      "Do NOT pour water on the face or shake the cat awake.",
+      "Do NOT restrain the legs during active convulsions."
+    ],
+    "red_flags_to_escalate": [
+      "Any seizure lasting more than 2 to 3 minutes",
+      "Back-to-back cluster seizures",
+      "Suspected toxin exposure or failure to wake normally afterward"
+    ],
+    "keywords": ["seizure", "seizures", "seizing", "fits", "convulsions", "daura", "mirgi", "daura pad raha", "twitching violently", "neurological"],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/cat-owners/brain-spinal-cord-and-nerve-disorders-of-cats/seizures-in-cats",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_collapse_01",
+    "title": "Sudden Collapse or Unresponsiveness",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Sudden collapse, inability to lift the head, or failure to respond to touch or voice signals a life-threatening heart, breathing, shock, bleeding, or metabolic crisis.",
+    "safe_steps_tonight": [
+      "Keep your cat flat and supported on a firm towel or blanket during immediate transport to a 24/7 ER.",
+      "Check gently whether the chest is rising and falling and keep the neck straight.",
+      "Call the emergency clinic while leaving so triage staff meet you at the door."
+    ],
+    "do_not_do": [
+      "Do NOT attempt to force water, sugar syrup, or pills into an unresponsive cat's mouth.",
+      "Do NOT wait to see if your cat recovers on its own."
+    ],
+    "red_flags_to_escalate": [
+      "Unresponsive to voice or gentle touch",
+      "Pale, white, or blue gums",
+      "Weak or absent breathing"
+    ],
+    "keywords": ["collapse", "collapsed", "unresponsive", "unconscious", "not waking up", "not moving", "limp cat", "fainted", "shock"],
+    "source_org": "AAHA",
+    "source_url": "https://www.aaha.org/resources/emergency-care/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_bleeding_01",
+    "title": "Severe or Uncontrolled Bleeding",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Heavy, continuous, or spurting blood loss can rapidly cause shock in a small cat. Immediate direct pressure and emergency veterinary care are essential.",
+    "safe_steps_tonight": [
+      "Press clean gauze or a folded dry cloth firmly and steadily directly over the bleeding site.",
+      "If blood soaks through, place a fresh pad directly on top without lifting the first one.",
+      "Go straight to a 24/7 emergency vet while keeping pressure steady."
+    ],
+    "do_not_do": [
+      "Do NOT repeatedly lift the cloth to check if bleeding stopped.",
+      "Do NOT apply turmeric, chili powder, antiseptics, or human ointments into deep bleeding wounds.",
+      "Do NOT tie tight tourniquets unless specifically directed by a veterinarian."
+    ],
+    "red_flags_to_escalate": [
+      "Bleeding that does not slow after 5 minutes of steady pressure",
+      "Spurting bright red blood or large floor puddles",
+      "Pale gums, cold ears, or weakness"
+    ],
+    "keywords": ["bleeding", "severe bleeding", "heavy bleeding", "uncontrolled bleeding", "blood", "blooood", "khoon", "wound", "gushing blood", "hemorrhage"],
+    "source_org": "AAHA",
+    "source_url": "https://www.aaha.org/resources/emergency-care/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_heatstroke_01",
+    "title": "Heatstroke / Severe Overheating",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Cats trapped in hot balconies, cars, or unventilated rooms can quickly overheat. Heatstroke causes dangerous organ swelling, clotting issues, and respiratory collapse.",
+    "safe_steps_tonight": [
+      "Move your cat immediately to a cool, air-conditioned or shaded area with airflow.",
+      "Dampen paw pads, ears, and belly gently with cool (not ice-cold) wet towels while preparing to leave for the ER.",
+      "Travel to a 24/7 emergency veterinarian even if your cat seems to perk up."
+    ],
+    "do_not_do": [
+      "Do NOT dunk your cat into ice water or pack ice directly on the body.",
+      "Do NOT cover your cat with heavy wet towels that trap heat.",
+      "Do NOT force water into the mouth of a panting or drowsy cat."
+    ],
+    "red_flags_to_escalate": [
+      "Heavy panting, brick-red gums, or excessive drooling",
+      "Vomiting, stumbling, or collapse in warm conditions",
+      "Seizures or unresponsiveness"
+    ],
+    "keywords": ["heatstroke", "heat stroke", "overheating", "hot balcony", "hot car", "panting", "garmi", "hyperthermia"],
+    "source_org": "Cats Protection",
+    "source_url": "https://www.cats.org.uk/help-and-advice/health/heatstroke",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_dystocia_01",
+    "title": "Stalled Labor / Dystocia in Pregnant Cat",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Active straining with no kitten delivered for over 30 to 60 minutes, a visible stuck kitten, or heavy bleeding during labor threatens the life of both the mother cat and her kittens.",
+    "safe_steps_tonight": [
+      "Place the mother cat (and any already-born kittens in a warm separate towel) in a quiet carrier and go to a 24/7 emergency vet.",
+      "Record when active contractions started and how many kittens have already been born.",
+      "Keep the travel area dim and calm."
+    ],
+    "do_not_do": [
+      "Do NOT pull or yank a stuck kitten out yourself.",
+      "Do NOT give any human labor or pain medications."
+    ],
+    "red_flags_to_escalate": [
+      "Strong straining for 30+ minutes with no kitten born",
+      "Kitten visibly stuck in the birth canal",
+      "Heavy bleeding, foul-smelling discharge, or exhausted/feverish mother"
+    ],
+    "keywords": ["dystocia", "stalled labor", "kitten stuck", "stuck kitten", "pregnant cat", "labor", "delivery", "birth"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/kitties-birthing-and-problems/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_neonatal_01",
+    "title": "Cold, Limp, or Fading Neonatal Kitten",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Newborn kittens cannot regulate body temperature well and can decline rapidly from chilling, low blood sugar, or dehydration. A cold, limp kitten needs urgent veterinary stabilization.",
+    "safe_steps_tonight": [
+      "Begin gentle, gradual warming immediately by wrapping a warm (never hot) water bottle inside a thick towel next to the kitten, or skin-to-skin inside a cloth.",
+      "Travel promptly to a 24/7 emergency vet while maintaining gentle warmth.",
+      "Keep the kitten's head level and airway clear."
+    ],
+    "do_not_do": [
+      "Do NOT feed milk, formula, or water to a cold or limp kitten (severe aspiration risk).",
+      "Do NOT apply direct high heat, hair dryers, or un-wrapped hot bottles to thin kitten skin.",
+      "Do NOT give cow's milk or human baby formula."
+    ],
+    "red_flags_to_escalate": [
+      "Feels cool to the touch or floppy/limp",
+      "Weak crying or refusal to latch/nurse",
+      "Pale gums, gasping, or separation from mother"
+    ],
+    "keywords": ["cold kitten", "limp kitten", "newborn kitten", "neonatal kitten", "fading kitten", "baby kitten", "not nursing", "hypothermia"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_trauma_fall_01",
+    "title": "High-Rise Fall or Major Blunt Trauma",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Falls from balconies or windows (high-rise syndrome) and vehicle/bite injuries frequently cause hidden lung bruising, ruptured bladders, or internal bleeding even if a cat initially stands up.",
+    "safe_steps_tonight": [
+      "Keep your cat warm, quiet, and gently supported flat inside a carrier.",
+      "Go to a 24/7 emergency vet promptly for a full internal exam and imaging check.",
+      "Note the approximate fall height and surface landed on."
+    ],
+    "do_not_do": [
+      "Do NOT assume your cat is fine just because there are no obvious external cuts.",
+      "Do NOT give human painkillers.",
+      "Do NOT pick up a painful injured cat tightly around the chest or belly."
+    ],
+    "red_flags_to_escalate": [
+      "Any fall from an upper balcony or window",
+      "Rapid or shallow breathing, pale gums, or blood in mouth/nose",
+      "Limping, facial injury, or inability to walk"
+    ],
+    "keywords": ["high rise", "fell from balcony", "balcony fall", "hit by car", "dog bite", "trauma", "blunt injury", "accident"],
+    "source_org": "ASPCA",
+    "source_url": "https://www.aspca.org/pet-care/cat-care/high-rise-syndrome",
+    "last_verified_date": "2026-12-28"
+  }
+]

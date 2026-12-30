@@ -1,0 +1,311 @@
+[
+  {
+    "card_id": "cat_lily_01",
+    "title": "True Lily Exposure (Acute Kidney Failure Risk)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "All parts of true lilies (Lilium and Hemerocallis species), including petals, leaves, stems, pollen, and vase water, can trigger severe acute kidney failure in cats even in tiny exposures.",
+    "safe_steps_tonight": [
+      "Head straight to a 24/7 emergency veterinarian; early decontamination and IV fluid support are time-critical.",
+      "Bag or photograph the flower and stem so the vet can confirm the exact plant species.",
+      "If yellow or orange pollen is visible on the coat, wipe gently with a damp cloth on the way out without delaying departure."
+    ],
+    "do_not_do": [
+      "Do NOT wait for vomiting, lethargy, or loss of appetite before going to the ER.",
+      "Do NOT allow your cat to groom pollen off fur or paws.",
+      "Do NOT induce vomiting at home unless instructed directly by a vet."
+    ],
+    "red_flags_to_escalate": [
+      "Any nibble on a petal, leaf, or stem",
+      "Licking pollen off whiskers or coat",
+      "Drinking any amount of lily vase water"
+    ],
+    "keywords": ["lily", "lilies", "lilly", "lilium", "hemerocallis", "daylily", "easter lily", "asiatic lily", "tiger lily", "pollen", "vase water", "bouquet", "kidney"],
+    "source_org": "ASPCA Animal Poison Control",
+    "source_url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/easter-lily",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_paracetamol_01",
+    "title": "Paracetamol / Acetaminophen Exposure (Dolo 650, Crocin, Calpol)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Cats lack the liver enzymes needed to safely break down paracetamol (acetaminophen). Even a small fraction of a tablet or pediatric syrup (such as Dolo 650, Crocin, or Calpol) can cause fatal red blood cell and liver damage.",
+    "safe_steps_tonight": [
+      "Go to a 24/7 emergency veterinarian immediately.",
+      "Photograph and bring the exact blister strip, bottle, or box (verify exact label strength physically).",
+      "Write down the approximate time given or swallowed and how much was missing."
+    ],
+    "do_not_do": [
+      "NEVER give paracetamol, Dolo 650, Crocin, or Calpol to a cat for fever or pain.",
+      "Do NOT wait for brown gums, facial swelling, or drooling before seeking care.",
+      "Do NOT induce vomiting at home without direct veterinary guidance."
+    ],
+    "red_flags_to_escalate": [
+      "Any confirmed swallowing or licking of paracetamol tablet or syrup",
+      "Brown, muddy, or pale gums",
+      "Swelling of the face or paws, rapid breathing, or collapse"
+    ],
+    "keywords": ["paracetamol", "acetaminophen", "dolo", "dolo 650", "dolo650", "crocin", "calpol", "paracetmol", "fever tablet", "bukhar", "dawa", "human painkiller"],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/toxicities-from-human-drugs/acetaminophen-toxicosis-in-animals",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_nsaid_01",
+    "title": "Human NSAIDs Exposure (Ibuprofen, Brufen, Combiflam, Aspirin, Disprin)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Human anti-inflammatory painkillers including ibuprofen (Brufen, Combiflam), naproxen, and aspirin (Disprin) can cause stomach ulcers, acute kidney failure, and bleeding in cats. Combiflam products also combine paracetamol and ibuprofen (verify physical strip label).",
+    "safe_steps_tonight": [
+      "Seek 24/7 emergency veterinary evaluation immediately.",
+      "Bring the exact tablet strip or a clear photo of both sides of the packaging.",
+      "Record the time of ingestion and the cat's approximate weight."
+    ],
+    "do_not_do": [
+      "NEVER give human painkillers, Brufen, Combiflam, Disprin, or aspirin to a cat.",
+      "Do NOT split tablets to guess a cat-sized dose.",
+      "Do NOT attempt home charcoal or salt-water vomiting remedies."
+    ],
+    "red_flags_to_escalate": [
+      "Any ingested tablet piece or dissolved liquid",
+      "Vomiting, dark tarry stool, or abdominal pain",
+      "Weakness, pale gums, or reduced urination"
+    ],
+    "keywords": ["ibuprofen", "brufen", "combiflam", "combflam", "combiflam plus", "aspirin", "disprin", "naproxen", "nsaid", "painkiller", "limping", "dard"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_permethrin_01",
+    "title": "Permethrin & Dog Flea/Tick Spot-On Applied to a Cat",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Concentrated permethrin products formulated for dogs are highly toxic to cats and can cause severe muscle tremors, seizures, and death within hours. Never apply dog flea or tick drops to a cat or kitten.",
+    "safe_steps_tonight": [
+      "Go to a 24/7 emergency veterinarian immediately and call ahead.",
+      "Bring the exact pipette, packet, or box so the vet can read the active concentration.",
+      "If drops are visibly wet on the coat and transport allows a brief rinse, wash gently with plain mild dish soap and lukewarm water, then wrap in a dry towel."
+    ],
+    "do_not_do": [
+      "Do NOT induce vomiting (hydrocarbon solvent aspiration risk).",
+      "Do NOT use insecticidal shampoo or dog medicated washes.",
+      "Do NOT wait for ear twitching, drooling, or tremors to begin."
+    ],
+    "red_flags_to_escalate": [
+      "Any application or licking of dog spot-on drops",
+      "Ear twitching, shivering, or uncoordinated walking",
+      "Drooling, high body temperature, or seizures"
+    ],
+    "keywords": ["permethrin", "dog flea drops", "dog tick drops", "dog spot-on", "dog spot on", "dog flea treatment", "dog tick medicine", "spot-on", "tremors", "pissu", "chichad"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/permethrin-poisoning/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_pyrethroid_01",
+    "title": "Household Pyrethroid Repellents & Sprays (All Out, Good Knight, Mortein, Hit, Baygon)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Mosquito coils, plug-in liquidators, and aerosol insect sprays often contain synthetic pyrethroids and hydrocarbon solvents. Cats are uniquely sensitive to both oral ingestion and concentrated inhalation in poorly ventilated rooms.",
+    "safe_steps_tonight": [
+      "Move your cat immediately to fresh, well-ventilated air away from the repellent or spray.",
+      "Go to a 24/7 emergency vet if your cat licked refill liquid, walked through wet spray, or shows symptoms.",
+      "Photograph the refill bottle, coil box, or spray can label for the veterinarian."
+    ],
+    "do_not_do": [
+      "Do NOT induce vomiting (hydrocarbon solvent aspiration risk).",
+      "Do NOT use insecticidal shampoo on exposed fur.",
+      "Do NOT run plug-in liquidators or coils in a closed room with a cat."
+    ],
+    "red_flags_to_escalate": [
+      "Licking refill liquid or wet aerosol residue",
+      "Excessive drooling, squinting, or pawing at the face",
+      "Muscle tremors, wobbliness, or labored breathing"
+    ],
+    "keywords": ["all out", "allout", "good knight", "goodknight", "mortein", "hit", "hit spray", "kala hit", "lal hit", "baygon", "mosquito coil", "mosquito liquidator", "refill", "pyrethroid", "insecticide"],
+    "source_org": "ASPCA Animal Poison Control",
+    "source_url": "https://www.aspca.org/pet-care/animal-poison-control",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_allium_01",
+    "title": "Onion, Garlic & Chives Exposure (Pyaz, Lahsun)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Allium vegetables—including onion, garlic, chives, shallots, and leeks—damage cat red blood cells whether raw, cooked, fried, or powdered in curries and gravies. Cats are more sensitive than dogs.",
+    "safe_steps_tonight": [
+      "Contact or visit an emergency veterinarian promptly, especially if more than a tiny lick was eaten.",
+      "Note what dish was eaten, estimate the amount of onion or garlic, and record the time.",
+      "Take a photo of the ingredient list if packaged food or broth was involved."
+    ],
+    "do_not_do": [
+      "Do NOT assume cooked onion, dal tadka, or garlic powder is safe for cats.",
+      "Do NOT induce vomiting at home without direct vet instruction.",
+      "Do NOT ignore delayed weakness over the next 24 to 72 hours."
+    ],
+    "red_flags_to_escalate": [
+      "Pale or yellowish gums",
+      "Dark orange or reddish urine",
+      "Sudden weakness, lethargy, or rapid breathing"
+    ],
+    "keywords": ["onion", "onions", "garlic", "chives", "shallot", "scallion", "leek", "pyaz", "pyaaz", "lahsun", "lehsun", "dal tadka", "gravy", "broth", "allium"],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-toxicosis-in-animals",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_rodenticide_01",
+    "title": "Rat Poison / Rodenticide Exposure (Chuha Maarne Ki Dawa)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Rat and mouse poisons use different active chemicals (anticoagulants, bromethalin, or zinc phosphide) that can cause fatal internal bleeding, brain swelling, or organ failure. Symptoms may be delayed for days.",
+    "safe_steps_tonight": [
+      "Go to a 24/7 emergency vet immediately; early care depends heavily on identifying the exact active ingredient.",
+      "Bring the bait box, sachet, or a sharp photo of the chemical composition label (use gloves).",
+      "Note whether the cat ate the bait directly or caught a poisoned rodent."
+    ],
+    "do_not_do": [
+      "Do NOT wait for bleeding or stumbling before going to the vet.",
+      "Do NOT handle zinc phosphide powder or bait without protecting yourself and keeping the room ventilated.",
+      "Do NOT induce vomiting unless explicitly told to by a veterinarian."
+    ],
+    "red_flags_to_escalate": [
+      "Suspected or confirmed ingestion of any bait or cake",
+      "Weakness, pale gums, bruising, or unexplained bleeding",
+      "Tremors, wobbliness, or garlic-like odor on breath"
+    ],
+    "keywords": ["rat poison", "mouse poison", "rodenticide", "chuha maarne ki dawa", "chuha dawa", "ratol", "bromadiolone", "zinc phosphide", "bait", "poison"],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/rodenticide-poisoning/overview-of-rodenticide-poisoning",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_antifreeze_01",
+    "title": "Antifreeze / Ethylene Glycol Coolant Exposure",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Ethylene glycol found in radiator coolant and antifreeze causes rapid, irreversible kidney failure in cats. Even a few drops licked off a garage floor or paws is a critical emergency.",
+    "safe_steps_tonight": [
+      "Go to a 24/7 emergency veterinarian immediately; treatment works best within the first few hours.",
+      "Prevent your cat from licking paws or fur that contacted the puddle.",
+      "Bring a photo of the coolant bottle label if known."
+    ],
+    "do_not_do": [
+      "Do NOT wait for staggering, vomiting, or excess thirst.",
+      "Do NOT allow your cat to groom contaminated fur.",
+      "Do NOT offer home alcohol or folk remedies."
+    ],
+    "red_flags_to_escalate": [
+      "Any lick of radiator coolant or garage puddle",
+      "Wobbly walking resembling intoxication",
+      "Vomiting, extreme thirst, or reduced urination"
+    ],
+    "keywords": ["antifreeze", "ethylene glycol", "radiator coolant", "coolant", "garage", "puddle", "car fluid", "kidney"],
+    "source_org": "ASPCA Animal Poison Control",
+    "source_url": "https://www.aspca.org/pet-care/animal-poison-control",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_essential_oils_01",
+    "title": "Essential Oils, Camphor & Vicks VapoRub Exposure",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Concentrated essential oils (tea tree, eucalyptus, peppermint, wintergreen), camphor, and menthol balms such as Vicks VapoRub can overwhelm a cat's liver and irritate the airways or skin.",
+    "safe_steps_tonight": [
+      "Turn off diffusers and move your cat into fresh, well-ventilated air.",
+      "Prevent your cat from licking any balm or oil off fur or paws; wipe gently with a dry cloth before leaving for the vet.",
+      "Bring the exact jar, bottle, or ingredient label to the emergency clinic."
+    ],
+    "do_not_do": [
+      "Do NOT rub Vicks VapoRub, eucalyptus oil, or camphor onto a cat.",
+      "Do NOT induce vomiting at home.",
+      "Do NOT lock a cat in a bathroom with steam inhalers or diffusers."
+    ],
+    "red_flags_to_escalate": [
+      "Any oral ingestion or coat application of balm or concentrated oil",
+      "Excessive drooling, squinting, or coughing",
+      "Unsteady gait, tremors, or labored breathing"
+    ],
+    "keywords": ["vicks", "vicks vaporub", "vaporub", "essential oil", "essential oils", "tea tree oil", "eucalyptus oil", "peppermint oil", "camphor", "menthol", "diffuser", "kapoor"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/essential-oils-and-cats/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_chocolate_caffeine_01",
+    "title": "Chocolate, Coffee & Caffeine Ingestion",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Chocolate, cocoa powder, coffee grounds, tea leaves, and energy drinks contain methylxanthines (theobromine and caffeine) that can trigger agitation, vomiting, rapid heart rate, and seizures in cats.",
+    "safe_steps_tonight": [
+      "Call or visit a 24/7 emergency vet promptly with the product wrapper or cocoa percentage.",
+      "Estimate how much was eaten and when.",
+      "Keep your cat calm in a quiet room during transport."
+    ],
+    "do_not_do": [
+      "Do NOT assume a small piece of dark chocolate or baking cocoa is harmless.",
+      "Do NOT induce vomiting at home without direct veterinary direction."
+    ],
+    "red_flags_to_escalate": [
+      "Restlessness, panting, or racing heartbeat",
+      "Repeated vomiting or diarrhea",
+      "Muscle tremors or seizures"
+    ],
+    "keywords": ["chocolate", "dark chocolate", "cocoa", "coffee", "caffeine", "tea leaves", "energy drink", "brownie"],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_grapes_raisins_01",
+    "title": "Grapes, Raisins & Strong Household Cleaners",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Grapes and raisins are linked to kidney injury in pets, while bleach, phenyl, drain cleaners, and floor disinfectants can cause chemical burns in a cat's mouth, esophagus, or paws.",
+    "safe_steps_tonight": [
+      "Take a clear photo of the cleaner label or food amount and call/visit an emergency vet.",
+      "If floor cleaner touched paws, blot excess liquid and prevent grooming.",
+      "Keep fresh water nearby only if the vet advises; avoid forcing liquids."
+    ],
+    "do_not_do": [
+      "Do NOT induce vomiting after bleach, phenyl, or caustic cleaner exposure.",
+      "Do NOT give milk or oil to 'neutralize' chemicals without vet instruction."
+    ],
+    "red_flags_to_escalate": [
+      "Drooling, pawing at mouth, or red tongue/lips",
+      "Walking through wet phenyl or bleach and licking paws",
+      "Vomiting, lethargy, or decreased urination"
+    ],
+    "keywords": ["grape", "grapes", "raisin", "raisins", "kishmish", "phenyl", "bleach", "detergent", "floor cleaner", "harpic", "lizol", "chemical"],
+    "source_org": "ASPCA Animal Poison Control",
+    "source_url": "https://www.aspca.org/pet-care/animal-poison-control",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_houseplants_01",
+    "title": "Common Irritating Houseplants (Pothos, Dieffenbachia, Peace Lily)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Many indoor plants such as pothos (money plant), dieffenbachia, and peace lily contain calcium oxalate crystals. Unlike true lilies, they rarely cause kidney failure, but chewing them causes painful mouth irritation and drooling.",
+    "safe_steps_tonight": [
+      "Remove plant pieces safely out of reach and photograph the exact plant to verify it is not a true lily.",
+      "Offer a sip of cool water or wipe the mouth gently if your cat is calm and cooperative.",
+      "Monitor closely overnight and schedule a morning vet check if drooling or swelling continues."
+    ],
+    "do_not_do": [
+      "Do NOT confuse peace lily with true lilies—always double-check the plant species with a vet.",
+      "Do NOT force water into the mouth if your cat is panicking or struggling to swallow."
+    ],
+    "red_flags_to_escalate": [
+      "Heavy drooling, swollen tongue, or difficulty breathing/swallowing",
+      "Repeated vomiting or refusal to drink",
+      "Uncertainty whether the plant could be a true lily"
+    ],
+    "keywords": ["pothos", "money plant", "dieffenbachia", "peace lily", "houseplant", "indoor plant", "leaf", "drooling", "chewed plant"],
+    "source_org": "ASPCA Animal Poison Control",
+    "source_url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants",
+    "last_verified_date": "2026-12-28"
+  }
+]

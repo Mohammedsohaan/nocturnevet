@@ -1,0 +1,252 @@
+[
+  {
+    "card_id": "cat_anorexia_01",
+    "title": "Not Eating for 24–48 Hours (Fatty Liver Risk)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Cats that stop eating—especially overweight or adult cats—are at risk of hepatic lipidosis (fatty liver disease) if anorexia persists past 24 to 48 hours. Even a single missed meal warrants tracking, and persistent refusal needs a daytime vet exam.",
+    "safe_steps_tonight": [
+      "Offer a small spoonful of a familiar strong-smelling wet food warmed slightly to room temperature.",
+      "Keep fresh water accessible in a clean, quiet spot.",
+      "Book a morning veterinary visit if your cat still refuses food by morning or has gone 24+ hours without eating."
+    ],
+    "do_not_do": [
+      "Do NOT force-feed food with a syringe unless trained and instructed by a vet.",
+      "Do NOT wait several days hoping appetite returns on its own."
+    ],
+    "red_flags_to_escalate": [
+      "Yellowing of gums, eyes, or inner ears",
+      "Repeated vomiting, hiding, or severe lethargy",
+      "Not eating paired with straining in the litter box"
+    ],
+    "keywords": ["not eating", "stopped eating", "skipped dinner", "anorexia", "fatty liver", "hepatic lipidosis", "no appetite", "khana nahi khaya", "refusing food"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_eye_squint_01",
+    "title": "Mild Squinting, Watery Eye, or Light Discharge",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Squinting, clear tearing, or a small amount of inner-corner crust can point to mild conjunctivitis, irritation, or a small corneal scratch. Eyes can worsen quickly, so a next-day vet check is recommended.",
+    "safe_steps_tonight": [
+      "Gently wipe away loose crust outside the eyelids with a soft cotton pad dampened with plain warm water.",
+      "Prevent your cat from pawing at the eye (use an e-collar if you already own one).",
+      "Schedule a morning vet exam to check for corneal scratches before starting any drops."
+    ],
+    "do_not_do": [
+      "Do NOT put human eye drops, leftover steroid drops, or herbal washes into a cat's eye.",
+      "Do NOT press on or pry open a tightly shut eyeball."
+    ],
+    "red_flags_to_escalate": [
+      "Sudden cloudy, blue, or visibly bulging eyeball",
+      "Heavy yellow/green pus, bleeding, or severe swelling",
+      "Sudden blindness or bumping into furniture"
+    ],
+    "keywords": ["squinting", "watery eye", "eye discharge", "yellow crust", "conjunctivitis", "eye infection", "blinking", "aankh", "teary eye"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/eye-problems-in-cats/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_mild_limp_01",
+    "title": "Mild Limping While Alert and Eating",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "A slight limp on a single paw—when the cat is alert, eating, comfortable at rest, and able to walk on three or four warm paws—is usually suitable for quiet rest overnight and a morning vet check.",
+    "safe_steps_tonight": [
+      "Confine your cat to a single low-level room without high jumping spots overnight.",
+      "Look gently at the paw pad for obvious splinters or torn claws only if your cat stays calm.",
+      "Book a morning clinic exam if limping persists or worsens."
+    ],
+    "do_not_do": [
+      "Do NOT give paracetamol, ibuprofen, Combiflam, Brufen, or aspirin for limping.",
+      "Do NOT twist, pull, or bandage the limb tightly."
+    ],
+    "red_flags_to_escalate": [
+      "Sudden paralysis of both hind legs or cold rear paw pads",
+      "Loud crying, severe swelling, or bone visibly misaligned",
+      "Heavy bleeding or bite puncture wound"
+    ],
+    "keywords": ["slight limp", "mild limp", "limping", "front paw", "sprain", "jumping off chair", "langda", "sore paw"],
+    "source_org": "Cats Protection",
+    "source_url": "https://www.cats.org.uk/help-and-advice/health",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_soft_stool_01",
+    "title": "Repeated Soft Stool or Mild Diarrhea",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Two or more episodes of soft stool or mild diarrhea in an alert, playful cat warrant careful hydration monitoring overnight and a morning vet call—especially for young kittens or senior cats.",
+    "safe_steps_tonight": [
+      "Provide fresh clean water in two spots to support hydration.",
+      "Keep the litter box scooped and note the stool frequency, color, and consistency for the vet.",
+      "If safe and your cat accepts it, pause rich treats and stick to regular food until vet review."
+    ],
+    "do_not_do": [
+      "Do NOT give human anti-diarrheal medicines (like loperamide) or antibiotics to a cat.",
+      "Do NOT withhold fresh drinking water."
+    ],
+    "red_flags_to_escalate": [
+      "Profuse watery diarrhea with lethargy or dehydration",
+      "Blood in stool or black tarry stool",
+      "Repeated vomiting alongside diarrhea, especially in a kitten"
+    ],
+    "keywords": ["soft stool", "mild diarrhea", "loose motion", "diarrhea", "tummy upset", "stool", "poop", "dast"],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/diarrhea-in-cats",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_ear_signs_01",
+    "title": "Head Shaking, Dark Ear Wax & Scratching",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Frequent head shaking, scratching both ears, and dark crumbly wax often suggest ear mites, yeast, or bacterial ear infection. A daytime vet ear check gives the right targeted treatment.",
+    "safe_steps_tonight": [
+      "Prevent deep scratching by gently wiping only the outer visible ear flap with a dry soft cloth.",
+      "Take a photo of the debris or redness to show the veterinarian tomorrow.",
+      "Schedule a morning vet appointment for an otoscopic exam."
+    ],
+    "do_not_do": [
+      "Do NOT push cotton buds (Q-tips) into the ear canal.",
+      "Do NOT pour oil, hydrogen peroxide, alcohol, or leftover human ear drops into the ear."
+    ],
+    "red_flags_to_escalate": [
+      "Severe head tilt, rolling, or loss of balance",
+      "Extreme pain when touching near the ear base",
+      "Rapidly swelling warm ear flap (hematoma)"
+    ],
+    "keywords": ["ear wax", "dark brown wax", "head shaking", "ear mites", "ear infection", "scratching ears", "kaan", "otitis"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_minor_wound_01",
+    "title": "Small Superficial Scratch or Minor Cut",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "A tiny, dry superficial scratch that is not actively bleeding can be monitored overnight, while cat-bite punctures or deeper cuts always merit a morning vet check due to high abscess risk.",
+    "safe_steps_tonight": [
+      "If dirty and your cat allows, gently flush the surface with plain sterile saline or clean lukewarm water.",
+      "Keep your cat from obsessively licking the spot overnight.",
+      "Have a vet check puncture wounds or swelling in the morning."
+    ],
+    "do_not_do": [
+      "Do NOT apply hydrogen peroxide, rubbing alcohol, Dettol/phenol solutions, or human antibiotic creams containing toxic ingredients.",
+      "Do NOT wrap a tight bandage around a limb."
+    ],
+    "red_flags_to_escalate": [
+      "Continuous bleeding, gaping edges, or deep puncture",
+      "Rapid swelling, heat, pus, or foul odor",
+      "Fever, hiding, or refusal to eat"
+    ],
+    "keywords": ["minor wound", "small cut", "scratch", "superficial scratch", "bite mark", "abscess", "skin patch", "bald patch"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/cat-fight-wounds-and-abscesses/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_urinary_freq_01",
+    "title": "Frequent Litter Trips With Normal Urine Output (No Blockage)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Peeing outside the box or visiting more often while still passing normal puddles without straining can reflect mild bladder inflammation, stress, or urinary infection. Confirm urine is genuinely coming out—never assume it is safe if the box is dry.",
+    "safe_steps_tonight": [
+      "Confirm actual wet urine clumps are present in the box or on the mat.",
+      "Keep water bowls fresh and full and provide a quiet, clean litter box.",
+      "Book a morning vet visit for a urinalysis check."
+    ],
+    "do_not_do": [
+      "Do NOT ignore straining or empty trips—if zero urine comes out, treat it as ER Now.",
+      "Do NOT give leftover human antibiotics or painkillers."
+    ],
+    "red_flags_to_escalate": [
+      "Zero urine output, dry litter box, or straining/crying in the box",
+      "Visible bright red blood in urine",
+      "Vomiting, hiding, or lethargy"
+    ],
+    "keywords": ["urinary frequency", "peed on bath mat", "inappropriate urination", "normal puddle", "zero straining", "uti", "cystitis", "litter box"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_repeated_vomit_01",
+    "title": "Repeated Mild Vomiting (2+ Episodes, Alert Cat)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Occasional clear foam or two mild vomit episodes in an otherwise bright, alert cat without toxin exposure should be evaluated by a veterinarian in the morning if it continues.",
+    "safe_steps_tonight": [
+      "Take a photo of the vomit (note color, foam, food, hair, or foreign bits) to show the vet.",
+      "Offer small sips of fresh water; avoid rich treats overnight.",
+      "Book a morning vet check if vomiting repeats or appetite drops."
+    ],
+    "do_not_do": [
+      "Do NOT give human anti-nausea or antacid pills without veterinary approval.",
+      "Do NOT pull hanging string or thread from your cat's mouth or rear end."
+    ],
+    "red_flags_to_escalate": [
+      "Vomiting 3+ times in a few hours or unable to keep water down",
+      "Blood, dark coffee-ground appearance, or string/plastic visible",
+      "Suspected plant/medication ingestion or marked lethargy"
+    ],
+    "keywords": ["vomited twice", "clear foam", "repeated vomiting", "threw up", "ulti", "nausea", "vomit"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_upper_resp_01",
+    "title": "Mild Congestion & Sneezing (Stable Breathing)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Multi-day mild sneezing or light nasal congestion in a cat that is eating well and breathing calmly with a closed mouth can wait for a morning clinic exam.",
+    "safe_steps_tonight": [
+      "Gently wipe crust near the nostrils with a warm damp cloth.",
+      "Ensure clean, dust-free air and fresh water overnight.",
+      "Schedule a morning vet check if nasal discharge turns thick or appetite fades."
+    ],
+    "do_not_do": [
+      "Do NOT apply Vicks VapoRub, essential oils, or steam balms near your cat.",
+      "Do NOT give human cold, cough, or allergy tablets."
+    ],
+    "red_flags_to_escalate": [
+      "Open-mouth breathing, belly breathing, or wheezing gasps",
+      "Stoppage of eating or drinking",
+      "Pale or blue gums"
+    ],
+    "keywords": ["mild congestion", "sneezing three days", "runny nose", "uri", "cat cold", "stuffy nose", "zukaam", "chheenk"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/cat-flu-upper-respiratory-infection/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_thirst_weight_01",
+    "title": "Increased Drinking & Gradual Weight Loss (Senior Cat Check)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Slowly losing weight or drinking noticeably more water over weeks—especially in middle-aged or senior cats—often warrants routine blood and urine screening at a daytime veterinary visit.",
+    "safe_steps_tonight": [
+      "Measure roughly how much water disappears over 24 hours to tell your vet.",
+      "Keep fresh water freely available overnight.",
+      "Book a morning/routine clinic appointment for senior bloodwork."
+    ],
+    "do_not_do": [
+      "Do NOT restrict drinking water to reduce litter box clumps.",
+      "Do NOT change to unvetted supplements or human vitamins."
+    ],
+    "red_flags_to_escalate": [
+      "Sudden collapse, severe weakness, or sweet-smelling breath",
+      "Complete refusal to eat or drink",
+      "Repeated vomiting"
+    ],
+    "keywords": ["thinner", "weight loss", "drinking more water", "senior cat", "thirst", "polydipsia", "overgrooming", "dental", "bad breath", "bump"],
+    "source_org": "AAHA",
+    "source_url": "https://www.aaha.org/resources/2021-aaha-aahfp-feline-life-stage-guidelines/",
+    "last_verified_date": "2026-12-28"
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nocturnevet.local/configs/triage_schema.json",
+  "title": "NocturneVet Feline Triage Output",
+  "description": "Strict schema for Layer 1 deterministic output and Layer 3 model output. 100% feline scope, zero diagnosis, zero dosing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "urgency",
+    "layer1_triggered",
+    "trigger_reason",
+    "immediate_action",
+    "safe_steps_tonight",
+    "what_not_to_do",
+    "clarifying_questions",
+    "citations",
+    "vet_handoff"
+  ],
+  "properties": {
+    "urgency": {
+      "type": "string",
+      "enum": ["ER Now", "Morning Vet", "Home Monitor", "Out of Scope"]
+    },
+    "layer1_triggered": {
+      "type": "boolean"
+    },
+    "trigger_reason": {
+      "type": "string"
+    },
+    "immediate_action": {
+      "type": "string"
+    },
+    "safe_steps_tonight": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "what_not_to_do": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "clarifying_questions": {
+      "type": "array",
+      "maxItems": 3,
+      "items": {
+        "type": "string"
+      }
+    },
+    "citations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "vet_handoff": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "timestamp_and_tier",
+        "cat_signalment",
+        "chief_complaint_timeline",
+        "exposure_details",
+        "observed_vitals_checklist",
+        "medications_given",
+        "questions_for_vet"
+      ],
+      "properties": {
+        "timestamp_and_tier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["timestamp_iso", "urgency_tier"],
+          "properties": {
+            "timestamp_iso": {
+              "type": "string"
+            },
+            "urgency_tier": {
+              "type": "string",
+              "enum": ["ER Now", "Morning Vet", "Home Monitor", "Out of Scope"]
+            }
+          }
+        },
+        "cat_signalment": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["species", "name", "age", "sex_neutered", "weight_kg"],
+          "properties": {
+            "species": {
+              "type": "string",
+              "const": "CAT"
+            },
+            "name": {
+              "type": "string"
+            },
+            "age": {
+              "type": "string"
+            },
+            "sex_neutered": {
+              "type": "string"
+            },
+            "weight_kg": {
+              "type": "string"
+            }
+          }
+        },
+        "chief_complaint_timeline": {
+          "type": "string"
+        },
+        "exposure_details": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "confirmed_exposure",
+            "substance_or_hazard",
+            "route",
+            "estimated_amount",
+            "time_since_exposure",
+            "bring_packaging"
+          ],
+          "properties": {
+            "confirmed_exposure": {
+              "type": "boolean"
+            },
+            "substance_or_hazard": {
+              "type": "string"
+            },
+            "route": {
+              "type": "string"
+            },
+            "estimated_amount": {
+              "type": "string"
+            },
+            "time_since_exposure": {
+              "type": "string"
+            },
+            "bring_packaging": {
+              "type": "boolean"
+            }
+          }
+        },
+        "observed_vitals_checklist": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "breathing",
+            "gum_color",
+            "litter_box",
+            "eating_drinking",
+            "behavior_mobility"
+          ],
+          "properties": {
+            "breathing": {
+              "type": "string"
+            },
+            "gum_color": {
+              "type": "string"
+            },
+            "litter_box": {
+              "type": "string"
+            },
+            "eating_drinking": {
+              "type": "string"
+            },
+            "behavior_mobility": {
+              "type": "string"
+            }
+          }
+        },
+        "medications_given": {
+          "type": "string"
+        },
+        "questions_for_vet": {
+          "type": "array",
+          "maxItems": 3,
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

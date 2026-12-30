@@ -1,0 +1,43 @@
+name: CI Gate 1
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  hygiene-guardrails-eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run cross-platform repo hygiene check
+        run: python scripts/check_repo_hygiene.py
+
+      - name: Install test dependencies
+        run: python -m pip install pytest jsonschema
+
+      - name: Run Layer 1 feline trap tests
+        run: pytest guardrails/tests/test_engine.py -v
+
+      - name: Run Phase 2 clean-room KB & BM25 retrieval tests
+        run: pytest kb/tests/test_search.py -v
+
+      - name: Verify frozen Pass-1 eval suite and SHA-256 hash
+        run: python model/evals/validate_eval.py --verify-hash
+
+      - name: Run Trivy filesystem security scan
+        uses: aquasecurity/trivy-action@0.28.0
+        with:
+          scan-type: fs
+          scan-ref: .
+          format: table
+          exit-code: "1"
+          ignore-unfixed: true
+          severity: CRITICAL,HIGH
+          skip-dirs: .venv,node_modules,artifacts

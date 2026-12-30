@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0",
+  "mode": "on_demand_only",
+  "auto_start": false,
+  "endpoints": {
+    "omniroute_base_url": "http://127.0.0.1:20128/v1",
+    "ollama_base_url": "http://127.0.0.1:11434"
+  },
+  "lanes": {
+    "dev_router": {
+      "provider": "omniroute",
+      "base_url": "http://127.0.0.1:20128/v1",
+      "role": "Unified dev/failover router for Phase 3 SFT draft and judge routing (never routes frozen eval holdouts to training pipelines)",
+      "on_demand_only": true
+    },
+    "reviewer_lane": {
+      "provider": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "read_only": true,
+      "primary_model": "qwen2.5-coder:7b",
+      "fallback_model": "qwen3.5:9b",
+      "role": "Read-only local code, safety, UTF-8, and UI-architecture reviewer before commits",
+      "on_demand_only": true
+    },
+    "product_eval_lane": {
+      "provider": "ollama",
+      "base_url": "http://127.0.0.1:11434",
+      "baseline_model": "qwen3:4b",
+      "finetuned_model": "nocturnevet-qwen3-4b",
+      "chat_options": {
+        "enable_thinking": false
+      },
+      "role": "Offline baseline and fine-tuned GGUF red-team evaluation lane",
+      "on_demand_only": true
+    }
+  }
+}

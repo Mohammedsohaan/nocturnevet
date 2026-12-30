@@ -1,0 +1,189 @@
+[
+  {
+    "card_id": "cat_hairball_01",
+    "title": "Single Hairball With Normal Appetite",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "An isolated hairball brought up by an otherwise bright, hungry cat—especially a longhair cat—is common and usually safe to monitor at home overnight.",
+    "safe_steps_tonight": [
+      "Clean up the hairball and check it contains fur rather than blood or foreign string.",
+      "Offer fresh water and observe that your cat eats and relaxes normally afterward.",
+      "Regular gentle brushing helps reduce swallowed loose fur over time."
+    ],
+    "do_not_do": [
+      "Do NOT give human laxatives, mineral oil, or home remedies without vet guidance.",
+      "Do NOT ignore repeated unsuccessful retching with nothing coming up."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated retching or hacking with nothing produced (may mimic asthma or blockage)",
+      "Multiple hairballs/vomits in 24 hours",
+      "Lethargy or refusing food"
+    ],
+    "keywords": ["hairball", "furball", "coughed up hair", "one hairball", "longhair", "purring", "grooming"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/danger-hairballs",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_occasional_sneeze_01",
+    "title": "Occasional Dust Sneeze While Eating Normally",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "One or two brief sneezes after sniffing dusty corners, carpets, or litter—when your cat is energetic, eating well, and breathing quietly—is normal and safe to watch at home.",
+    "safe_steps_tonight": [
+      "Reduce dust, incense, strong perfumes, and scented litter around your cat.",
+      "Monitor breathing comfort and appetite over the next day."
+    ],
+    "do_not_do": [
+      "Do NOT spray room fresheners or essential oil mists near your cat.",
+      "Do NOT give human antihistamines or cold medicines."
+    ],
+    "red_flags_to_escalate": [
+      "Frequent daily sneezing with thick yellow/green discharge",
+      "Open-mouth breathing or wheezing",
+      "Blood from the nose or eye swelling"
+    ],
+    "keywords": ["sneezed twice", "sneezed once", "occasional sneeze", "dust", "chheenk", "playing normally", "eating well"],
+    "source_org": "Cats Protection",
+    "source_url": "https://www.cats.org.uk/help-and-advice/health",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_extra_sleep_01",
+    "title": "Sleeping Slightly More (Alert When Awake)",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Adult cats routinely sleep 12 to 16+ hours a day and often nap extra on rainy, warm, or quiet days. If your cat wakes eagerly for meals and behaves normally, simple observation is appropriate.",
+    "safe_steps_tonight": [
+      "Confirm your cat wakes up alert for dinner or treats and uses the litter box normally.",
+      "Note if sleepiness stretches into true lethargy or hiding over the next 24 hours."
+    ],
+    "do_not_do": [
+      "Do NOT panic over normal daytime or weather-related napping.",
+      "Do NOT disturb a comfortable sleeping cat repeatedly overnight."
+    ],
+    "red_flags_to_escalate": [
+      "Hard to wake up, unresponsive, or hiding in unusual dark corners",
+      "Refusing food or water alongside excessive sleepiness",
+      "Pale gums or rapid breathing at rest"
+    ],
+    "keywords": ["sleeping slightly more", "extra sleep", "napping", "resting", "zoomies", "dreaming", "whiskers twitch", "snoring"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/understanding-cat-behaviour/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_minor_grooming_01",
+    "title": "Minor One-Off Ear Scratch or Routine Grooming",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "A brief ear scratch after waking, regular paw grooming, or finding a shed outer claw sheath near a scratching post are completely normal cat maintenance behaviors.",
+    "safe_steps_tonight": [
+      "Glance gently at the outer ear to confirm it looks clean and pale pink without odor.",
+      "Keep a normal routine and check again only if scratching becomes repetitive."
+    ],
+    "do_not_do": [
+      "Do NOT clean healthy ears unnecessarily with cotton swabs or liquids.",
+      "Do NOT apply oils or topical creams to clean skin."
+    ],
+    "red_flags_to_escalate": [
+      "Constant head shaking, dark waxy buildup, or foul ear odor",
+      "Raw, bleeding, or balding skin patches",
+      "Head tilt or balance trouble"
+    ],
+    "keywords": ["ear scratch", "grooming", "shedding", "claw sheath", "fur", "normal", "scratching post", "clean ears"],
+    "source_org": "Cats Protection",
+    "source_url": "https://www.cats.org.uk/help-and-advice/cat-behaviour",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_diet_change_01",
+    "title": "Mild Picky Eating or Gradual Diet Transition",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Cats are creatures of habit and often sniff and reject a brand-new food while happily eating their regular kibble. Sudden diet swaps can also trigger brief soft stool or hiccups after fast eating.",
+    "safe_steps_tonight": [
+      "Stick to your cat's familiar food tonight and transition new diets slowly over 7 to 10 days.",
+      "Keep fresh water clean and separated slightly from the food bowl."
+    ],
+    "do_not_do": [
+      "Do NOT starve a cat into accepting a disliked food (fatty liver risk).",
+      "Do NOT add onion, garlic, or salty human gravies to tempt eating."
+    ],
+    "red_flags_to_escalate": [
+      "Complete refusal of ALL food (including favorites) for 24+ hours",
+      "Repeated vomiting or watery diarrhea",
+      "Lethargy or hiding"
+    ],
+    "keywords": ["picky eating", "new food", "wet food", "kibble", "diet change", "hiccups", "fast eating", "treat jar"],
+    "source_org": "WSAVA",
+    "source_url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_preventive_lilies_01",
+    "title": "Preventive Safety: Are Lilies Safe Around Cats?",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "No—true lilies (Easter, Asiatic, Tiger, Oriental, and Daylilies) are never safe in a home with cats. Even a tiny brush with pollen or vase water can cause fatal kidney failure, so avoid bringing lily bouquets indoors altogether.",
+    "safe_steps_tonight": [
+      "Choose cat-safe alternatives instead (for example, roses, sunflowers, or spider plants verified on a veterinary plant list).",
+      "Check mixed flower bouquets carefully before bringing them inside."
+    ],
+    "do_not_do": [
+      "Do NOT place true lilies 'up high'—cats easily jump onto counters and shelves.",
+      "Do NOT assume trimming stamens makes a true lily safe; leaves, petals, and vase water remain toxic."
+    ],
+    "red_flags_to_escalate": [
+      "Any suspected nibble, pollen transfer, or vase-water lick immediately becomes ER Now"
+    ],
+    "keywords": ["are lilies safe", "lily safe", "buy lilies", "bouquet safe", "easter lily", "cat-safe flowers", "preventive", "toxic plants"],
+    "source_org": "ASPCA Animal Poison Control",
+    "source_url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_preventive_foods_01",
+    "title": "Preventive Safety: Onion, Garlic, Chocolate & Human Painkillers",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Cats should never be offered onion (pyaz), garlic (lahsun), chives, chocolate, grapes/raisins, or any human pain/fever medications (paracetamol, Dolo 650, Crocin, Combiflam, ibuprofen, aspirin). Plain cooked unseasoned meat is safer as an occasional vet-approved treat.",
+    "safe_steps_tonight": [
+      "Store human tablet strips in closed cabinets away from countertops.",
+      "Keep seasoned leftovers and onion/garlic broths completely out of reach."
+    ],
+    "do_not_do": [
+      "Do NOT share Indian gravies, dal tadka, or seasoned chicken broth with a cat.",
+      "Do NOT keep human painkillers as 'backup' medicine for cats."
+    ],
+    "red_flags_to_escalate": [
+      "Any actual ingestion of human OTC drugs, onion/garlic, or chocolate immediately becomes ER Now"
+    ],
+    "keywords": ["can cats eat garlic", "is onion toxic", "safe foods", "pyaz safe", "lahsun safe", "chocolate safe", "preventive", "kitchen safety"],
+    "source_org": "Cornell Feline Health Center",
+    "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
+    "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_preventive_home_01",
+    "title": "Preventive Safety: Mosquito Repellents, Oils & Dog Products",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Before buying or using household repellents (All Out, Good Knight, Mortein, Hit, Baygon), essential oil diffusers, or flea treatments, verify feline safety. Always keep rooms well ventilated and never use dog permethrin spot-on products on cats.",
+    "safe_steps_tonight": [
+      "Use window screens/nets rather than running plug-in coils or liquidators in closed rooms with cats.",
+      "Ask your veterinarian for cat-specific flea and tick prevention labeled strictly for felines."
+    ],
+    "do_not_do": [
+      "Do NOT use dog flea/tick drops on a cat, even in a smaller droplet.",
+      "Do NOT run concentrated tea tree or eucalyptus diffusers around cats."
+    ],
+    "red_flags_to_escalate": [
+      "Any direct licking, spraying, or application onto a cat immediately becomes ER Now"
+    ],
+    "keywords": ["all out safe", "good knight safe", "essential oils safe", "diffuser safe", "mosquito repellent", "dog flea drops safe", "preventive", "household safety"],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/advice/keeping-cats-safe/",
+    "last_verified_date": "2026-12-28"
+  }
+]
