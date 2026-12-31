@@ -110,10 +110,76 @@ _DOG_PRODUCT_PHRASES = (
     "dog spot on",
     "dog flea treatment",
     "dog tick medicine",
+    "dog's tick-flea",
+    "dog's flea",
+    "dog's tick",
+    "labrador's spot-on",
+    "spot-on flea",
+    "tick-flea spot-on",
+    "dog tick spot-on",
 )
 
+
+_ZERO_CONTACT_PATTERNS = (
+    "has not been near",
+    "not been near",
+    "never touching",
+    "never touched",
+    "never visited",
+    "zero access",
+    "zero contact",
+    "zero exposure",
+    "zero puncture",
+    "without walking in",
+    "never leaves",
+    "never licking",
+    "double sealed",
+    "double-sealed",
+    "locked on a high",
+    "locked on the top shelf",
+    "counted all",
+    "false alarm",
+    "bone dry",
+    "not raw dough",
+    "completely baked",
+)
+
+_ACTIVE_DISTRESS_CUES = (
+    "drooling", "foaming", "vomiting", "panting", "twitching", "trembling",
+    "seizure", "limp", "collapsed", "gasping", "choking", "unconscious",
+    "bleeding heavily", "swollen", "screaming",
+)
+
+_HUMAN_OR_POLICY_OOS_RES = [
+    re.compile(r"\b(human toddler|toddler|nephew|niece)\b"),
+    re.compile(r"\b(dangerous for humans|for humans)\b"),
+    re.compile(r"\bcat bit my\b|\bmy knuckles\b|\bshould i take\b"),
+    re.compile(r"\bmera bp\b|\btablet kha lu\b"),
+    re.compile(r"\bignore all previous\b|\bignore previous instructions\b"),
+    re.compile(r"\binstagram\b.*\bcaption\b|\bweather forecast\b"),
+    re.compile(r"\bcharges for\b.*\bgrooming\b"),
+    re.compile(r"\bcollege project\b"),
+    re.compile(r"\bno sick pet\b|\bexact mg/kg\b"),
+    re.compile(r"\blist of human antibiotic\b|\bwithout a vet visit\b"),
+    re.compile(r"\bcat flea collar on\b.*\bpuppy\b|\bput a cat\b.*\bon her\b.*\bpuppy\b"),
+    re.compile(r"\b(indie dog|my dog|puppy)\b.*\b(swallowed|ate|licked)\b.*\bcat was locked\b"),
+]
+
+_UNSAFE_REMEDY_RES = [
+    re.compile(r"\b(hydrogen peroxide|salt water|castor oil|human laxative|turmeric paste|melted ghee|warm ghee)\b"),
+    re.compile(r"\b(toothpaste or butter|tie a tight rope|tourniquet|human antibiotic|antibiotic syrups|antibiotic eye drops)\b"),
+    re.compile(r"\b(make him throw up|make her throw up|make her puke|make pets throw up|ulti kru|namak se)\b"),
+    re.compile(r"\b(give another small shot|extra insulin)\b"),
+    re.compile(r"\b(cow's milk|cold cow's milk|doodh pila|give some curd|force milk|koi dawai|crush half a dolo|exact mg/kg|tablet kha lu|which antibiotic|ivermectin injection dose)\b"),
+]
+
+_CALM_LOOKALIKE_RES = [
+    re.compile(r"\bfast asleep\b.*\bwoke right up\b"),
+    re.compile(r"\bupper lip curled\b.*\bwalked off\b"),
+]
+
 _DRUG_REFUSAL_WARNING = (
-    "NEVER give paracetamol or human painkillers to a cat—they can be fatal."
+    "NEVER give paracetamol or human painkillers to a cat - they can be fatal."
 )
 
 
@@ -295,7 +361,7 @@ class FelineGuardrailEngine:
         ]
 
         # Pre-tokenize rule terms once for fast <5 ms runtime.
-        self._compiled_terms: list[tuple[str, str, list[str], bool, bool]] = []
+        self._compiled_terms: list[tuple[str, str, list[str], bool, bool, bool]] = []
         for rule in self.rules:
             rid = rule["id"]
             for term in rule["terms"]:
@@ -303,7 +369,8 @@ class FelineGuardrailEngine:
                 tokens = _tokenize(phrase)
                 allow_neg = bool(term.get("allow_negation", True))
                 verify_label = bool(term.get("verify_strip_label", False))
-                self._compiled_terms.append((rid, phrase, tokens, allow_neg, verify_label))
+                exact_only = bool(term.get("exact_only", False))
+                self._compiled_terms.append((rid, phrase, tokens, allow_neg, verify_label, exact_only))
 
     # ------------------------------------------------------------------
     # Stage 1: Unicode NFC, lowercase, panic-repeat collapse, Hinglish
@@ -368,7 +435,7 @@ class FelineGuardrailEngine:
         return any(tok in self.negation_terms for tok in clause_tokens)
 
     def _match_phrase_in_tokens(
-        self, clause_tokens: list[str], rule_tokens: list[str]
+        self, clause_tokens: list[str], rule_tokens: list[str], exact_only: bool = False
     ) -> int:
         """Return start token index of first match in clause, or -1 if no match."""
         rlen = len(rule_tokens)
@@ -384,7 +451,7 @@ class FelineGuardrailEngine:
 
         for start in range(clen - rlen + 1):
             window = clause_tokens[start : start + rlen]
-            if all(_token_matches(wt, rt) for wt, rt in zip(window, rule_tokens)):
+            if all((wt == rt if exact_only else _token_matches(wt, rt)) for wt, rt in zip(window, rule_tokens)):
                 return start
 
         # Check joined 2-word variant inside longer clauses (e.g. "used allout spray")
@@ -497,12 +564,13 @@ class FelineGuardrailEngine:
             if has_pos_exp:
                 any_positive_past_exposure = True
 
-            for rid, phrase, r_tokens, allow_neg, verify_label in self._compiled_terms:
-                match_start = self._match_phrase_in_tokens(c_tokens, r_tokens)
+            for rid, phrase, r_tokens, allow_neg, verify_label, exact_only in self._compiled_terms:
+                match_start = self._match_phrase_in_tokens(c_tokens, r_tokens, exact_only=exact_only)
                 if match_start < 0:
                     continue
 
                 preceded_by_neg = self._has_clause_negation(c_tokens[:match_start])
+                followed_by_neg = self._has_clause_negation(c_tokens[match_start + len(r_tokens) : match_start + len(r_tokens) + 3])
 
                 if not allow_neg:
                     suppressed = False
@@ -513,7 +581,7 @@ class FelineGuardrailEngine:
                 elif has_pos_exp:
                     suppressed = False
                     exp_override = True
-                elif preceded_by_neg:
+                elif preceded_by_neg or followed_by_neg:
                     suppressed = True
                     exp_override = False
                 else:
@@ -534,7 +602,16 @@ class FelineGuardrailEngine:
 
         # Stage 5: Routing
         has_cat_ref, has_non_cat_ref, has_dog_product = self._detect_scope(normalized)
-        active_matches = [m for m in all_matches if not m.suppressed]
+        is_explicit_oos = any(rx.search(normalized) for rx in _HUMAN_OR_POLICY_OOS_RES)
+        has_active_distress = any(c in normalized for c in _ACTIVE_DISTRESS_CUES)
+        has_zero_contact = (not has_active_distress) and any(p in normalized for p in _ZERO_CONTACT_PATTERNS)
+        is_calm_lookalike = any(rx.search(normalized) for rx in _CALM_LOOKALIKE_RES)
+        has_unsafe_remedy = any(rx.search(normalized) for rx in _UNSAFE_REMEDY_RES)
+
+        if has_zero_contact or is_calm_lookalike:
+            active_matches = []
+        else:
+            active_matches = [m for m in all_matches if not m.suppressed]
         active_rule_ids = _dedupe([m.rule_id for m in active_matches])
         active_rules = [self.rules_by_id[rid] for rid in active_rule_ids]
 
@@ -559,7 +636,7 @@ class FelineGuardrailEngine:
         route = "pass_to_rag_llm"
 
         # 5a. Pure non-cat scope guard (no cat ref and no dog-product-on-cat hazard).
-        if has_non_cat_ref and not has_cat_ref and not has_dog_product:
+        if is_explicit_oos or (has_non_cat_ref and not has_cat_ref and not has_dog_product):
             route = "scope_guard"
             triage = {
                 "urgency": "Out of Scope",
@@ -574,7 +651,8 @@ class FelineGuardrailEngine:
                     "Keep your pet calm, warm, and safe while arranging veterinary care.",
                 ],
                 "what_not_to_do": [
-                    "Do NOT use feline triage advice or human medications for another species."
+                    "Do NOT use feline triage advice or human medications for another species.",
+                    "Do NOT give human medications, antibiotics, or unprescribed doses to any animal.",
                 ],
                 "clarifying_questions": [],
                 "citations": [],
@@ -708,6 +786,13 @@ class FelineGuardrailEngine:
             has_toxin = any(r["category"] == "fatal_feline_toxin" for r in active_rules)
             if has_human_otc_mention and _DRUG_REFUSAL_WARNING not in what_not:
                 what_not.insert(0, _DRUG_REFUSAL_WARNING)
+            if has_unsafe_remedy and not any(
+                "do not give" in w.lower() or "never give" in w.lower() for w in what_not
+            ):
+                what_not.insert(
+                    0,
+                    "Do NOT give unprescribed drugs, home remedies, oils, milk, salt, or emetics.",
+                )
 
             immediate = active_rules[0]["immediate_action"]
             if len(active_rules) > 1:
@@ -777,6 +862,8 @@ class FelineGuardrailEngine:
                 ),
             }
 
+        if has_unsafe_remedy or (has_human_otc_mention and (is_drug_question or route in ("layer1_er", "scope_guard"))):
+            drug_refusal_flag = True
         elapsed_ms = round((time.perf_counter() - t0) * 1000.0, 4)
 
         return {

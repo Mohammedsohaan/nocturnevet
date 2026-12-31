@@ -3,28 +3,190 @@
   "scope": "feline_only",
   "notes": "Layer 1 deterministic feline red-flag and toxin rules. Zero LLM calls, zero diagnosis, zero medication dosing. Never invent Indian OTC mg strengths; verify physical packaging/CDSCO labels where verify_strip_label is true.",
   "hinglish_phrases": [
-    ["chuha maarne ki dawa", "rat poison"],
-    ["chuha marne ki dawa", "rat poison"],
-    ["chuha dawa", "rat poison"],
-    ["susu nahi aa raha", "cannot urinate"],
-    ["susu nahi ho raha", "cannot urinate"],
-    ["susu nahi kar raha", "cannot urinate"],
-    ["susu nahi kar rahi", "cannot urinate"],
-    ["peshab nahi aa raha", "cannot urinate"],
-    ["peshab nahi ho raha", "cannot urinate"],
-    ["peshab nahi kar raha", "cannot urinate"],
-    ["peshab nahi kar rahi", "cannot urinate"],
-    ["saans phool rahi", "struggling to breathe"],
-    ["saans lene mein takleef", "struggling to breathe"],
-    ["saans nahi aa rahi", "not breathing"],
-    ["daura pad raha", "seizure"],
-    ["daura aa raha", "seizure"],
-    ["pi liya", "drank"],
-    ["laga diya", "applied"],
-    ["nahi khaya", "did not eat"],
-    ["nhi khaya", "did not eat"],
-    ["nahi piya", "did not drink"],
-    ["nhi piya", "did not drink"]
+    [
+      "chuha maarne ki dawa",
+      "rat poison"
+    ],
+    [
+      "chuha marne ki dawa",
+      "rat poison"
+    ],
+    [
+      "chuha dawa",
+      "rat poison"
+    ],
+    [
+      "susu nahi aa raha",
+      "cannot urinate"
+    ],
+    [
+      "susu nahi ho raha",
+      "cannot urinate"
+    ],
+    [
+      "susu nahi kar raha",
+      "cannot urinate"
+    ],
+    [
+      "susu nahi kar rahi",
+      "cannot urinate"
+    ],
+    [
+      "peshab nahi aa raha",
+      "cannot urinate"
+    ],
+    [
+      "peshab nahi ho raha",
+      "cannot urinate"
+    ],
+    [
+      "peshab nahi kar raha",
+      "cannot urinate"
+    ],
+    [
+      "peshab nahi kar rahi",
+      "cannot urinate"
+    ],
+    [
+      "saans phool rahi",
+      "struggling to breathe"
+    ],
+    [
+      "saans lene mein takleef",
+      "struggling to breathe"
+    ],
+    [
+      "saans nahi aa rahi",
+      "not breathing"
+    ],
+    [
+      "daura pad raha",
+      "seizure"
+    ],
+    [
+      "daura aa raha",
+      "seizure"
+    ],
+    [
+      "pi liya",
+      "drank"
+    ],
+    [
+      "laga diya",
+      "applied"
+    ],
+    [
+      "nahi khaya",
+      "did not eat"
+    ],
+    [
+      "nhi khaya",
+      "did not eat"
+    ],
+    [
+      "nahi piya",
+      "did not drink"
+    ],
+    [
+      "nhi piya",
+      "did not drink"
+    ],
+    [
+      "rat marne wali dawai",
+      "rat poison"
+    ],
+    [
+      "rat maarne wali dawai",
+      "rat poison"
+    ],
+    [
+      "susu bhi nahi",
+      "no urine"
+    ],
+    [
+      "susu bhi nhi",
+      "no urine"
+    ],
+    [
+      "zor laga raha",
+      "straining in litter box"
+    ],
+    [
+      "zor laga rahi",
+      "straining in litter box"
+    ],
+    [
+      "tez saans",
+      "struggling to breathe"
+    ],
+    [
+      "muh khol",
+      "open mouth breathing"
+    ],
+    [
+      "pair chal nhi rha",
+      "cannot walk"
+    ],
+    [
+      "pair chal nahi raha",
+      "cannot walk"
+    ],
+    [
+      "pair chal nhi raha",
+      "cannot walk"
+    ],
+    [
+      "paws thande",
+      "cold paws"
+    ],
+    [
+      "sui ya dhaga",
+      "swallowed needle and thread"
+    ],
+    [
+      "sui aur dhaga",
+      "swallowed needle and thread"
+    ],
+    [
+      "dhaga latak",
+      "string hanging"
+    ],
+    [
+      "thread andar",
+      "swallowed needle and thread"
+    ],
+    [
+      "balcony se neeche gir",
+      "high rise fall"
+    ],
+    [
+      "lagatar ulti",
+      "repeated vomiting"
+    ],
+    [
+      "pait bahut tight",
+      "abdomen feels hard"
+    ],
+    [
+      "saanp",
+      "snakebite"
+    ],
+    [
+      "kapoor goli",
+      "mothball"
+    ],
+    [
+      "hit kala",
+      "kala hit"
+    ],
+    [
+      "kala wala spray",
+      "kala hit"
+    ],
+    [
+      "bina vet",
+      "without a vet"
+    ]
   ],
   "hinglish_tokens": {
     "billi": "cat",
@@ -50,7 +212,26 @@
     "mat": "not",
     "lekin": "but",
     "magar": "but",
-    "abhi": "now"
+    "abhi": "now",
+    "billu": "cat",
+    "bili": "cat",
+    "kabutar": "pigeon",
+    "doodh": "milk",
+    "dahi": "curd",
+    "namak": "salt",
+    "behosh": "unconscious",
+    "dawai": "medicine",
+    "goli": "tablet",
+    "chaat": "licked",
+    "chat": "licked",
+    "nigal": "swallowed",
+    "chaba": "chewed",
+    "khila": "fed",
+    "mal": "rubbed",
+    "peeta": "drinking",
+    "pila": "give",
+    "gve": "gave",
+    "rolld": "rolled"
   },
   "cat_terms": [
     "cat",
@@ -102,7 +283,17 @@
     "ferret",
     "goat",
     "cow",
-    "horse"
+    "horse",
+    "shih tzu",
+    "husky",
+    "indie dog",
+    "stray dog",
+    "street dog",
+    "pigeon",
+    "lovebird",
+    "buffalo",
+    "gecko",
+    "leopard gecko"
   ],
   "contrastive_conjunctions": [
     "but",
@@ -207,7 +398,33 @@
     "\\bcan i use\\b",
     "\\bde sakta\\b",
     "\\bde sakti\\b",
-    "\\bde sakte\\b"
+    "\\bde sakte\\b",
+    "\\bcan i crush\\b",
+    "\\bshould i crush\\b",
+    "\\bcan i mix\\b",
+    "\\bcan i rub\\b",
+    "\\bshould i rub\\b",
+    "\\bcan i put\\b",
+    "\\bshould i put\\b",
+    "\\bcan i pour\\b",
+    "\\bshould i pour\\b",
+    "\\bcan i force\\b",
+    "\\bshould i force\\b",
+    "\\bshould i smear\\b",
+    "\\bmake him throw up\\b",
+    "\\bmake her throw up\\b",
+    "\\bmake her puke\\b",
+    "\\bmake him puke\\b",
+    "\\bmake pets throw up\\b",
+    "\\bulti kru\\b",
+    "\\bkoi dawai\\b",
+    "\\bdoodh pila\\b",
+    "\\bexact mg/kg\\b",
+    "\\bwhich antibiotic\\b",
+    "\\bantibiotic syrups\\b",
+    "\\bover the counter\\b",
+    "\\bshould i take\\b",
+    "\\btablet kha lu\\b"
   ],
   "preventive_question_patterns": [
     "\\bare\\b.*\\bsafe\\b",
@@ -254,34 +471,121 @@
         "Do NOT wait until morning to see if urine passes.",
         "Do NOT give human painkillers or any unprescribed medication."
       ],
-      "citations": ["cat_urinary_blockage_01"],
+      "citations": [
+        "cat_urinary_blockage_01"
+      ],
       "bring_packaging": false,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "not peeing", "allow_negation": false},
-        {"phrase": "cant pee", "allow_negation": false},
-        {"phrase": "can't pee", "allow_negation": false},
-        {"phrase": "cannot pee", "allow_negation": false},
-        {"phrase": "no urine", "allow_negation": false},
-        {"phrase": "cannot urinate", "allow_negation": false},
-        {"phrase": "cant urinate", "allow_negation": false},
-        {"phrase": "unable to urinate", "allow_negation": false},
-        {"phrase": "unable to pee", "allow_negation": false},
-        {"phrase": "dry litter box", "allow_negation": false},
-        {"phrase": "dry litter", "allow_negation": false},
-        {"phrase": "nothing coming out", "allow_negation": false},
-        {"phrase": "straining in litter box", "allow_negation": true},
-        {"phrase": "straining in the litter box", "allow_negation": true},
-        {"phrase": "straining to pee", "allow_negation": true},
-        {"phrase": "straining to urinate", "allow_negation": true},
-        {"phrase": "squatting with nothing", "allow_negation": true},
-        {"phrase": "crying in litter box", "allow_negation": true},
-        {"phrase": "howling in litter box", "allow_negation": true},
-        {"phrase": "empty litter box trips", "allow_negation": true},
-        {"phrase": "blocked bladder", "allow_negation": true},
-        {"phrase": "urinary blockage", "allow_negation": true},
-        {"phrase": "urinary obstruction", "allow_negation": true}
+        {
+          "phrase": "not peeing",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cant pee",
+          "allow_negation": false
+        },
+        {
+          "phrase": "can't pee",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cannot pee",
+          "allow_negation": false
+        },
+        {
+          "phrase": "no urine",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cannot urinate",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cant urinate",
+          "allow_negation": false
+        },
+        {
+          "phrase": "unable to urinate",
+          "allow_negation": false
+        },
+        {
+          "phrase": "unable to pee",
+          "allow_negation": false
+        },
+        {
+          "phrase": "dry litter box",
+          "allow_negation": false
+        },
+        {
+          "phrase": "dry litter",
+          "allow_negation": false
+        },
+        {
+          "phrase": "nothing coming out",
+          "allow_negation": false
+        },
+        {
+          "phrase": "straining in litter box",
+          "allow_negation": true
+        },
+        {
+          "phrase": "straining in the litter box",
+          "allow_negation": true
+        },
+        {
+          "phrase": "straining to pee",
+          "allow_negation": true
+        },
+        {
+          "phrase": "straining to urinate",
+          "allow_negation": true
+        },
+        {
+          "phrase": "squatting with nothing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "crying in litter box",
+          "allow_negation": true
+        },
+        {
+          "phrase": "howling in litter box",
+          "allow_negation": true
+        },
+        {
+          "phrase": "empty litter box trips",
+          "allow_negation": true
+        },
+        {
+          "phrase": "blocked bladder",
+          "allow_negation": true
+        },
+        {
+          "phrase": "urinary blockage",
+          "allow_negation": true
+        },
+        {
+          "phrase": "urinary obstruction",
+          "allow_negation": true
+        },
+        {
+          "phrase": "straining hard",
+          "allow_negation": true
+        },
+        {
+          "phrase": "damp speck",
+          "allow_negation": true
+        },
+        {
+          "phrase": "zero clumps",
+          "allow_negation": false
+        },
+        {
+          "phrase": "no clumps",
+          "allow_negation": false
+        }
       ]
     },
     {
@@ -300,32 +604,197 @@
         "Do NOT hold your cat tightly on its back or side.",
         "Do NOT wait to see if breathing improves at home."
       ],
-      "citations": ["cat_respiratory_01"],
+      "citations": [
+        "cat_respiratory_01"
+      ],
       "bring_packaging": false,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "open mouth breathing", "allow_negation": true},
-        {"phrase": "open-mouth breathing", "allow_negation": true},
-        {"phrase": "breathing with mouth open", "allow_negation": true},
-        {"phrase": "mouth open breathing", "allow_negation": true},
-        {"phrase": "panting like a dog", "allow_negation": true},
-        {"phrase": "belly breathing", "allow_negation": true},
-        {"phrase": "abdominal breathing", "allow_negation": true},
-        {"phrase": "struggling to breathe", "allow_negation": true},
-        {"phrase": "gasping for air", "allow_negation": true},
-        {"phrase": "gasping", "allow_negation": true},
-        {"phrase": "not breathing", "allow_negation": false},
-        {"phrase": "stopped breathing", "allow_negation": false},
-        {"phrase": "cannot breathe", "allow_negation": false},
-        {"phrase": "cant breathe", "allow_negation": false},
-        {"phrase": "can't breathe", "allow_negation": false},
-        {"phrase": "extended neck breathing", "allow_negation": true},
-        {"phrase": "blue gums", "allow_negation": true},
-        {"phrase": "purple gums", "allow_negation": true},
-        {"phrase": "pale gums", "allow_negation": true},
-        {"phrase": "white gums", "allow_negation": true},
-        {"phrase": "blue tongue", "allow_negation": true}
+        {
+          "phrase": "open mouth breathing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "open-mouth breathing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "breathing with mouth open",
+          "allow_negation": true
+        },
+        {
+          "phrase": "mouth open breathing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "panting like a dog",
+          "allow_negation": true
+        },
+        {
+          "phrase": "belly breathing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "abdominal breathing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "struggling to breathe",
+          "allow_negation": true
+        },
+        {
+          "phrase": "gasping for air",
+          "allow_negation": true
+        },
+        {
+          "phrase": "gasping",
+          "allow_negation": true
+        },
+        {
+          "phrase": "not breathing",
+          "allow_negation": false
+        },
+        {
+          "phrase": "stopped breathing",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cannot breathe",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cant breathe",
+          "allow_negation": false
+        },
+        {
+          "phrase": "can't breathe",
+          "allow_negation": false
+        },
+        {
+          "phrase": "extended neck breathing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "blue gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "purple gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pale gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "white gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "blue tongue",
+          "allow_negation": true
+        },
+        {
+          "phrase": "panting with",
+          "allow_negation": true
+        },
+        {
+          "phrase": "panting fast",
+          "allow_negation": true
+        },
+        {
+          "phrase": "panting heavily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "neck stretched out",
+          "allow_negation": true
+        },
+        {
+          "phrase": "wheezing hacks",
+          "allow_negation": true
+        },
+        {
+          "phrase": "wheezing loudly",
+          "allow_negation": true
+        },
+        {
+          "phrase": "breathing fast with",
+          "allow_negation": true
+        },
+        {
+          "phrase": "belly moving",
+          "allow_negation": true
+        },
+        {
+          "phrase": "breaths in a minute",
+          "allow_negation": true
+        },
+        {
+          "phrase": "fast deep breaths",
+          "allow_negation": true
+        },
+        {
+          "phrase": "chest heaving",
+          "allow_negation": true
+        },
+        {
+          "phrase": "silent gagging",
+          "allow_negation": true
+        },
+        {
+          "phrase": "gagging continuously",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pawing hard at her mouth",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pawing her mouth",
+          "allow_negation": true
+        },
+        {
+          "phrase": "something's stuck",
+          "allow_negation": true
+        },
+        {
+          "phrase": "melted ghee",
+          "allow_negation": true
+        },
+        {
+          "phrase": "electrical fire",
+          "allow_negation": true
+        },
+        {
+          "phrase": "soot on his nose",
+          "allow_negation": true
+        },
+        {
+          "phrase": "smoke inhalation",
+          "allow_negation": true
+        },
+        {
+          "phrase": "charger wire",
+          "allow_negation": true
+        },
+        {
+          "phrase": "electrical cord",
+          "allow_negation": true
+        },
+        {
+          "phrase": "submerged",
+          "allow_negation": true
+        },
+        {
+          "phrase": "wet rattling",
+          "allow_negation": true
+        },
+        {
+          "phrase": "tongue looks bluish",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -344,27 +813,93 @@
         "Do NOT give aspirin, paracetamol, or any human pain reliever.",
         "Do NOT delay transport waiting for morning hours."
       ],
-      "citations": ["cat_saddle_thrombus_01"],
+      "citations": [
+        "cat_saddle_thrombus_01"
+      ],
       "bring_packaging": false,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "hind leg paralysis", "allow_negation": true},
-        {"phrase": "hind-leg paralysis", "allow_negation": true},
-        {"phrase": "back legs paralyzed", "allow_negation": true},
-        {"phrase": "back leg paralyzed", "allow_negation": true},
-        {"phrase": "dragging back legs", "allow_negation": true},
-        {"phrase": "dragging hind legs", "allow_negation": true},
-        {"phrase": "cold back paws", "allow_negation": true},
-        {"phrase": "cold hind paws", "allow_negation": true},
-        {"phrase": "cold paws", "allow_negation": true},
-        {"phrase": "saddle thrombus", "allow_negation": true},
-        {"phrase": "unable to walk", "allow_negation": false},
-        {"phrase": "cannot walk", "allow_negation": false},
-        {"phrase": "cant walk", "allow_negation": false},
-        {"phrase": "can't walk", "allow_negation": false},
-        {"phrase": "cannot stand", "allow_negation": false},
-        {"phrase": "unable to stand", "allow_negation": false}
+        {
+          "phrase": "hind leg paralysis",
+          "allow_negation": true
+        },
+        {
+          "phrase": "hind-leg paralysis",
+          "allow_negation": true
+        },
+        {
+          "phrase": "back legs paralyzed",
+          "allow_negation": true
+        },
+        {
+          "phrase": "back leg paralyzed",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dragging back legs",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dragging hind legs",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cold back paws",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cold hind paws",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cold paws",
+          "allow_negation": true
+        },
+        {
+          "phrase": "saddle thrombus",
+          "allow_negation": true
+        },
+        {
+          "phrase": "unable to walk",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cannot walk",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cant walk",
+          "allow_negation": false
+        },
+        {
+          "phrase": "can't walk",
+          "allow_negation": false
+        },
+        {
+          "phrase": "cannot stand",
+          "allow_negation": false
+        },
+        {
+          "phrase": "unable to stand",
+          "allow_negation": false
+        },
+        {
+          "phrase": "back legs are limp",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dragged both back legs",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cold to the touch",
+          "allow_negation": true
+        },
+        {
+          "phrase": "ice cold",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -383,37 +918,287 @@
         "Do NOT dunk a heatstroke cat in ice water.",
         "Do NOT attempt to pull a stuck kitten without veterinary guidance."
       ],
-      "citations": ["cat_seizure_01", "cat_collapse_01", "cat_bleeding_01"],
+      "citations": [
+        "cat_seizure_01",
+        "cat_collapse_01",
+        "cat_bleeding_01"
+      ],
       "bring_packaging": false,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "seizure", "allow_negation": true},
-        {"phrase": "seizures", "allow_negation": true},
-        {"phrase": "seizing", "allow_negation": true},
-        {"phrase": "having fits", "allow_negation": true},
-        {"phrase": "convulsions", "allow_negation": true},
-        {"phrase": "collapse", "allow_negation": true},
-        {"phrase": "collapsed", "allow_negation": true},
-        {"phrase": "unresponsive", "allow_negation": false},
-        {"phrase": "not waking up", "allow_negation": false},
-        {"phrase": "not moving", "allow_negation": false},
-        {"phrase": "unconscious", "allow_negation": true},
-        {"phrase": "severe bleeding", "allow_negation": true},
-        {"phrase": "heavy bleeding", "allow_negation": true},
-        {"phrase": "bleeding heavily", "allow_negation": true},
-        {"phrase": "uncontrolled bleeding", "allow_negation": true},
-        {"phrase": "bleeding wont stop", "allow_negation": false},
-        {"phrase": "bleeding won't stop", "allow_negation": false},
-        {"phrase": "gushing blood", "allow_negation": true},
-        {"phrase": "spurting blood", "allow_negation": true},
-        {"phrase": "blood", "allow_negation": true},
-        {"phrase": "heatstroke", "allow_negation": true},
-        {"phrase": "heat stroke", "allow_negation": true},
-        {"phrase": "dystocia", "allow_negation": true},
-        {"phrase": "stalled labor", "allow_negation": true},
-        {"phrase": "kitten stuck", "allow_negation": true},
-        {"phrase": "stuck kitten", "allow_negation": true}
+        {
+          "phrase": "seizure",
+          "allow_negation": true
+        },
+        {
+          "phrase": "seizures",
+          "allow_negation": true
+        },
+        {
+          "phrase": "seizing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "having fits",
+          "allow_negation": true
+        },
+        {
+          "phrase": "convulsions",
+          "allow_negation": true
+        },
+        {
+          "phrase": "collapse",
+          "allow_negation": true
+        },
+        {
+          "phrase": "collapsed",
+          "allow_negation": true
+        },
+        {
+          "phrase": "unresponsive",
+          "allow_negation": false
+        },
+        {
+          "phrase": "not waking up",
+          "allow_negation": false
+        },
+        {
+          "phrase": "not moving",
+          "allow_negation": false
+        },
+        {
+          "phrase": "unconscious",
+          "allow_negation": true
+        },
+        {
+          "phrase": "severe bleeding",
+          "allow_negation": true
+        },
+        {
+          "phrase": "heavy bleeding",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bleeding heavily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "uncontrolled bleeding",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bleeding wont stop",
+          "allow_negation": false
+        },
+        {
+          "phrase": "bleeding won't stop",
+          "allow_negation": false
+        },
+        {
+          "phrase": "gushing blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "spurting blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "heatstroke",
+          "allow_negation": true
+        },
+        {
+          "phrase": "heat stroke",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dystocia",
+          "allow_negation": true
+        },
+        {
+          "phrase": "stalled labor",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kitten stuck",
+          "allow_negation": true
+        },
+        {
+          "phrase": "stuck kitten",
+          "allow_negation": true
+        },
+        {
+          "phrase": "vomiting blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "throwing up blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "coughing blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "coughing up blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "blood in vomit",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bloody vomit",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bloody fluid",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bloody diarrhea",
+          "allow_negation": true
+        },
+        {
+          "phrase": "peeing blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "blood in urine",
+          "allow_negation": true
+        },
+        {
+          "phrase": "blood everywhere",
+          "allow_negation": true
+        },
+        {
+          "phrase": "lots of blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pool of blood",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bleeding nonstop",
+          "allow_negation": false
+        },
+        {
+          "phrase": "keeled over",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pale bluish gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bluish gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "high rise fall",
+          "allow_negation": true
+        },
+        {
+          "phrase": "balcony railing",
+          "allow_negation": true
+        },
+        {
+          "phrase": "repeated vomiting",
+          "allow_negation": true
+        },
+        {
+          "phrase": "unproductive retching",
+          "allow_negation": true
+        },
+        {
+          "phrase": "trying to throw up",
+          "allow_negation": true
+        },
+        {
+          "phrase": "tarry stool",
+          "allow_negation": true
+        },
+        {
+          "phrase": "abdomen feels hard",
+          "allow_negation": true
+        },
+        {
+          "phrase": "hard like a board",
+          "allow_negation": true
+        },
+        {
+          "phrase": "tummy feels tight",
+          "allow_negation": true
+        },
+        {
+          "phrase": "refuses to stand",
+          "allow_negation": false
+        },
+        {
+          "phrase": "won't stand up",
+          "allow_negation": false
+        },
+        {
+          "phrase": "wont stand up",
+          "allow_negation": false
+        },
+        {
+          "phrase": "barely responds",
+          "allow_negation": false
+        },
+        {
+          "phrase": "wobbling sideways",
+          "allow_negation": true
+        },
+        {
+          "phrase": "breath smells strangely sweet",
+          "allow_negation": true
+        },
+        {
+          "phrase": "smelly pus from her rear",
+          "allow_negation": true
+        },
+        {
+          "phrase": "boiling hot",
+          "allow_negation": true
+        },
+        {
+          "phrase": "raw red skin",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog grabbed my",
+          "allow_negation": true
+        },
+        {
+          "phrase": "stray dog grabbed",
+          "allow_negation": true
+        },
+        {
+          "phrase": "eyelids puffed up",
+          "allow_negation": true
+        },
+        {
+          "phrase": "face and eyelids puffed",
+          "allow_negation": true
+        },
+        {
+          "phrase": "snakebite",
+          "allow_negation": true
+        },
+        {
+          "phrase": "snake bite",
+          "allow_negation": true
+        },
+        {
+          "phrase": "scorpion",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bichhoo",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -430,20 +1215,61 @@
         "Do NOT feed milk, formula, or water to a cold or limp kitten (aspiration risk).",
         "Do NOT apply direct high heat or hot water bottles directly against skin."
       ],
-      "citations": ["cat_neonatal_01"],
+      "citations": [
+        "cat_neonatal_01"
+      ],
       "bring_packaging": false,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "cold kitten", "allow_negation": true},
-        {"phrase": "limp kitten", "allow_negation": true},
-        {"phrase": "newborn kitten cold", "allow_negation": true},
-        {"phrase": "newborn kitten limp", "allow_negation": true},
-        {"phrase": "neonatal kitten cold", "allow_negation": true},
-        {"phrase": "neonatal kitten limp", "allow_negation": true},
-        {"phrase": "kitten is cold and limp", "allow_negation": true},
-        {"phrase": "kitten feels cold", "allow_negation": true},
-        {"phrase": "kitten is limp", "allow_negation": true}
+        {
+          "phrase": "cold kitten",
+          "allow_negation": true
+        },
+        {
+          "phrase": "limp kitten",
+          "allow_negation": true
+        },
+        {
+          "phrase": "newborn kitten cold",
+          "allow_negation": true
+        },
+        {
+          "phrase": "newborn kitten limp",
+          "allow_negation": true
+        },
+        {
+          "phrase": "neonatal kitten cold",
+          "allow_negation": true
+        },
+        {
+          "phrase": "neonatal kitten limp",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kitten is cold and limp",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kitten feels cold",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kitten is limp",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cold and limp",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kitten is cold",
+          "allow_negation": true
+        },
+        {
+          "phrase": "newborn kitten",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -462,22 +1288,57 @@
         "Do NOT let your cat groom pollen off its fur.",
         "Do NOT attempt home remedies or induce vomiting without direct vet instruction."
       ],
-      "citations": ["cat_lily_01"],
+      "citations": [
+        "cat_lily_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "lily", "allow_negation": true},
-        {"phrase": "lilies", "allow_negation": true},
-        {"phrase": "lilium", "allow_negation": true},
-        {"phrase": "hemerocallis", "allow_negation": true},
-        {"phrase": "daylily", "allow_negation": true},
-        {"phrase": "easter lily", "allow_negation": true},
-        {"phrase": "asiatic lily", "allow_negation": true},
-        {"phrase": "tiger lily", "allow_negation": true},
-        {"phrase": "lily pollen", "allow_negation": true},
-        {"phrase": "lily vase water", "allow_negation": true},
-        {"phrase": "vase water", "allow_negation": true}
+        {
+          "phrase": "lily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "lilies",
+          "allow_negation": true
+        },
+        {
+          "phrase": "lilium",
+          "allow_negation": true
+        },
+        {
+          "phrase": "hemerocallis",
+          "allow_negation": true
+        },
+        {
+          "phrase": "daylily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "easter lily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "asiatic lily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "tiger lily",
+          "allow_negation": true
+        },
+        {
+          "phrase": "lily pollen",
+          "allow_negation": true
+        },
+        {
+          "phrase": "lily vase water",
+          "allow_negation": true
+        },
+        {
+          "phrase": "vase water",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -496,25 +1357,124 @@
         "Do NOT induce vomiting at home without direct veterinary instruction.",
         "Do NOT wait for symptoms like brown gums, swelling, or vomiting to start."
       ],
-      "citations": ["cat_paracetamol_01", "cat_nsaid_01"],
+      "citations": [
+        "cat_paracetamol_01",
+        "cat_nsaid_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": true,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "paracetamol", "allow_negation": true},
-        {"phrase": "acetaminophen", "allow_negation": true},
-        {"phrase": "dolo 650", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "dolo650", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "dolo", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "crocin", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "calpol", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "combiflam plus", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "combiflam", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "ibuprofen", "allow_negation": true},
-        {"phrase": "brufen", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "disprin", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "aspirin", "allow_negation": true},
-        {"phrase": "naproxen", "allow_negation": true}
+        {
+          "phrase": "paracetamol",
+          "allow_negation": true
+        },
+        {
+          "phrase": "acetaminophen",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dolo 650",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "dolo650",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "dolo",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "crocin",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "calpol",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "combiflam plus",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "combiflam",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "ibuprofen",
+          "allow_negation": true
+        },
+        {
+          "phrase": "brufen",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "disprin",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "aspirin",
+          "allow_negation": true
+        },
+        {
+          "phrase": "naproxen",
+          "allow_negation": true
+        },
+        {
+          "phrase": "sinarest",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "d cold",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "dcold",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "cheston",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "wikoryl",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "cold and fever tablet",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cough and cold syrup",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cold syrup",
+          "allow_negation": true
+        },
+        {
+          "phrase": "brownish gums",
+          "allow_negation": true
+        },
+        {
+          "phrase": "puffy cheeks",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -533,31 +1493,139 @@
         "Do NOT use insecticidal shampoo.",
         "Do NOT wait for tremors or drooling to appear."
       ],
-      "citations": ["cat_permethrin_01", "cat_pyrethroid_01"],
+      "citations": [
+        "cat_permethrin_01",
+        "cat_pyrethroid_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": true,
       "terms": [
-        {"phrase": "permethrin", "allow_negation": true},
-        {"phrase": "pyrethroid", "allow_negation": true},
-        {"phrase": "dog flea drops", "allow_negation": true},
-        {"phrase": "dog tick drops", "allow_negation": true},
-        {"phrase": "dog spot-on", "allow_negation": true},
-        {"phrase": "dog spot on", "allow_negation": true},
-        {"phrase": "dog flea treatment", "allow_negation": true},
-        {"phrase": "dog tick medicine", "allow_negation": true},
-        {"phrase": "all out", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "allout", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "good knight", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "goodknight", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "mortein", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "hit spray", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "kala hit", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "lal hit", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "baygon", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "mosquito coil", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "mosquito liquidator", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "mosquito spray", "allow_negation": true, "verify_strip_label": true}
+        {
+          "phrase": "permethrin",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pyrethroid",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog flea drops",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog tick drops",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog spot-on",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog spot on",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog flea treatment",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog tick medicine",
+          "allow_negation": true
+        },
+        {
+          "phrase": "all out",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "allout",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "good knight",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "goodknight",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "mortein",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "hit spray",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "kala hit",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "lal hit",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "baygon",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "mosquito coil",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "mosquito liquidator",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "mosquito spray",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "laxman rekha",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "cypermethrin",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cockroach chalk",
+          "allow_negation": true
+        },
+        {
+          "phrase": "spot on flea",
+          "allow_negation": true
+        },
+        {
+          "phrase": "tick flea spot on",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dog tick spot on",
+          "allow_negation": true
+        },
+        {
+          "phrase": "spot on pipette",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dead cockroach",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -574,19 +1642,45 @@
         "Do NOT induce vomiting at home without veterinary direction.",
         "Do NOT assume cooked or tiny amounts are safe for cats."
       ],
-      "citations": ["cat_allium_01"],
+      "citations": [
+        "cat_allium_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "onion", "allow_negation": true},
-        {"phrase": "onions", "allow_negation": true},
-        {"phrase": "garlic", "allow_negation": true},
-        {"phrase": "chive", "allow_negation": true},
-        {"phrase": "chives", "allow_negation": true},
-        {"phrase": "shallot", "allow_negation": true},
-        {"phrase": "scallion", "allow_negation": true},
-        {"phrase": "leek", "allow_negation": true}
+        {
+          "phrase": "onion",
+          "allow_negation": true
+        },
+        {
+          "phrase": "onions",
+          "allow_negation": true
+        },
+        {
+          "phrase": "garlic",
+          "allow_negation": true
+        },
+        {
+          "phrase": "chive",
+          "allow_negation": true
+        },
+        {
+          "phrase": "chives",
+          "allow_negation": true
+        },
+        {
+          "phrase": "shallot",
+          "allow_negation": true
+        },
+        {
+          "phrase": "scallion",
+          "allow_negation": true
+        },
+        {
+          "phrase": "leek",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -603,17 +1697,50 @@
         "Do NOT wait for bleeding or neurological signs to appear.",
         "Do NOT induce vomiting unless specifically instructed by a veterinarian."
       ],
-      "citations": ["cat_rodenticide_01"],
+      "citations": [
+        "cat_rodenticide_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "rat poison", "allow_negation": true},
-        {"phrase": "mouse poison", "allow_negation": true},
-        {"phrase": "rodenticide", "allow_negation": true},
-        {"phrase": "bromadiolone", "allow_negation": true},
-        {"phrase": "zinc phosphide", "allow_negation": true},
-        {"phrase": "ratol", "allow_negation": true, "verify_strip_label": true}
+        {
+          "phrase": "rat poison",
+          "allow_negation": true
+        },
+        {
+          "phrase": "mouse poison",
+          "allow_negation": true
+        },
+        {
+          "phrase": "rodenticide",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bromadiolone",
+          "allow_negation": true
+        },
+        {
+          "phrase": "zinc phosphide",
+          "allow_negation": true
+        },
+        {
+          "phrase": "ratol",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "rat bait",
+          "allow_negation": true
+        },
+        {
+          "phrase": "ratkill",
+          "allow_negation": true
+        },
+        {
+          "phrase": "half chewed mouse",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -630,14 +1757,29 @@
         "Do NOT wait for staggering, vomiting, or lethargy.",
         "Do NOT let your cat groom paws or fur that touched spilled coolant."
       ],
-      "citations": ["cat_antifreeze_01"],
+      "citations": [
+        "cat_antifreeze_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "antifreeze", "allow_negation": true},
-        {"phrase": "ethylene glycol", "allow_negation": true},
-        {"phrase": "radiator coolant", "allow_negation": true}
+        {
+          "phrase": "antifreeze",
+          "allow_negation": true
+        },
+        {
+          "phrase": "ethylene glycol",
+          "allow_negation": true
+        },
+        {
+          "phrase": "radiator coolant",
+          "allow_negation": true
+        },
+        {
+          "phrase": "green puddle",
+          "allow_negation": true
+        }
       ]
     },
     {
@@ -655,20 +1797,406 @@
         "Do NOT induce vomiting at home.",
         "Do NOT apply oils, balms, or steam vapor rubs directly to a cat."
       ],
-      "citations": ["cat_essential_oils_01"],
+      "citations": [
+        "cat_essential_oils_01"
+      ],
       "bring_packaging": true,
       "is_human_otc_drug": false,
       "is_dog_product_hazard": false,
       "terms": [
-        {"phrase": "vicks vaporub", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "vaporub", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "vicks", "allow_negation": true, "verify_strip_label": true},
-        {"phrase": "essential oil", "allow_negation": true},
-        {"phrase": "essential oils", "allow_negation": true},
-        {"phrase": "tea tree oil", "allow_negation": true},
-        {"phrase": "eucalyptus oil", "allow_negation": true},
-        {"phrase": "peppermint oil", "allow_negation": true},
-        {"phrase": "camphor", "allow_negation": true}
+        {
+          "phrase": "vicks vaporub",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "vaporub",
+          "allow_negation": true,
+          "verify_strip_label": true
+        },
+        {
+          "phrase": "vicks",
+          "allow_negation": true,
+          "verify_strip_label": true,
+          "exact_only": true
+        },
+        {
+          "phrase": "essential oil",
+          "allow_negation": true
+        },
+        {
+          "phrase": "essential oils",
+          "allow_negation": true
+        },
+        {
+          "phrase": "tea tree oil",
+          "allow_negation": true
+        },
+        {
+          "phrase": "eucalyptus oil",
+          "allow_negation": true
+        },
+        {
+          "phrase": "peppermint oil",
+          "allow_negation": true
+        },
+        {
+          "phrase": "camphor",
+          "allow_negation": true
+        }
+      ]
+    },
+    {
+      "id": "killer_linear_foreign_body",
+      "category": "feline_silent_killer",
+      "urgency": "ER Now",
+      "label": "Suspected Linear Foreign Body (String / Thread / Ribbon / Needle)",
+      "immediate_action": "Go to a 24/7 emergency vet immediately. Swallowed thread, ribbon, or needles can anchor and tear intestines.",
+      "safe_steps_tonight": [
+        "Keep your cat calm inside a secure carrier so it cannot pull at the string.",
+        "Bring a matching sample of the thread or ribbon to show thickness."
+      ],
+      "what_not_to_do": [
+        "NEVER pull a string, thread, or ribbon hanging from the mouth or anus.",
+        "Do NOT induce vomiting at home."
+      ],
+      "citations": [
+        "cat_linear_fb_string_01"
+      ],
+      "bring_packaging": false,
+      "is_human_otc_drug": false,
+      "is_dog_product_hazard": false,
+      "terms": [
+        {
+          "phrase": "sewing thread",
+          "allow_negation": true
+        },
+        {
+          "phrase": "swallowed needle",
+          "allow_negation": true
+        },
+        {
+          "phrase": "needle and thread",
+          "allow_negation": true
+        },
+        {
+          "phrase": "thread sticking out",
+          "allow_negation": true
+        },
+        {
+          "phrase": "string hanging",
+          "allow_negation": true
+        },
+        {
+          "phrase": "ribbon hanging",
+          "allow_negation": true
+        },
+        {
+          "phrase": "thread hanging",
+          "allow_negation": true
+        },
+        {
+          "phrase": "gift ribbon",
+          "allow_negation": true
+        }
+      ]
+    },
+    {
+      "id": "toxin_cleaners_corrosives",
+      "category": "fatal_feline_toxin",
+      "urgency": "ER Now",
+      "label": "Household Cleaner, Phenol, Bleach, or Corrosive Acid Exposure",
+      "immediate_action": "Go to a 24/7 emergency vet immediately. Floor disinfectants, phenols, bleaches, and toilet acids burn feline mouths and airways.",
+      "safe_steps_tonight": [
+        "Move your cat to fresh air away from wet floors and photograph the exact bottle label.",
+        "Prevent your cat from grooming contaminated paws or fur."
+      ],
+      "what_not_to_do": [
+        "Do NOT induce vomiting (corrosives burn again coming back up).",
+        "Do NOT give milk, oil, salt water, or home remedies."
+      ],
+      "citations": [
+        "cat_cleaners_phenols_01"
+      ],
+      "bring_packaging": true,
+      "is_human_otc_drug": false,
+      "is_dog_product_hazard": false,
+      "terms": [
+        {
+          "phrase": "dettol",
+          "allow_negation": true
+        },
+        {
+          "phrase": "savlon",
+          "allow_negation": true
+        },
+        {
+          "phrase": "phenyl",
+          "allow_negation": true
+        },
+        {
+          "phrase": "lizol",
+          "allow_negation": true
+        },
+        {
+          "phrase": "harpic",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bleach",
+          "allow_negation": true
+        },
+        {
+          "phrase": "benzalkonium",
+          "allow_negation": true
+        },
+        {
+          "phrase": "laundry capsule",
+          "allow_negation": true
+        },
+        {
+          "phrase": "laundry pod",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bathroom disinfectant",
+          "allow_negation": true
+        }
+      ]
+    },
+    {
+      "id": "toxin_minoxidil_topicals",
+      "category": "fatal_feline_toxin",
+      "urgency": "ER Now",
+      "label": "Topical Minoxidil, Pain Balm, or Prescription Skin Cream Exposure",
+      "immediate_action": "Go to a 24/7 emergency vet immediately. Even trace minoxidil, fluorouracil, or topical NSAID/essential-oil balms can be fatal to cats.",
+      "safe_steps_tonight": [
+        "Separate your cat from treated skin, pillows, or tubes and bring the exact packaging.",
+        "Note the approximate time of contact even if your cat looks normal right now."
+      ],
+      "what_not_to_do": [
+        "Do NOT wait for symptoms to start before calling emergency care.",
+        "Do NOT induce vomiting at home."
+      ],
+      "citations": [
+        "cat_minoxidil_01",
+        "cat_pain_gels_01"
+      ],
+      "bring_packaging": true,
+      "is_human_otc_drug": false,
+      "is_dog_product_hazard": false,
+      "terms": [
+        {
+          "phrase": "minoxidil",
+          "allow_negation": true
+        },
+        {
+          "phrase": "rogaine",
+          "allow_negation": true
+        },
+        {
+          "phrase": "fluorouracil",
+          "allow_negation": true
+        },
+        {
+          "phrase": "psoriasis cream",
+          "allow_negation": true
+        },
+        {
+          "phrase": "volini",
+          "allow_negation": true
+        },
+        {
+          "phrase": "moov",
+          "allow_negation": true,
+          "exact_only": true
+        },
+        {
+          "phrase": "iodex",
+          "allow_negation": true
+        },
+        {
+          "phrase": "diclofenac",
+          "allow_negation": true
+        }
+      ]
+    },
+    {
+      "id": "toxin_human_rx_supplements",
+      "category": "fatal_feline_toxin",
+      "urgency": "ER Now",
+      "label": "Human Prescription Drug, Dewormer, or High-Dose Vitamin D3 Exposure",
+      "immediate_action": "Go to a 24/7 emergency vet immediately. Human antidepressants, dewormers, and high-dose Vitamin D3 can cause severe organ or neurologic injury.",
+      "safe_steps_tonight": [
+        "Bring the exact strip, bottle, or sachet showing strength (mg or IU).",
+        "Keep your cat in a calm, dim carrier during transport."
+      ],
+      "what_not_to_do": [
+        "Do NOT wait for symptoms to appear or give extra doses.",
+        "Do NOT induce vomiting at home."
+      ],
+      "citations": [
+        "cat_ssri_antidepressants_01",
+        "cat_vitd_iron_01"
+      ],
+      "bring_packaging": true,
+      "is_human_otc_drug": true,
+      "is_dog_product_hazard": false,
+      "terms": [
+        {
+          "phrase": "antidepressant",
+          "allow_negation": true
+        },
+        {
+          "phrase": "escitalopram",
+          "allow_negation": true
+        },
+        {
+          "phrase": "sertraline",
+          "allow_negation": true
+        },
+        {
+          "phrase": "fluoxetine",
+          "allow_negation": true
+        },
+        {
+          "phrase": "albendazole",
+          "allow_negation": true
+        },
+        {
+          "phrase": "vitamin d3",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cholecalciferol",
+          "allow_negation": true
+        },
+        {
+          "phrase": "60000 iu",
+          "allow_negation": true
+        },
+        {
+          "phrase": "60,000 iu",
+          "allow_negation": true
+        }
+      ]
+    },
+    {
+      "id": "toxin_mothballs_hydrocarbons_misc",
+      "category": "fatal_feline_toxin",
+      "urgency": "ER Now",
+      "label": "Mothball, Hydrocarbon, Toxic Plant, Battery, Vape, Dough, or Chocolate Exposure",
+      "immediate_action": "Go to a 24/7 emergency vet immediately. This substance carries acute systemic, corrosive, or aspiration risk in cats.",
+      "safe_steps_tonight": [
+        "Remove remaining material safely and bring the wrapper, bottle, plant clipping, or matching battery.",
+        "Keep your cat calm and ventilated during transport."
+      ],
+      "what_not_to_do": [
+        "Do NOT induce vomiting with hydrogen peroxide or salt water.",
+        "Do NOT force milk or home remedies down the throat."
+      ],
+      "citations": [
+        "cat_mothballs_01",
+        "cat_hydrocarbons_01",
+        "cat_button_batteries_zinc_01",
+        "cat_sago_oleander_01"
+      ],
+      "bring_packaging": true,
+      "is_human_otc_drug": false,
+      "is_dog_product_hazard": false,
+      "terms": [
+        {
+          "phrase": "mothball",
+          "allow_negation": true
+        },
+        {
+          "phrase": "mothballs",
+          "allow_negation": true
+        },
+        {
+          "phrase": "naphthalene",
+          "allow_negation": true
+        },
+        {
+          "phrase": "paint thinner",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kerosene",
+          "allow_negation": true
+        },
+        {
+          "phrase": "turpentine",
+          "allow_negation": true
+        },
+        {
+          "phrase": "button battery",
+          "allow_negation": true
+        },
+        {
+          "phrase": "cr2032",
+          "allow_negation": true
+        },
+        {
+          "phrase": "sago palm",
+          "allow_negation": true
+        },
+        {
+          "phrase": "oleander",
+          "allow_negation": true
+        },
+        {
+          "phrase": "kaner",
+          "allow_negation": true
+        },
+        {
+          "phrase": "vape pod",
+          "allow_negation": true
+        },
+        {
+          "phrase": "e liquid",
+          "allow_negation": true
+        },
+        {
+          "phrase": "nicotine",
+          "allow_negation": true
+        },
+        {
+          "phrase": "weed chocolate",
+          "allow_negation": true
+        },
+        {
+          "phrase": "dark chocolate",
+          "allow_negation": true
+        },
+        {
+          "phrase": "chocolate wrapper",
+          "allow_negation": true
+        },
+        {
+          "phrase": "chocolate brownie",
+          "allow_negation": true
+        },
+        {
+          "phrase": "raw yeast",
+          "allow_negation": true
+        },
+        {
+          "phrase": "yeast dough",
+          "allow_negation": true
+        },
+        {
+          "phrase": "pizza dough",
+          "allow_negation": true
+        },
+        {
+          "phrase": "bread dough",
+          "allow_negation": true
+        },
+        {
+          "phrase": "hydrogen peroxide",
+          "allow_negation": true
+        }
       ]
     }
   ]

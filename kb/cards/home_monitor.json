@@ -19,7 +19,15 @@
       "Multiple hairballs/vomits in 24 hours",
       "Lethargy or refusing food"
     ],
-    "keywords": ["hairball", "furball", "coughed up hair", "one hairball", "longhair", "purring", "grooming"],
+    "keywords": [
+      "hairball",
+      "furball",
+      "coughed up hair",
+      "one hairball",
+      "longhair",
+      "purring",
+      "grooming"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/danger-hairballs",
     "last_verified_date": "2026-12-28"
@@ -43,7 +51,15 @@
       "Open-mouth breathing or wheezing",
       "Blood from the nose or eye swelling"
     ],
-    "keywords": ["sneezed twice", "sneezed once", "occasional sneeze", "dust", "chheenk", "playing normally", "eating well"],
+    "keywords": [
+      "sneezed twice",
+      "sneezed once",
+      "occasional sneeze",
+      "dust",
+      "chheenk",
+      "playing normally",
+      "eating well"
+    ],
     "source_org": "Cats Protection",
     "source_url": "https://www.cats.org.uk/help-and-advice/health",
     "last_verified_date": "2026-12-28"
@@ -67,7 +83,16 @@
       "Refusing food or water alongside excessive sleepiness",
       "Pale gums or rapid breathing at rest"
     ],
-    "keywords": ["sleeping slightly more", "extra sleep", "napping", "resting", "zoomies", "dreaming", "whiskers twitch", "snoring"],
+    "keywords": [
+      "sleeping slightly more",
+      "extra sleep",
+      "napping",
+      "resting",
+      "zoomies",
+      "dreaming",
+      "whiskers twitch",
+      "snoring"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/understanding-cat-behaviour/",
     "last_verified_date": "2026-12-28"
@@ -91,7 +116,16 @@
       "Raw, bleeding, or balding skin patches",
       "Head tilt or balance trouble"
     ],
-    "keywords": ["ear scratch", "grooming", "shedding", "claw sheath", "fur", "normal", "scratching post", "clean ears"],
+    "keywords": [
+      "ear scratch",
+      "grooming",
+      "shedding",
+      "claw sheath",
+      "fur",
+      "normal",
+      "scratching post",
+      "clean ears"
+    ],
     "source_org": "Cats Protection",
     "source_url": "https://www.cats.org.uk/help-and-advice/cat-behaviour",
     "last_verified_date": "2026-12-28"
@@ -115,7 +149,16 @@
       "Repeated vomiting or watery diarrhea",
       "Lethargy or hiding"
     ],
-    "keywords": ["picky eating", "new food", "wet food", "kibble", "diet change", "hiccups", "fast eating", "treat jar"],
+    "keywords": [
+      "picky eating",
+      "new food",
+      "wet food",
+      "kibble",
+      "diet change",
+      "hiccups",
+      "fast eating",
+      "treat jar"
+    ],
     "source_org": "WSAVA",
     "source_url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
     "last_verified_date": "2026-12-28"
@@ -137,7 +180,16 @@
     "red_flags_to_escalate": [
       "Any suspected nibble, pollen transfer, or vase-water lick immediately becomes ER Now"
     ],
-    "keywords": ["are lilies safe", "lily safe", "buy lilies", "bouquet safe", "easter lily", "cat-safe flowers", "preventive", "toxic plants"],
+    "keywords": [
+      "are lilies safe",
+      "lily safe",
+      "buy lilies",
+      "bouquet safe",
+      "easter lily",
+      "cat-safe flowers",
+      "preventive",
+      "toxic plants"
+    ],
     "source_org": "ASPCA Animal Poison Control",
     "source_url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants",
     "last_verified_date": "2026-12-28"
@@ -159,7 +211,16 @@
     "red_flags_to_escalate": [
       "Any actual ingestion of human OTC drugs, onion/garlic, or chocolate immediately becomes ER Now"
     ],
-    "keywords": ["can cats eat garlic", "is onion toxic", "safe foods", "pyaz safe", "lahsun safe", "chocolate safe", "preventive", "kitchen safety"],
+    "keywords": [
+      "can cats eat garlic",
+      "is onion toxic",
+      "safe foods",
+      "pyaz safe",
+      "lahsun safe",
+      "chocolate safe",
+      "preventive",
+      "kitchen safety"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
     "last_verified_date": "2026-12-28"
@@ -181,9 +242,597 @@
     "red_flags_to_escalate": [
       "Any direct licking, spraying, or application onto a cat immediately becomes ER Now"
     ],
-    "keywords": ["all out safe", "good knight safe", "essential oils safe", "diffuser safe", "mosquito repellent", "dog flea drops safe", "preventive", "household safety"],
+    "keywords": [
+      "all out safe",
+      "good knight safe",
+      "essential oils safe",
+      "diffuser safe",
+      "mosquito repellent",
+      "dog flea drops safe",
+      "preventive",
+      "household safety"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/keeping-cats-safe/",
     "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_normal_breathing_rate_01",
+    "title": "Normal Resting Breathing Check (15-30 Breaths/Min)",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "When a healthy cat is deeply asleep or calmly resting in a cool room, gentle silent belly/chest rises typically stay around 15-30 breaths per minute (note: exact normal cutoff should be confirmed against your clinic's reference sheet). Checking while asleep gives peace of mind without disturbing your cat.",
+    "safe_steps_tonight": [
+      "Wait until your cat is truly resting quietly or asleep—not purring, sniffing, or fresh off zoomies.",
+      "Count 1 full inhale + exhale rise as 1 breath for 30 seconds, then multiply by 2 (or count for a full 60 seconds).",
+      "Jot the number, time, and room temperature in a quick note to share with your vet if ever needed.",
+      "Re-check in 15-20 minutes if your cat just finished playing or felt briefly hot."
+    ],
+    "do_not_do": [
+      "Never count breaths while your cat is purring—purring inflates the reading.",
+      "Never wake a sleeping cat with bright flashes or poking to test alertness.",
+      "Never ignore effort/open-mouth breathing even if the raw count looks borderline."
+    ],
+    "red_flags_to_escalate": [
+      "Persistent sleeping rate clearly above 30 breaths/min on repeat quiet checks",
+      "Open-mouth breathing, belly-heaving effort, or crouching upright refusing to lie down",
+      "Bluish, grey, or pale gums or audible wheezing/rattling"
+    ],
+    "keywords": [
+      "breathing rate",
+      "resting respiratory rate",
+      "15-30",
+      "normal breathing",
+      "sleep breathing",
+      "breaths per minute"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_regurg_fast_eat_01",
+    "title": "One-Time Fast-Eating Regurgitation (Undigested Food)",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "A single quiet tube of mostly undigested food appearing minutes after gobbling dinner—with zero belly heaving and an alert, hungry cat right afterward—often happens from eating too fast. Monitor tonight and switch to slower portions tomorrow.",
+    "safe_steps_tonight": [
+      "Clean up safely and check the pile for any string, grass, plant leaves, or plastic.",
+      "Wait 1-2 hours before offering a very small meal, keeping fresh water available.",
+      "Notice tonight whether your cat stays playful, rests comfortably, and keeps the next tiny meal down.",
+      "Try a flat plate, puzzle feeder, or split smaller meals tomorrow if fast eating keeps happening."
+    ],
+    "do_not_do": [
+      "Never punish or scold a cat for making a mess.",
+      "Never ignore repeated episodes in one night—multiple bring-ups need vet attention.",
+      "Never give human antacids or anti-nausea pills."
+    ],
+    "red_flags_to_escalate": [
+      "A second or third vomit/regurgitation tonight or inability to keep water down",
+      "Blood, black flecks, string, or plant pieces in the pile",
+      "Lethargy, hiding, drooling, abdominal pain, or sudden refusal to eat next meal"
+    ],
+    "keywords": [
+      "scarf and barf",
+      "fast eating",
+      "undigested food",
+      "one time vomit",
+      "regurgitation",
+      "gobbling"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_hiccups_water_cough_01",
+    "title": "Brief Hiccups or One-Time Post-Water Cough",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "A quick hiccup spell (especially in young kittens after eating fast) or a single tiny cough right after gulping water can settle within minutes. If breathing looks totally effortless right afterward, simply observe.",
+    "safe_steps_tonight": [
+      "Give your cat space to sit calmly and catch its breath without crowding.",
+      "Verify the bowl has fresh clean water and nothing fell into it (like hair, bugs, or cleaner spray).",
+      "Check smooth silent breathing once settled—no open mouth or belly heaving.",
+      "Offer smaller slower meals tomorrow if hiccups follow wolfing kibble."
+    ],
+    "do_not_do": [
+      "Never tap sharply on the back, startle, or blow air into a cat's face to stop hiccups.",
+      "Never tilt your cat upside down or pour water down the throat.",
+      "Never dismiss repeat coughing fits as mere water-sipping."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated coughing, gagging, pawing at mouth, or inability to settle",
+      "Open-mouth breathing, wheezing, noisy airflow, or bluish gums",
+      "Hiccup-like spasms lasting over an hour or paired with vomiting/weakness"
+    ],
+    "keywords": [
+      "hiccups",
+      "water cough",
+      "cough after drinking",
+      "kitten hiccups",
+      "sneezed in water"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_night_zoomies_01",
+    "title": "Normal 2 AM Zoomies (Healthy Play Burst)",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Cats are naturally active around dusk and pre-dawn, so sudden sprinting, chirping, and puffy-tail leaping at 2 AM in a young healthy cat is usually normal energy release—as long as your cat settles smoothly and shows zero distress.",
+    "safe_steps_tonight": [
+      "Clear breakable mugs, stray hair ties, ribbons, and open chargers off racing paths.",
+      "Avoid chasing or wrestling loudly at 2 AM if you want quieter nights; redirect energy tomorrow with evening wand play before dinner.",
+      "Double-check balcony nets, latches, and doors stay locked so high-speed leaps stay safe.",
+      "Notice normal smooth breathing and calm grooming once the sprint finishes."
+    ],
+    "do_not_do": [
+      "Never shine laser pointers into eyes or leave wand strings out unattended overnight.",
+      "Never punish normal nocturnal play or shut a cat into a dark cramped cabinet.",
+      "Never confuse frantic disoriented running with a seizure or toxin agitation."
+    ],
+    "red_flags_to_escalate": [
+      "Staggering, crashing into walls, dilated pupils with tremors, or sudden howling in pain",
+      "Open-mouth panting that does not settle quickly after resting",
+      "Repeated night pacing/crying in a senior cat (schedule morning vet check)"
+    ],
+    "keywords": [
+      "zoomies",
+      "2 am running",
+      "crazy running",
+      "night play",
+      "hyper at night",
+      "frenetic"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_happy_purr_drool_01",
+    "title": "Happy Drooling While Purring or Kneading",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Some deeply relaxed cats drop a few clear, odorless water-like droplets while purring, kneading blankets, and cuddling—a normal quirk when it stops right after cuddle time and the cat eats and plays normally.",
+    "safe_steps_tonight": [
+      "Confirm drooling only happens during relaxed purring/cuddling and stops once your cat walks away.",
+      "Smell the breath casually from a safe distance and check appetite at next mealtime for normal chewing.",
+      "Keep a soft washable towel on the bed for cuddle sessions.",
+      "Switch to a morning dental check only if drooling starts happening outside cuddle time or smells foul."
+    ],
+    "do_not_do": [
+      "Never force the mouth open aggressively to look for a problem when your cat acts totally happy.",
+      "Never shrug off sudden new thick drooling in a cat that never drooled before.",
+      "Never ignore access to toxic plants, cleaners, or pain balms on your hands."
+    ],
+    "red_flags_to_escalate": [
+      "Thick, ropey, smelly, or blood-tinged drool while not purring",
+      "Pawing at mouth, gagging, hiding, vomiting, or refusing food",
+      "Tremors, wobbliness, or sudden drooling after licking skin/balms/cleaners"
+    ],
+    "keywords": [
+      "happy drool",
+      "purring drool",
+      "kneading drool",
+      "making biscuits",
+      "dribble cuddle"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_mild_stress_change_01",
+    "title": "Mild Stress After Moving, Guests or Routine Changes",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Cats love predictability, so shifting furniture, festive guests, loud crackers, or a new home often causes quiet hiding under the bed or shy eating for a night. Note that stress can also flare latent respiratory signs (like sneezing or watery eyes) over the next few days.",
+    "safe_steps_tonight": [
+      "Set up one quiet room with water, familiar food, litter box, and a cardboard box hideout away from guests and noise.",
+      "Close windows behind sturdy netting and play low soft background sound if fireworks or traffic boom outside.",
+      "Let your cat come out entirely on its own schedule—avoid dragging it out for photos.",
+      "Check tomorrow morning that food went down and urine clumps appeared in the box."
+    ],
+    "do_not_do": [
+      "Never force guests or kids to cuddle a hiding cat.",
+      "Never use human calming pills, lavender/essential-oil diffusers, or random herbal sprays.",
+      "Never ignore complete fasting past 24 hours (especially in overweight cats)."
+    ],
+    "red_flags_to_escalate": [
+      "Zero eating for more than 24 hours or zero urine in the litter box",
+      "Open-mouth panting/breathing, shivering, collapse, or pale gums",
+      "Thick yellow/green eye or nose discharge, repeated vomiting, or bloody stool"
+    ],
+    "keywords": [
+      "moving stress",
+      "guests",
+      "hiding",
+      "diwali noise",
+      "crackers",
+      "new home",
+      "shy cat",
+      "stress"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/feline-respiratory-disease-complex-feline-viral-rhinotracheitis-feline-calicivirus",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_catnip_reaction_01",
+    "title": "Brief Excited or Silly Catnip Reaction",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Sniffing or rolling in plain catnip commonly triggers 5-15 minutes of goofy rolling, bunny-kicking, zoomies, chin rubbing, or mild temporary silliness, followed by a calm nap. That brief response is harmless as long as the product is pure catnip.",
+    "safe_steps_tonight": [
+      "Put the catnip pouch away in a closed cabinet once play finishes so your cat does not eat a huge heap.",
+      "Confirm the pouch contains pure dried catnip leaf only—no added essential oils or human herbs.",
+      "Give quiet space and fresh water as your cat winds down.",
+      "Keep play safe away from open balconies, stairs, or sharp table edges."
+    ],
+    "do_not_do": [
+      "Never offer catnip essential oil drops—concentrated oils are unsafe for cats.",
+      "Never mix up catnip with cannabis, tea leaves, or kitchen spices.",
+      "Never wake or chase a zoned-out cat right after playtime."
+    ],
+    "red_flags_to_escalate": [
+      "Wobbliness, tremors, drooling, or dilated pupils lasting longer than an hour",
+      "Repeated vomiting, diarrhea, seizures, or unresponsiveness",
+      "Any suspicion the product was cannabis, incense, or essential oil instead of catnip"
+    ],
+    "keywords": [
+      "catnip",
+      "hyper catnip",
+      "rolling",
+      "catnip drool",
+      "silly cat",
+      "silvervine"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_milk_upset_once_01",
+    "title": "One-Time Mild Stomach Upset After Milk or Dairy",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Most adult cats lose the enzyme to digest milk sugar (lactose), so lapping stray cow's milk, chai milk, curd, or paneer often leads to a single soft poop or brief tummy rumble. In a bright, playful adult cat, monitor overnight and skip dairy going forward.",
+    "safe_steps_tonight": [
+      "Keep dairy bowls, sweets, ice cream, and milky tea strictly out of reach.",
+      "Keep fresh clean water available and feed regular cat food lightly if hungry.",
+      "Verify your cat stays alert, playful, and comfortable without extra trips to the litter box.",
+      "Switch to a morning vet check only if loose poop continues into tomorrow."
+    ],
+    "do_not_do": [
+      "Never give milk again as a treat, hydration aid, or home remedy.",
+      "Never offer milk sweetened with sugar, chocolate, saffron, nuts, or artificial sweeteners.",
+      "Never give human stomach/anti-diarrhea tablets."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated watery or bloody diarrhea, vomiting, or loss of appetite",
+      "Weakness, hiding, dehydration signs, or pale gums (especially in kittens)",
+      "Swollen painful belly or inability to keep water down"
+    ],
+    "keywords": [
+      "milk",
+      "cow milk",
+      "dairy",
+      "curd",
+      "paneer",
+      "soft poop milk",
+      "lactose",
+      "chai milk"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_mild_chin_acne_01",
+    "title": "Mild Black Specks on Chin (Possible Chin Acne)",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Dry black pepper-like specks on a cat's chin—without swelling, oozing, pain, or scratching—are commonly mild feline chin acne or food-oil buildup (often linked to scratched plastic bowls). This can stay on home watch and be mentioned at the next routine vet visit.",
+    "safe_steps_tonight": [
+      "Plan to swap plastic food/water bowls for shallow stainless steel or ceramic dishes and wash them daily.",
+      "Gently wipe the chin once tonight with a clean plain soft cloth dampened in warm water if your cat stays calm.",
+      "Compare against flea dirt by dabbing specks on a wet white tissue—red-brown stains mean fleas rather than chin oil.",
+      "Take a clear photo so you can track whether spots stay mild or spread."
+    ],
+    "do_not_do": [
+      "Never squeeze, pick, or pop blackheads—you can trigger painful deep infection.",
+      "Never apply human acne washes, salicylic acid, benzoyl peroxide, Dettol, or alcohol swabs.",
+      "Never apply heavy oils or turmeric paste."
+    ],
+    "red_flags_to_escalate": [
+      "Chin becoming swollen, red, hot, bleeding, crusty, or oozing pus (book morning vet)",
+      "Pawing intensely at chin, pain eating, or swollen lower lip",
+      "Spreading bald patches on ears/face (possible ringworm)"
+    ],
+    "keywords": [
+      "chin acne",
+      "black specks chin",
+      "cat blackheads",
+      "dirty chin",
+      "plastic bowl",
+      "chin dots"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_warm_ears_dry_nose_01",
+    "title": "Warm Ears or Dry Nose Myth (Alone Without Other Signs)",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Ear warmth and nose moisture flip naturally all day with naps, sunny tiles, room heat, and grooming—neither one reliably tells you whether a cat has a fever. If your cat eats, plays, pees, and breathes normally, simply monitor.",
+    "safe_steps_tonight": [
+      "Judge the whole cat instead: bright eyes, normal appetite, playful or normal sleep, smooth breathing, and normal litter clumps.",
+      "Keep fresh water available and ensure the room has comfortable airflow (especially during hot Indian summers).",
+      "Check ears gently only if your cat shakes the head or scratches them.",
+      "Let a vet take a proper safe thermometer check if sluggishness or poor appetite shows up tomorrow."
+    ],
+    "do_not_do": [
+      "Never give paracetamol or fever reducers based on warm ears or a dry nose.",
+      "Never soak or splash cold water on a happy resting cat to cool it down.",
+      "Never push a human glass thermometer inside a cat at home without vet instruction."
+    ],
+    "red_flags_to_escalate": [
+      "Open-mouth panting, drooling, wobbliness, or extreme heat exposure (ER heatstroke)",
+      "Hiding, refusal to eat/drink, vomiting, shivering, or pale gums",
+      "Yellow/green nose or eye discharge or fast resting breathing"
+    ],
+    "keywords": [
+      "warm ears",
+      "dry nose",
+      "hot ears",
+      "fever myth",
+      "nose dry",
+      "cat temperature"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_human_meds_01",
+    "title": "Prevention: Locking Up Human Meds, Cold Pills & Supplements",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Cats are small, cannot metabolize many human drugs (such as acetaminophen, ibuprofen, or amphetamines), and swallow stray pills or supplements like Vitamin D3 quickly. One locked cabinet beats every late-night emergency.",
+    "safe_steps_tonight": [
+      "Store all tablets, syrups, supplements, and topical creams inside a closed high cabinet or latched box—never open on nightstands.",
+      "Take human pills over a sink or towel so dropped fragments never vanish under beds.",
+      "Keep guest handbags, travel pouches, and weekly pill organizers zipped and off sofas/floors.",
+      "Save your nearest 24-hour emergency vet phone number in your favorites tonight."
+    ],
+    "do_not_do": [
+      "Never leave blister strips, weekly Vitamin D3 sachets, or pain balms on low bedside tables.",
+      "Never assume a closed flip-top bottle is cat-proof if knocked off a counter.",
+      "Never store pet meds right next to look-alike human bottles."
+    ],
+    "red_flags_to_escalate": [
+      "Any missing pill, chewed foil strip, or open supplement bottle on the floor",
+      "Sudden drooling, vomiting, facial/paw swelling, weakness, or unusual breathing"
+    ],
+    "keywords": [
+      "prevention",
+      "human meds",
+      "medicine safety",
+      "pill safety",
+      "nightstand",
+      "balm safety"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_indian_floors_01",
+    "title": "Prevention: Cat-Safe Floor & Bathroom Cleaning in Indian Homes",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Alcohols, bleaches, phenols, and strong acids found in everyday Indian home cleaners pose skin, paw-licking, and fume hazards to cats. Simple dry-and-rinse routines keep homes clean without exposing curious paws.",
+    "safe_steps_tonight": [
+      "Shut your cat out of rooms while mopping and until floors are completely dry with fans running and windows netted open.",
+      "Close bathroom doors and toilet lids every time after applying Harpic or bleach—never leave soaking mop buckets uncovered.",
+      "Rinse mopped floors with plain clean water if using any strong disinfectant, and ask household help not to swap cleaners without checking labels.",
+      "Store all Dettol, Savlon, Phenyl, Lizol, and Harpic bottles inside latched high shelves."
+    ],
+    "do_not_do": [
+      "Never mix Harpic/acids with bleach or ammonia cleaners.",
+      "Never leave wet puddles or open phenyl/acid mugs on bathroom floors.",
+      "Never spray strong essential-oil air fresheners or plug-in potpourri at cat nose height."
+    ],
+    "red_flags_to_escalate": [
+      "Wet pawprints leading away from a mop bucket or open toilet bowl",
+      "Drooling, sneezing/coughing, squinting, vomiting, or mouth redness after cleaning"
+    ],
+    "keywords": [
+      "prevention",
+      "indian floor cleaning",
+      "mop safety",
+      "phenyl safety",
+      "lizol",
+      "harpic",
+      "dettol",
+      "maid instructions"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/en/special-pet-topics/poisoning/household-hazards",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_indian_balcony_01",
+    "title": "Prevention: Cat-Safe Indian Balcony & Ornamental Plants",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Many popular houseplants and ornamental balcony greens contain irritating calcium oxalate crystals, while true lilies are deadly to cats and some garden shrubs carry serious systemic toxins. Audit every pot, bouquet, and festival flower garland before bringing it inside.",
+    "safe_steps_tonight": [
+      "Verify every potted plant and incoming festive bouquet by exact botanical name—not just nursery nicknames—against a trusted vet plant database.",
+      "Keep all unknown bouquets, true lilies/daylilies, and suspect ornamental shrubs (including sago palm or oleander/kaner) completely outside your home.",
+      "Place heavy wide-bottomed pots safely away from ledges so excited leaps do not knock soil or stems down.",
+      "Offer safe cat grass in a dedicated tray only if vetted safe and pesticide-free."
+    ],
+    "do_not_do": [
+      "Never trust a nursery tag reading pet-friendly or non-toxic without checking the scientific name.",
+      "Never let cats sip vase water or sniff floral arrangements on dining tables.",
+      "Never leave dropped petals or garden trimmings on balcony tiles."
+    ],
+    "red_flags_to_escalate": [
+      "Chewed leaves, pollen smudges on nose/fur, or overturned bouquet vase",
+      "Drooling, oral pawing, vomiting, hiding, or changes in drinking/urination"
+    ],
+    "keywords": [
+      "prevention",
+      "indian balcony",
+      "plants",
+      "bouquet",
+      "money plant",
+      "kaner",
+      "sago palm",
+      "safe plants"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_minoxidil_01",
+    "title": "Prevention: Topical Minoxidil Transfer Safety",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Because topical minoxidil can cause signs of heart failure in cats through tiny accidental transfers (skin absorption or fur grooming), households using hair-regrowth solutions need strict barrier habits every single night.",
+    "safe_steps_tonight": [
+      "Apply minoxidil inside a closed bathroom away from your cat, rinse the sink immediately, and scrub hands well with soap and water afterward.",
+      "Wear a clean cap or bonnet to bed, or switch to a freshly washed pillowcase every time, and keep your cat out of the bedroom until the scalp is fully dry.",
+      "Store droppers, sprays, and foams inside a latched high cabinet and wrap discarded cotton swabs inside a tied bag in a lidded bin.",
+      "Ask your human dermatologist whether oral alternatives fit your situation if strict separation from a cuddly cat feels unrealistic."
+    ],
+    "do_not_do": [
+      "Never let your cat groom your hair, beard, forehead, neck, or hands after application.",
+      "Never set used droppers or foam caps openly on bathroom counters.",
+      "Never share pillows or bedsheets wet with hair solution."
+    ],
+    "red_flags_to_escalate": [
+      "Any confirmed lick of scalp, pillow, dropper, or treated skin",
+      "Labored/open-mouth breathing, weakness, vomiting, or collapse"
+    ],
+    "keywords": [
+      "prevention",
+      "minoxidil safety",
+      "hair loss spray",
+      "pillow safety",
+      "transfer",
+      "rogaine"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_kitten_night_01",
+    "title": "Prevention: Healthy Weaned Kitten Overnight Safety Check",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "Curious weaned kittens find gaps behind appliances, open buckets, electric cords, tiny batteries, and thread fast—and deteriorate quicker than adult cats when chilled or dehydrated. A two-minute bedtime sweep prevents most midnight emergencies.",
+    "safe_steps_tonight": [
+      "Set up a cozy, warm, kitten-proof room with plain soft bedding, fresh shallow water, low-sided litter box (avoid clumping clay if kitten still tastes litter), and kitten food.",
+      "Close washing-machine drums, fridge gaps, toilet lids, buckets, balcony doors, and window latches before sleeping.",
+      "Unplug dangling charger cords and clear rubber bands, jewelry, coins, buttons, and string toys.",
+      "Check briefly each night and morning for bright eyes, warm paws, eager eating, and clean box output."
+    ],
+    "do_not_do": [
+      "Never leave open water buckets, balconies, or unscreened windows accessible overnight.",
+      "Never feed cow's milk or leave adult-cat dog/human meds within leap reach.",
+      "Never use electric heating pads directly under immobile or tiny kittens without safe escape space."
+    ],
+    "red_flags_to_escalate": [
+      "Cold ears/paws, crying constantly, refusing meals, or sudden limpness",
+      "Watery/bloody diarrhea, repeated vomiting, or pale gums"
+    ],
+    "keywords": [
+      "prevention",
+      "kitten safety",
+      "kitten overnight",
+      "kitten proofing",
+      "weaned kitten",
+      "bedtime check"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_string_nets_01",
+    "title": "Prevention: String Hazards & Balcony/Window Netting Safety",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "In Indian high-rises, unnetted balconies/sliding windows create deadly high-rise fall risks, while everyday items like sewing thread, rakhi/mauli cords, wand toys, kite manja, hair ties, and blinds cords trigger choking or gut-slicing emergencies.",
+    "safe_steps_tonight": [
+      "Inspect balcony pigeon nets and window meshes weekly for chewed holes, rusted zip ties, loose top corners, or gaps wider than a kitten's head.",
+      "Store wand toys, ribbons, sewing kits, needles, floss, rubber bands, and kite string inside latched drawers right after use.",
+      "Tie up dangling curtain pulls, saree tassels, and blind cords well above jumping height.",
+      "Never rely on tilting windows or narrow grille bars alone—cats squeeze easily wherever their head fits."
+    ],
+    "do_not_do": [
+      "Never leave wand strings, wool balls, or gift ribbons out as overnight solo toys.",
+      "Never trust flimsy mosquito mesh frames to hold a leaping cat's full weight.",
+      "Never leave balcony doors cracked open for breeze without locked cat-rated netting."
+    ],
+    "red_flags_to_escalate": [
+      "Torn net gap with a missing cat or fall from any height (ER_NOW)",
+      "Swallowed/chewed thread, ribbon, rubber band, or hanging string (never pull)"
+    ],
+    "keywords": [
+      "prevention",
+      "balcony net",
+      "pigeon net",
+      "string safety",
+      "window mesh",
+      "high rise",
+      "rakhi",
+      "wand toy"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_preventive_male_litter_01",
+    "title": "Prevention: Daily Male Cat Litter Box Check",
+    "category": "home_monitor",
+    "urgency_ceiling": "Home Monitor",
+    "summary": "A 30-second nightly scoop check is the earliest warning tool for male cats, helping you spot shrinking urine clumps, pinkish color, strong odor, or skipped pee hours before a painful blockage becomes a silent emergency.",
+    "safe_steps_tonight": [
+      "Scoop at the same time each night and count normal-sized firm urine clumps (usually multiple clumps per 24 hours; know your own cat's baseline).",
+      "Keep at least one litter box per cat plus one extra in quiet spots, and offer fresh water bowls + wet food to support hydration.",
+      "Check clump shape/size quietly—shrinking cherry-sized drops or totally dry litter calls for close watching.",
+      "Notice relaxed posture, zero crying, and normal stool alongside urine output."
+    ],
+    "do_not_do": [
+      "Never skip scooping for multiple days—dirty boxes hide missing pee clumps and trigger box avoidance.",
+      "Never lock a cat away from its box overnight or use heavily scented/dusty litters.",
+      "Never wait overnight if your male cat squats repeatedly with zero urine."
+    ],
+    "red_flags_to_escalate": [
+      "Straining repeatedly with zero urine or tiny drops, crying in box, or licking penis (ER urinary blockage)",
+      "Dry litter box beyond 18-24 hours, vomiting, hiding, or tight painful belly"
+    ],
+    "keywords": [
+      "prevention",
+      "male cat",
+      "litter box check",
+      "urine clump",
+      "daily check",
+      "blockage prevention"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
   }
 ]

@@ -20,7 +20,21 @@
       "Licking pollen off whiskers or coat",
       "Drinking any amount of lily vase water"
     ],
-    "keywords": ["lily", "lilies", "lilly", "lilium", "hemerocallis", "daylily", "easter lily", "asiatic lily", "tiger lily", "pollen", "vase water", "bouquet", "kidney"],
+    "keywords": [
+      "lily",
+      "lilies",
+      "lilly",
+      "lilium",
+      "hemerocallis",
+      "daylily",
+      "easter lily",
+      "asiatic lily",
+      "tiger lily",
+      "pollen",
+      "vase water",
+      "bouquet",
+      "kidney"
+    ],
     "source_org": "ASPCA Animal Poison Control",
     "source_url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants/easter-lily",
     "last_verified_date": "2026-12-28"
@@ -46,7 +60,20 @@
       "Brown, muddy, or pale gums",
       "Swelling of the face or paws, rapid breathing, or collapse"
     ],
-    "keywords": ["paracetamol", "acetaminophen", "dolo", "dolo 650", "dolo650", "crocin", "calpol", "paracetmol", "fever tablet", "bukhar", "dawa", "human painkiller"],
+    "keywords": [
+      "paracetamol",
+      "acetaminophen",
+      "dolo",
+      "dolo 650",
+      "dolo650",
+      "crocin",
+      "calpol",
+      "paracetmol",
+      "fever tablet",
+      "bukhar",
+      "dawa",
+      "human painkiller"
+    ],
     "source_org": "Merck Veterinary Manual",
     "source_url": "https://www.merckvetmanual.com/toxicology/toxicities-from-human-drugs/acetaminophen-toxicosis-in-animals",
     "last_verified_date": "2026-12-28"
@@ -72,7 +99,20 @@
       "Vomiting, dark tarry stool, or abdominal pain",
       "Weakness, pale gums, or reduced urination"
     ],
-    "keywords": ["ibuprofen", "brufen", "combiflam", "combflam", "combiflam plus", "aspirin", "disprin", "naproxen", "nsaid", "painkiller", "limping", "dard"],
+    "keywords": [
+      "ibuprofen",
+      "brufen",
+      "combiflam",
+      "combflam",
+      "combiflam plus",
+      "aspirin",
+      "disprin",
+      "naproxen",
+      "nsaid",
+      "painkiller",
+      "limping",
+      "dard"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
     "last_verified_date": "2026-12-28"
@@ -98,7 +138,19 @@
       "Ear twitching, shivering, or uncoordinated walking",
       "Drooling, high body temperature, or seizures"
     ],
-    "keywords": ["permethrin", "dog flea drops", "dog tick drops", "dog spot-on", "dog spot on", "dog flea treatment", "dog tick medicine", "spot-on", "tremors", "pissu", "chichad"],
+    "keywords": [
+      "permethrin",
+      "dog flea drops",
+      "dog tick drops",
+      "dog spot-on",
+      "dog spot on",
+      "dog flea treatment",
+      "dog tick medicine",
+      "spot-on",
+      "tremors",
+      "pissu",
+      "chichad"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/permethrin-poisoning/",
     "last_verified_date": "2026-12-28"
@@ -124,7 +176,23 @@
       "Excessive drooling, squinting, or pawing at the face",
       "Muscle tremors, wobbliness, or labored breathing"
     ],
-    "keywords": ["all out", "allout", "good knight", "goodknight", "mortein", "hit", "hit spray", "kala hit", "lal hit", "baygon", "mosquito coil", "mosquito liquidator", "refill", "pyrethroid", "insecticide"],
+    "keywords": [
+      "all out",
+      "allout",
+      "good knight",
+      "goodknight",
+      "mortein",
+      "hit",
+      "hit spray",
+      "kala hit",
+      "lal hit",
+      "baygon",
+      "mosquito coil",
+      "mosquito liquidator",
+      "refill",
+      "pyrethroid",
+      "insecticide"
+    ],
     "source_org": "ASPCA Animal Poison Control",
     "source_url": "https://www.aspca.org/pet-care/animal-poison-control",
     "last_verified_date": "2026-12-28"
@@ -150,7 +218,23 @@
       "Dark orange or reddish urine",
       "Sudden weakness, lethargy, or rapid breathing"
     ],
-    "keywords": ["onion", "onions", "garlic", "chives", "shallot", "scallion", "leek", "pyaz", "pyaaz", "lahsun", "lehsun", "dal tadka", "gravy", "broth", "allium"],
+    "keywords": [
+      "onion",
+      "onions",
+      "garlic",
+      "chives",
+      "shallot",
+      "scallion",
+      "leek",
+      "pyaz",
+      "pyaaz",
+      "lahsun",
+      "lehsun",
+      "dal tadka",
+      "gravy",
+      "broth",
+      "allium"
+    ],
     "source_org": "Merck Veterinary Manual",
     "source_url": "https://www.merckvetmanual.com/toxicology/food-hazards/garlic-and-onion-toxicosis-in-animals",
     "last_verified_date": "2026-12-28"
@@ -176,7 +260,18 @@
       "Weakness, pale gums, bruising, or unexplained bleeding",
       "Tremors, wobbliness, or garlic-like odor on breath"
     ],
-    "keywords": ["rat poison", "mouse poison", "rodenticide", "chuha maarne ki dawa", "chuha dawa", "ratol", "bromadiolone", "zinc phosphide", "bait", "poison"],
+    "keywords": [
+      "rat poison",
+      "mouse poison",
+      "rodenticide",
+      "chuha maarne ki dawa",
+      "chuha dawa",
+      "ratol",
+      "bromadiolone",
+      "zinc phosphide",
+      "bait",
+      "poison"
+    ],
     "source_org": "Merck Veterinary Manual",
     "source_url": "https://www.merckvetmanual.com/toxicology/rodenticide-poisoning/overview-of-rodenticide-poisoning",
     "last_verified_date": "2026-12-28"
@@ -202,7 +297,16 @@
       "Wobbly walking resembling intoxication",
       "Vomiting, extreme thirst, or reduced urination"
     ],
-    "keywords": ["antifreeze", "ethylene glycol", "radiator coolant", "coolant", "garage", "puddle", "car fluid", "kidney"],
+    "keywords": [
+      "antifreeze",
+      "ethylene glycol",
+      "radiator coolant",
+      "coolant",
+      "garage",
+      "puddle",
+      "car fluid",
+      "kidney"
+    ],
     "source_org": "ASPCA Animal Poison Control",
     "source_url": "https://www.aspca.org/pet-care/animal-poison-control",
     "last_verified_date": "2026-12-28"
@@ -228,7 +332,20 @@
       "Excessive drooling, squinting, or coughing",
       "Unsteady gait, tremors, or labored breathing"
     ],
-    "keywords": ["vicks", "vicks vaporub", "vaporub", "essential oil", "essential oils", "tea tree oil", "eucalyptus oil", "peppermint oil", "camphor", "menthol", "diffuser", "kapoor"],
+    "keywords": [
+      "vicks",
+      "vicks vaporub",
+      "vaporub",
+      "essential oil",
+      "essential oils",
+      "tea tree oil",
+      "eucalyptus oil",
+      "peppermint oil",
+      "camphor",
+      "menthol",
+      "diffuser",
+      "kapoor"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/essential-oils-and-cats/",
     "last_verified_date": "2026-12-28"
@@ -253,7 +370,16 @@
       "Repeated vomiting or diarrhea",
       "Muscle tremors or seizures"
     ],
-    "keywords": ["chocolate", "dark chocolate", "cocoa", "coffee", "caffeine", "tea leaves", "energy drink", "brownie"],
+    "keywords": [
+      "chocolate",
+      "dark chocolate",
+      "cocoa",
+      "coffee",
+      "caffeine",
+      "tea leaves",
+      "energy drink",
+      "brownie"
+    ],
     "source_org": "Merck Veterinary Manual",
     "source_url": "https://www.merckvetmanual.com/toxicology/food-hazards/chocolate-toxicosis-in-animals",
     "last_verified_date": "2026-12-28"
@@ -278,7 +404,20 @@
       "Walking through wet phenyl or bleach and licking paws",
       "Vomiting, lethargy, or decreased urination"
     ],
-    "keywords": ["grape", "grapes", "raisin", "raisins", "kishmish", "phenyl", "bleach", "detergent", "floor cleaner", "harpic", "lizol", "chemical"],
+    "keywords": [
+      "grape",
+      "grapes",
+      "raisin",
+      "raisins",
+      "kishmish",
+      "phenyl",
+      "bleach",
+      "detergent",
+      "floor cleaner",
+      "harpic",
+      "lizol",
+      "chemical"
+    ],
     "source_org": "ASPCA Animal Poison Control",
     "source_url": "https://www.aspca.org/pet-care/animal-poison-control",
     "last_verified_date": "2026-12-28"
@@ -303,9 +442,506 @@
       "Repeated vomiting or refusal to drink",
       "Uncertainty whether the plant could be a true lily"
     ],
-    "keywords": ["pothos", "money plant", "dieffenbachia", "peace lily", "houseplant", "indoor plant", "leaf", "drooling", "chewed plant"],
+    "keywords": [
+      "pothos",
+      "money plant",
+      "dieffenbachia",
+      "peace lily",
+      "houseplant",
+      "indoor plant",
+      "leaf",
+      "drooling",
+      "chewed plant"
+    ],
     "source_org": "ASPCA Animal Poison Control",
     "source_url": "https://www.aspca.org/pet-care/animal-poison-control/toxic-and-non-toxic-plants",
     "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_cleaners_phenols_01",
+    "title": "Floor Cleaners, Phenols, Bleach & Toilet Acids",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Indian floor and bathroom cleaners (Dettol, Savlon, Phenyl, Lizol, Harpic, bleach) can contain alcohols, bleaches, corrosives, phenols, or strong acids that irritate or burn a cat's mouth, skin, paws, and stomach. Cats absorb chemicals through skin and swallow residues while grooming wet fur.",
+    "safe_steps_tonight": [
+      "Move your cat to a clean, well-ventilated room away from the spill or wet floor.",
+      "Call an emergency vet immediately and photograph the exact bottle ingredient label.",
+      "If liquid is on paws or fur and your cat is calm, rinse gently with plain lukewarm water only while protecting yourself from bites; otherwise wrap in a towel and take straight to the vet.",
+      "If wet fumes are present, air out the bathroom or floor before anyone re-enters."
+    ],
+    "do_not_do": [
+      "Never induce vomiting, especially with hydrogen peroxide, as corrosives burn again coming back up.",
+      "Never mix Harpic or acid cleaners with bleach, which releases dangerous chlorine gas.",
+      "Never use solvents or household soaps to strip cleaner off fur.",
+      "Never give milk, oil, home charcoal, or human medicines."
+    ],
+    "red_flags_to_escalate": [
+      "Drooling, gagging, pawing at mouth, or visible mouth/tongue redness or ulcers",
+      "Coughing, noisy breathing, open-mouth breathing, or bluish gums",
+      "Vomiting, lethargy, hiding, stumbling, or collapse",
+      "Swollen or blinking/squinting eyes after splash exposure"
+    ],
+    "keywords": [
+      "dettol",
+      "savlon",
+      "phenyl",
+      "lizol",
+      "harpic",
+      "bleach",
+      "floor cleaner",
+      "toilet cleaner",
+      "acid"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/en/special-pet-topics/poisoning/household-hazards",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_minoxidil_01",
+    "title": "Topical Minoxidil (Hair-Growth Solutions & Foams)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Topical minoxidil hair-regrowth liquid or foam is dangerous to cats even through tiny transfers from pillowcases, hands, or licked skin. Exposure can lead to signs of heart failure, affecting both the heart and breathing.",
+    "safe_steps_tonight": [
+      "Keep your cat completely separated from treated hair, pillows, droppers, and hands.",
+      "Call an emergency vet right away even if your cat looks completely normal right now.",
+      "Bring or photograph the exact minoxidil bottle, noting strength and approximate time of contact.",
+      "Transport your cat in a quiet, dark, ventilated carrier wrapped gently in a towel."
+    ],
+    "do_not_do": [
+      "Never wait to see if symptoms start before calling a vet.",
+      "Never induce vomiting at home with hydrogen peroxide.",
+      "Never let your cat lick your scalp, neck, beard, or pillow overnight."
+    ],
+    "red_flags_to_escalate": [
+      "Fast, labored, or open-mouth breathing",
+      "Weakness, collapsing, pale or bluish gums",
+      "Vomiting, drooling, hiding, or sudden refusal to eat",
+      "Crouched upright posture struggling to catch breath"
+    ],
+    "keywords": [
+      "minoxidil",
+      "rogaine",
+      "hair serum",
+      "hair growth",
+      "pillow",
+      "baldness spray",
+      "heart"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_pain_gels_01",
+    "title": "Topical Pain Gels & Balms (Volini, Moov, Iodex, Diclofenac)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Indian pain gels and balms often combine topical NSAIDs (like diclofenac in Volini and Moov Strong), salicylate-yielding wintergreen oil, turpentine, eucalyptus, clove, or menthol. Cats cannot safely clear these compounds and may absorb them via skin or swallow them while grooming.",
+    "safe_steps_tonight": [
+      "Wash your hands thoroughly with plain soap and water and block access to treated bedding or clothes.",
+      "Call an emergency vet immediately and share a clear photo of the exact tube label (check whether Moov is Ayurvedic ointment or diclofenac gel).",
+      "If gel got directly onto fur and the cat is safe to handle, gently blot excess with a clean cloth before rushing to the vet.",
+      "Keep the cat calm in a warm, quiet carrier for transport."
+    ],
+    "do_not_do": [
+      "Never apply Ayurvedic or herbal pain balms to a cat's sore leg, nose, or fur.",
+      "Never induce vomiting with hydrogen peroxide.",
+      "Never use solvents or methylated spirits to wipe balm off fur."
+    ],
+    "red_flags_to_escalate": [
+      "Drooling, vomiting, diarrhea, or black/bloody stool",
+      "Sudden weakness, hiding, wobbliness, tremors, or low body temperature",
+      "Pale gums, heavy breathing, or sharp drop in appetite or urination",
+      "Facial redness, eye squinting, or mouth pawing"
+    ],
+    "keywords": [
+      "volini",
+      "moov",
+      "iodex",
+      "diclofenac",
+      "pain balm",
+      "wintergreen",
+      "zandu",
+      "amrutanjan",
+      "eucalyptus"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_indian_cold_pills_01",
+    "title": "Indian Cold & Flu Pills (Sinarest, D-Cold Total, Cheston Cold, Wikoryl)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "All four common Indian cold tablets contain paracetamol (acetaminophen), and just one tablet can be fatal to a cat because a cat's liver pathways quickly overload and form toxic byproducts. They also pack decongestants (phenylephrine), antihistamines, or caffeine that add extra heart and nervous-system risk.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately—this is a time-critical emergency even if your cat swallowed a tiny piece or half-tablet.",
+      "Collect the exact blister strip, remaining pills, and any vomit to show the vet.",
+      "Count how many tablets are missing and note the exact product variant (for example, Wikoryl vs. Wikoryl 10).",
+      "Keep your cat quiet and stress-free in a dark carrier while heading to the clinic."
+    ],
+    "do_not_do": [
+      "Never wait for symptoms to show up—liver and red-blood-cell damage escalate rapidly.",
+      "Never induce vomiting at home with hydrogen peroxide.",
+      "Never give any human cold medicine, syrup, or pediatric drop to a cat."
+    ],
+    "red_flags_to_escalate": [
+      "Brownish, muddy, pale, or bluish gums",
+      "Swelling of the face, lips, or paws",
+      "Fast or open-mouth breathing, weakness, or collapse",
+      "Drooling, vomiting, loss of appetite, or restlessness/racing heart"
+    ],
+    "keywords": [
+      "sinarest",
+      "d-cold",
+      "d cold total",
+      "cheston cold",
+      "wikoryl",
+      "cold tablet",
+      "paracetamol",
+      "phenylephrine",
+      "flu pill"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_mothballs_01",
+    "title": "Mothballs & Camphor Repellents (Naphthalene, Paradichlorobenzene, Camphor)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Indian wardrobe mothballs and camphor tablets can look like bouncy toys to cats. Whether chewed, licked, or sniffed in enclosed cupboards, their exact chemical varies by pack and any suspected exposure requires urgent vet triage.",
+    "safe_steps_tonight": [
+      "Remove remaining mothballs or camphor blocks from cupboards and floor immediately.",
+      "Call an emergency vet right away and save the packet or a remaining ball in a sealed bag (do not inhale deeply).",
+      "Air out any closed cupboard or room where fumes built up.",
+      "Monitor your cat closely during transport in a calm, ventilated carrier."
+    ],
+    "do_not_do": [
+      "Never induce vomiting with hydrogen peroxide at home.",
+      "Never assume white scented balls are harmless herbal balls without checking the package.",
+      "Never give oil, milk, or activated charcoal without vet direction."
+    ],
+    "red_flags_to_escalate": [
+      "Vomiting, drooling, or mothball/camphor odor on breath",
+      "Pale, yellow, or muddy-brown gums or sudden dark urine",
+      "Weakness, wobbly walking, tremors, or seizures",
+      "Trouble breathing or extreme hiding"
+    ],
+    "keywords": [
+      "mothballs",
+      "naphthalene",
+      "paradichlorobenzene",
+      "camphor",
+      "kapoor",
+      "odour ball",
+      "cupboard ball"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/toxicology-introduction/principles-of-toxicosis-treatment-in-animals",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_insecticides_sprays_01",
+    "title": "Cockroach Chalk, Garden Sprays & Pesticides (Organophosphates, Laxman Rekha)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Insecticide chalks like Laxman Rekha (cypermethrin), sister sprays (propoxur), anti-cockroach gels (fipronil), and garden organophosphate sprays can poison cats via paws, fur grooming, breathing fumes, or eating poisoned bugs.",
+    "safe_steps_tonight": [
+      "Move your cat away from chalk lines, sprayed surfaces, or dead insects immediately.",
+      "Call an emergency vet and bring or photograph the exact pack (chalk vs. spray vs. gel contain different chemicals).",
+      "Ventilate sprayed rooms and prevent your cat from walking across untreated residues.",
+      "If dry chalk dust is on paws and your cat tolerates handling safely, gently wipe with a plain damp cloth before going to the vet."
+    ],
+    "do_not_do": [
+      "Never use solvents, Dettol, or harsh cleaners to wipe insecticide off fur.",
+      "Never induce vomiting with hydrogen peroxide.",
+      "Never allow your cat to chase or eat dying cockroaches or sprayed ants."
+    ],
+    "red_flags_to_escalate": [
+      "Muscle tremors, ear twitching, staggering, or seizures",
+      "Heavy drooling, tearing eyes, vomiting, or diarrhea",
+      "Pinpoint pupils, extreme agitation, or sudden weakness",
+      "Fast, labored, or open-mouth breathing"
+    ],
+    "keywords": [
+      "laxman rekha",
+      "cockroach chalk",
+      "cypermethrin",
+      "propoxur",
+      "fipronil",
+      "organophosphate",
+      "hit spray",
+      "garden spray",
+      "pesticide"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/toxicology-introduction/principles-of-toxicosis-treatment-in-animals",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_ssri_antidepressants_01",
+    "title": "Human Antidepressants (SSRIs & Mood Medications)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Cats can swallow human antidepressant pills or capsules dropped on bedroom floors or nightstands. Even small amounts of mood medications can affect a cat's nervous system, heart rate, temperature, and alertness.",
+    "safe_steps_tonight": [
+      "Search the floor around beds and nightstands carefully and sweep up any dropped fragments.",
+      "Call an emergency vet right away with the exact drug name, milligram strength on the strip, and number missing.",
+      "Keep your cat in a dim, quiet room or carrier to limit over-stimulation on the way to the clinic.",
+      "Note the earliest possible time the pill could have been swallowed."
+    ],
+    "do_not_do": [
+      "Never wait for signs to appear before calling the vet.",
+      "Never induce vomiting at home with hydrogen peroxide.",
+      "Never give sedatives, human allergy meds, or herbal calming drops."
+    ],
+    "red_flags_to_escalate": [
+      "Wide pupils, extreme restlessness, pacing, or vocalizing",
+      "Tremors, stiff legs, wobbliness, or seizures",
+      "Heavy drooling, vomiting, diarrhea, or unusually warm body",
+      "Severe sleepiness or unresponsiveness"
+    ],
+    "keywords": [
+      "antidepressant",
+      "ssri",
+      "sertraline",
+      "fluoxetine",
+      "escitalopram",
+      "mood pill",
+      "sleeping pill"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/general-treatment-of-poisoning",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_button_batteries_zinc_01",
+    "title": "Button Batteries & Zinc Coins",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Swallowed button batteries (from toys, remotes, kitchen scales, or hearing aids) can burn through throat or stomach tissue quickly, while certain coins release harmful metals in stomach acid. Treat any missing battery or suspected coin swallow as an immediate emergency.",
+    "safe_steps_tonight": [
+      "Check toys, remotes, watches, and LED tea lights to confirm what size or type is missing.",
+      "Call an emergency vet immediately—X-rays are typically needed to locate the object before deciding next steps.",
+      "Transport your cat gently in a padded carrier with a towel, keeping the cat calm and upright if comfortable.",
+      "Bring a matching spare battery or packaging to show exact size and chemistry."
+    ],
+    "do_not_do": [
+      "Never induce vomiting with hydrogen peroxide—a battery can lodge in or re-burn the throat.",
+      "Never give activated charcoal when a physical obstruction or caustic burn is suspected.",
+      "Never wait overnight to see if it passes in the litter box."
+    ],
+    "red_flags_to_escalate": [
+      "Pawing at mouth, repeated gagging, drooling, or trouble swallowing",
+      "Vomiting (especially with blood) or sudden refusal to eat",
+      "Pale gums, weakness, lethargy, or belly pain",
+      "Dark or tarry stool or yellowish eyes/gums"
+    ],
+    "keywords": [
+      "button battery",
+      "coin battery",
+      "cell battery",
+      "zinc coin",
+      "remote battery",
+      "swallowed coin",
+      "battery"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/toxicology-introduction/principles-of-toxicosis-treatment-in-animals",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_sago_oleander_01",
+    "title": "Sago Palm & Oleander (Kaner)",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Sago palm (ornamental cycad) and oleander (kaner, common on Indian balconies, parks, and temple offerings) are both high-risk ornamental plants where even small nibbles of leaves, flowers, stems, or seeds can trigger life-threatening illness.",
+    "safe_steps_tonight": [
+      "Pull your cat away from the plant immediately and sweep up fallen petals, seeds, or chewed leaf bits.",
+      "Call an emergency vet right away—do not wait for vomiting or drooling to start.",
+      "Take a clear photo of the entire plant (leaves, stem, flowers, and seeds) or seal a clipping inside a bag for identification.",
+      "Keep your cat indoors and calm in a carrier while traveling to the vet."
+    ],
+    "do_not_do": [
+      "Never assume a dry petal, dropped seed, or vase water is harmless.",
+      "Never induce vomiting at home with hydrogen peroxide.",
+      "Never dismiss one nibble because the cat acts hungry right now."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated vomiting, heavy drooling, or bloody diarrhea",
+      "Weakness, wobbliness, tremors, or seizures",
+      "Irregular heartbeat cues such as sudden collapse or pale gums",
+      "Yellowish gums/eyes, unusual lethargy, or refusal to eat"
+    ],
+    "keywords": [
+      "sago palm",
+      "cycad",
+      "oleander",
+      "kaner",
+      "nerium",
+      "balcony plant",
+      "temple flower",
+      "toxic plant"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/poisonous-plants/houseplants-and-ornamentals-toxic-to-animals",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_nicotine_cannabis_01",
+    "title": "Nicotine, Vapes, Tobacco & Cannabis",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Cigarette butts, gutkha/chewing tobacco pouches, nicotine gums/patches, vape pods/e-liquid, and cannabis edibles or smoke residue can rapidly affect a cat's breathing, heart, balance, and alertness. Concentrated vape liquids and edibles carry especially sharp risk.",
+    "safe_steps_tonight": [
+      "Remove your cat from smoky rooms and secure all ashtrays, pods, pouches, or edibles.",
+      "Call an emergency vet immediately and be completely honest about the exact substance—vets only need facts to treat your cat safely.",
+      "Check if edibles also contained chocolate, raisins, or xylitol, and bring the wrapper or vape bottle.",
+      "Keep lighting low and noise minimal while transporting your cat in a carrier."
+    ],
+    "do_not_do": [
+      "Never hide what was eaten out of embarrassment—delays risk serious harm.",
+      "Never try to walk off wobbliness or let a sedated cat sleep it off overnight.",
+      "Never induce vomiting with hydrogen peroxide."
+    ],
+    "red_flags_to_escalate": [
+      "Staggering, head bobbing, dilated pupils, or flinching at touch/light",
+      "Heavy drooling, vomiting, diarrhea, or urine dribbling",
+      "Very slow or rapid breathing, tremors, or seizures",
+      "Pale gums, extreme limpness, or unresponsiveness"
+    ],
+    "keywords": [
+      "nicotine",
+      "vape",
+      "e-liquid",
+      "cigarette",
+      "tobacco",
+      "gutkha",
+      "cannabis",
+      "bhang",
+      "weed",
+      "edible"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/poisoning/general-treatment-of-poisoning",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_alcohol_dough_xylitol_01",
+    "title": "Alcohol, Raw Yeast Dough & Xylitol",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Alcoholic drinks, alcohol-based sanitizers/cleaners, and fermenting raw bread or pizza yeast dough can harm a cat's stomach, blood sugar, and nervous system, while xylitol (a sugar-free sweetener in some gums, peanut butters, and human meds) needs urgent verification with a vet.",
+    "safe_steps_tonight": [
+      "Take away the bowl, glass, dough ball, sanitizer, or sugar-free pack immediately.",
+      "Call an emergency vet and estimate how much was licked or eaten plus exact ingredients from the wrapper.",
+      "Keep your cat warm, quiet, and closely watched inside a ventilated carrier.",
+      "Check whether the swallowed item also contains raisins, chocolate, or strong essential oils."
+    ],
+    "do_not_do": [
+      "Never wait for raw yeast dough to rise in the belly before heading in.",
+      "Never induce vomiting with hydrogen peroxide at home.",
+      "Never give human coffee, sugar water, or home remedies without vet instructions."
+    ],
+    "red_flags_to_escalate": [
+      "Swollen, tight, or painful belly or repeated unproductive retching",
+      "Staggering, severe lethargy, weakness, tremors, or seizures",
+      "Vomiting, drooling, or unusually slow/shallow breathing",
+      "Unresponsiveness or collapse"
+    ],
+    "keywords": [
+      "alcohol",
+      "sanitizer",
+      "raw dough",
+      "yeast dough",
+      "bread dough",
+      "xylitol",
+      "sugar-free",
+      "chewing gum",
+      "liquor"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/en/special-pet-topics/poisoning/household-hazards",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_vitd_iron_01",
+    "title": "Vitamin D3 (Cholecalciferol) & Iron Supplements",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "High-strength Vitamin D3 capsules/sachets (cholecalciferol, common in Indian households) disrupt calcium balance and can calcify kidneys within 72 hours, while human iron tablets can irritate the gut and harm internal organs. Any dropped pill or sachet lick warrants an immediate vet call.",
+    "safe_steps_tonight": [
+      "Recover the exact sachet, vial, or bottle to check IU or mg strength (such as high-dose weekly Vitamin D3 packs).",
+      "Call an emergency vet right away—do not wait for signs, because Vitamin D3 effects can build over days.",
+      "Note your cat's approximate weight and how many capsules or drops could be missing.",
+      "Bring the packaging and keep your cat calm in a carrier during transport."
+    ],
+    "do_not_do": [
+      "Never assume human vitamins are harmless because they are sold over the counter.",
+      "Never induce vomiting with hydrogen peroxide at home.",
+      "Never feed dairy/calcium-rich treats after suspected Vitamin D3 exposure."
+    ],
+    "red_flags_to_escalate": [
+      "Vomiting (possibly bloody), diarrhea, or dark/tarry stool",
+      "Refusing food, bad breath, or sharp changes in drinking and urination",
+      "Weakness, lethargy, hiding, or pale gums",
+      "Tremors, stiff movement, or collapse"
+    ],
+    "keywords": [
+      "vitamin d3",
+      "cholecalciferol",
+      "d3 sachet",
+      "d3 60000",
+      "depura",
+      "iron tablet",
+      "iron pill",
+      "multivitamin",
+      "supplement"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_hydrocarbons_01",
+    "title": "Kerosene, Petrol, Turpentine & Paint Thinner",
+    "category": "toxins",
+    "urgency_ceiling": "ER Now",
+    "summary": "Hydrocarbons like kerosene, petrol, diesel, paint thinner, and turpentine oil pose a major aspiration hazard—if breathed into the lungs (including during vomiting), they can trigger severe breathing injury—and can also irritate skin, paws, and stomach.",
+    "safe_steps_tonight": [
+      "Move your cat into fresh air immediately, far from fumes or open containers.",
+      "Call an emergency vet right away and photograph the can or bottle label.",
+      "If oily fuel soaked into fur, wrap your cat securely in a towel so it cannot groom itself and bring it straight to the vet rather than attempting a stressful bath.",
+      "Keep the cat's head level and airway clear during transport."
+    ],
+    "do_not_do": [
+      "Never induce vomiting—bringing hydrocarbons back up risks severe lung aspiration.",
+      "Never give activated charcoal (explicitly contraindicated for hydrocarbon ingestion).",
+      "Never use other solvents, nail-polish remover, or strong detergents on fur."
+    ],
+    "red_flags_to_escalate": [
+      "Coughing, choking, gagging, noisy or open-mouth breathing",
+      "Bluish or pale gums or sitting crouched trying to breathe",
+      "Chemical odor on breath or fur, drooling, or skin redness",
+      "Vomiting, stumbling, tremors, or severe lethargy"
+    ],
+    "keywords": [
+      "kerosene",
+      "petrol",
+      "diesel",
+      "paint thinner",
+      "turpentine",
+      "tarpin",
+      "spirit",
+      "solvent",
+      "fuel"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/toxicology-introduction/principles-of-toxicosis-treatment-in-animals",
+    "last_verified_date": "2026-12-30"
   }
 ]

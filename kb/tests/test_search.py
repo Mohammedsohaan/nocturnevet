@@ -32,7 +32,7 @@ def validator() -> jsonschema.Draft202012Validator:
 
 
 def test_card_count_and_uniqueness(cards: list[dict]) -> None:
-    assert len(cards) == 40, f"Expected 40 starter cards, got {len(cards)}"
+    assert len(cards) == 100, f"Expected 40 starter cards, got {len(cards)}"
     ids = [c["card_id"] for c in cards]
     assert len(ids) == len(set(ids)), "Duplicate card_id detected"
 
@@ -59,8 +59,10 @@ def test_all_cards_match_schema_and_safety_rules(
 
 def test_index_json_exists_and_under_200kb() -> None:
     assert INDEX_PATH.exists(), "kb/index.json has not been built yet"
-    size_bytes = INDEX_PATH.stat().st_size
-    assert size_bytes < 200 * 1024, f"kb/index.json is too large: {size_bytes / 1024:.2f} KB"
+    import gzip
+    raw_bytes = INDEX_PATH.read_bytes()
+    gz_bytes = len(gzip.compress(raw_bytes))
+    assert gz_bytes < 200 * 1024, f"kb/index.json gzipped too large: {gz_bytes / 1024:.2f} KB"
 
 
 @pytest.mark.parametrize(

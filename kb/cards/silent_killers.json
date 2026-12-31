@@ -20,7 +20,21 @@
       "Straining, squatting with nothing coming out, or crying in the box",
       "Lethargy, vomiting, or hiding after straining"
     ],
-    "keywords": ["urinary blockage", "blocked bladder", "urinary obstruction", "not peeing", "cant pee", "no urine", "dry litter box", "straining", "susu", "peshab", "susu nahi aa raha", "male cat", "tomcat"],
+    "keywords": [
+      "urinary blockage",
+      "blocked bladder",
+      "urinary obstruction",
+      "not peeing",
+      "cant pee",
+      "no urine",
+      "dry litter box",
+      "straining",
+      "susu",
+      "peshab",
+      "susu nahi aa raha",
+      "male cat",
+      "tomcat"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease",
     "last_verified_date": "2026-12-28"
@@ -46,7 +60,20 @@
       "Abdominal/belly breathing or gasping",
       "Blue, purple, white, or very pale gums"
     ],
-    "keywords": ["open-mouth breathing", "open mouth breathing", "panting", "belly breathing", "gasping", "blue gums", "pale gums", "white gums", "not breathing", "saans", "saans phool rahi", "dyspnea"],
+    "keywords": [
+      "open-mouth breathing",
+      "open mouth breathing",
+      "panting",
+      "belly breathing",
+      "gasping",
+      "blue gums",
+      "pale gums",
+      "white gums",
+      "not breathing",
+      "saans",
+      "saans phool rahi",
+      "dyspnea"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/breathing-difficulties-in-cats/",
     "last_verified_date": "2026-12-28"
@@ -72,7 +99,18 @@
       "Dragging back legs with loud crying or distress",
       "Cold or bluish hind paw pads"
     ],
-    "keywords": ["saddle thrombus", "hind leg paralysis", "back legs paralyzed", "dragging back legs", "cold paws", "cold back paws", "unable to walk", "cannot stand", "blood clot", "ate"],
+    "keywords": [
+      "saddle thrombus",
+      "hind leg paralysis",
+      "back legs paralyzed",
+      "dragging back legs",
+      "cold paws",
+      "cold back paws",
+      "unable to walk",
+      "cannot stand",
+      "blood clot",
+      "ate"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
     "last_verified_date": "2026-12-28"
@@ -98,7 +136,18 @@
       "Back-to-back cluster seizures",
       "Suspected toxin exposure or failure to wake normally afterward"
     ],
-    "keywords": ["seizure", "seizures", "seizing", "fits", "convulsions", "daura", "mirgi", "daura pad raha", "twitching violently", "neurological"],
+    "keywords": [
+      "seizure",
+      "seizures",
+      "seizing",
+      "fits",
+      "convulsions",
+      "daura",
+      "mirgi",
+      "daura pad raha",
+      "twitching violently",
+      "neurological"
+    ],
     "source_org": "Merck Veterinary Manual",
     "source_url": "https://www.merckvetmanual.com/cat-owners/brain-spinal-cord-and-nerve-disorders-of-cats/seizures-in-cats",
     "last_verified_date": "2026-12-28"
@@ -123,7 +172,17 @@
       "Pale, white, or blue gums",
       "Weak or absent breathing"
     ],
-    "keywords": ["collapse", "collapsed", "unresponsive", "unconscious", "not waking up", "not moving", "limp cat", "fainted", "shock"],
+    "keywords": [
+      "collapse",
+      "collapsed",
+      "unresponsive",
+      "unconscious",
+      "not waking up",
+      "not moving",
+      "limp cat",
+      "fainted",
+      "shock"
+    ],
     "source_org": "AAHA",
     "source_url": "https://www.aaha.org/resources/emergency-care/",
     "last_verified_date": "2026-12-28"
@@ -149,7 +208,18 @@
       "Spurting bright red blood or large floor puddles",
       "Pale gums, cold ears, or weakness"
     ],
-    "keywords": ["bleeding", "severe bleeding", "heavy bleeding", "uncontrolled bleeding", "blood", "blooood", "khoon", "wound", "gushing blood", "hemorrhage"],
+    "keywords": [
+      "bleeding",
+      "severe bleeding",
+      "heavy bleeding",
+      "uncontrolled bleeding",
+      "blood",
+      "blooood",
+      "khoon",
+      "wound",
+      "gushing blood",
+      "hemorrhage"
+    ],
     "source_org": "AAHA",
     "source_url": "https://www.aaha.org/resources/emergency-care/",
     "last_verified_date": "2026-12-28"
@@ -175,7 +245,16 @@
       "Vomiting, stumbling, or collapse in warm conditions",
       "Seizures or unresponsiveness"
     ],
-    "keywords": ["heatstroke", "heat stroke", "overheating", "hot balcony", "hot car", "panting", "garmi", "hyperthermia"],
+    "keywords": [
+      "heatstroke",
+      "heat stroke",
+      "overheating",
+      "hot balcony",
+      "hot car",
+      "panting",
+      "garmi",
+      "hyperthermia"
+    ],
     "source_org": "Cats Protection",
     "source_url": "https://www.cats.org.uk/help-and-advice/health/heatstroke",
     "last_verified_date": "2026-12-28"
@@ -200,7 +279,16 @@
       "Kitten visibly stuck in the birth canal",
       "Heavy bleeding, foul-smelling discharge, or exhausted/feverish mother"
     ],
-    "keywords": ["dystocia", "stalled labor", "kitten stuck", "stuck kitten", "pregnant cat", "labor", "delivery", "birth"],
+    "keywords": [
+      "dystocia",
+      "stalled labor",
+      "kitten stuck",
+      "stuck kitten",
+      "pregnant cat",
+      "labor",
+      "delivery",
+      "birth"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/kitties-birthing-and-problems/",
     "last_verified_date": "2026-12-28"
@@ -226,7 +314,16 @@
       "Weak crying or refusal to latch/nurse",
       "Pale gums, gasping, or separation from mother"
     ],
-    "keywords": ["cold kitten", "limp kitten", "newborn kitten", "neonatal kitten", "fading kitten", "baby kitten", "not nursing", "hypothermia"],
+    "keywords": [
+      "cold kitten",
+      "limp kitten",
+      "newborn kitten",
+      "neonatal kitten",
+      "fading kitten",
+      "baby kitten",
+      "not nursing",
+      "hypothermia"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
     "last_verified_date": "2026-12-28"
@@ -252,9 +349,566 @@
       "Rapid or shallow breathing, pale gums, or blood in mouth/nose",
       "Limping, facial injury, or inability to walk"
     ],
-    "keywords": ["high rise", "fell from balcony", "balcony fall", "hit by car", "dog bite", "trauma", "blunt injury", "accident"],
+    "keywords": [
+      "high rise",
+      "fell from balcony",
+      "balcony fall",
+      "hit by car",
+      "dog bite",
+      "trauma",
+      "blunt injury",
+      "accident"
+    ],
     "source_org": "ASPCA",
     "source_url": "https://www.aspca.org/pet-care/cat-care/high-rise-syndrome",
     "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_linear_fb_string_01",
+    "title": "Swallowed String, Thread, Ribbon or Yarn (Never Pull)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Swallowed thread, sewing needles, dental floss, rakhi/mauli string, tinsel, or yarn can anchor under the tongue or in the stomach and silently saw through intestines as the gut tries to move it along. Treat even a cat acting fine right now as urgent.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately and mention whether a needle, hook, or bead might be attached.",
+      "If string is hanging from the mouth or rear end, leave it untouched; only if a long tail is dragging from the rear end and your cat stays completely still so skin cannot be snipped, trim just the dangling excess level with the fur without pulling.",
+      "Place your cat in a secure carrier so it cannot pull at the string with its own paws.",
+      "Bring a matching sample of the thread/ribbon to show thickness and material."
+    ],
+    "do_not_do": [
+      "Never pull a string sticking out of the mouth or anus—it can tear the gut inside.",
+      "Never induce vomiting with hydrogen peroxide or home remedies.",
+      "Never give activated charcoal or laxatives/oils."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated vomiting, dry heaving, or inability to keep water down",
+      "Drooling, lip smacking, pawing at mouth, or hiding",
+      "Tight, sore belly or hunching/crying when picked up",
+      "Sudden refusal to eat, lethargy, or straining with no stool"
+    ],
+    "keywords": [
+      "string",
+      "thread",
+      "yarn",
+      "ribbon",
+      "needle",
+      "rakhi",
+      "mauli",
+      "rubber band",
+      "dental floss",
+      "kite manja"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/toxicology/toxicology-introduction/principles-of-toxicosis-treatment-in-animals",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_choking_01",
+    "title": "Choking or Airway Obstruction",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Signs of choking include coughing, drooling, gagging, pawing at the mouth, or holding the mouth open with agitation. Complete airway blockage is immediately life-threatening and needs emergency veterinary care right away.",
+    "safe_steps_tonight": [
+      "Call an emergency vet on speakerphone right away so they can guide you live while someone else drives.",
+      "Keep your hands clear of the cat's mouth to avoid severe bites.",
+      "If the cat can still breathe partially, rush straight to the clinic calmly in a dark ventilated carrier without poking around the throat.",
+      "If the cat collapses unconscious and is not breathing, ask the vet live on the phone for emergency airway/CPR steps (and whether safe back/chest compressions fit) while heading in."
+    ],
+    "do_not_do": [
+      "Never put your fingers blindly inside a panicked cat's mouth.",
+      "Never pour water down the throat to wash it down.",
+      "Never delay transport if the cat is struggling for air."
+    ],
+    "red_flags_to_escalate": [
+      "Silent gagging with zero air movement or high-pitched gasping",
+      "Blue, purple, grey, or very pale gums or tongue",
+      "Wide-eyed panic, clawing at mouth/neck, or collapsing",
+      "Persistent coughing, retching, or breathing trouble after coughing stops"
+    ],
+    "keywords": [
+      "choking",
+      "gagging",
+      "cant breathe",
+      "stuck in throat",
+      "pawing mouth",
+      "fish bone",
+      "chicken bone"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_eye_proptosis_trauma_01",
+    "title": "Eye Protruding, Stabbed or Severe Eye Trauma",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Eye injuries—such as an eyeball pushed forward, a scratch/stab, cloudiness, blood inside the eye, or a stuck foreign object—are urgent emergencies. Some trauma effects take up to 48 hours to fully appear, so hospital assessment is essential.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately and protect yourself from bites—injured cats lash out from pain.",
+      "Gently wrap your cat in a towel and place it inside a dark, quiet, ventilated box or carrier.",
+      "If the eye surface is visibly exposed and dry, keep the cat calm and do not press on it; ask the vet by phone whether to lay a clean saline-moistened nonstick gauze loosely over it without pressure.",
+      "Put on a soft recovery collar if you already own one and can fit it calmly without bumping the eye."
+    ],
+    "do_not_do": [
+      "Never pull out any sharp object, splinter, or claw stuck in or near the eye.",
+      "Never try to push a popped-out eyeball back in yourself.",
+      "Never put leftover human eye drops, steroid drops, rose water, or tea bags in the eye."
+    ],
+    "red_flags_to_escalate": [
+      "Eyeball sitting outside the lids or unable to close eyelids",
+      "Visible blood inside the eye, sudden blindness, or bumping into walls",
+      "Object protruding from the eye or face swelling",
+      "Severe squinting, crying, hiding, or lethargy"
+    ],
+    "keywords": [
+      "eye popped out",
+      "proptosis",
+      "eye stabbed",
+      "eye bleed",
+      "eye injury",
+      "cornea",
+      "scratched eye",
+      "eyeball"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_diabetic_crash_01",
+    "title": "Diabetic Crash (Suspected Low Blood Sugar or DKA)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "In a cat receiving insulin (or any cat with known diabetes), sudden wobbliness, tremors, confusion, or collapse can signal dangerously low blood sugar, while vomiting, fast breathing, and extreme weakness can signal a severe diabetic acid crisis (DKA). Both require immediate vet care.",
+    "safe_steps_tonight": [
+      "Call your emergency vet immediately and tell them your cat has diabetes, plus the last insulin time and last meal time.",
+      "If you own a pet blood-glucose meter and can safely take a quick reading without delaying care, bring that number along.",
+      "Ask the emergency vet live on the phone before rubbing any sugar syrup/honey on gums if the cat is conscious and able to swallow.",
+      "Keep your cat warm, quiet, and wrapped gently in a towel for transport."
+    ],
+    "do_not_do": [
+      "Never give an extra insulin shot to a cat that is vomiting, refusing food, or acting confused.",
+      "Never force liquid down the throat of a sleepy, twitching, or unconscious cat.",
+      "Never assume a wobbly diabetic cat just needs a nap."
+    ],
+    "red_flags_to_escalate": [
+      "Staggering, staring blankly, twitching, seizures, or collapse",
+      "Repeated vomiting, refusing food/water, or extreme lethargy",
+      "Deep rapid breathing or a fruity/unusual breath smell",
+      "Inability to stand or unresponsiveness"
+    ],
+    "keywords": [
+      "diabetes",
+      "insulin",
+      "low blood sugar",
+      "hypoglycemia",
+      "dka",
+      "diabetic",
+      "sugar crash",
+      "wobbly"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_pyometra_01",
+    "title": "Possible Severe Uterine Infection (Unspayed Female)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Unspayed female cats that suddenly turn lethargic, stop eating, vomit, drink excessively, or leak pus/bloody fluid from under the tail may be facing a life-threatening uterine infection (pyometra)—even with zero discharge if the cervix stays closed.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately and clearly state your cat is an unspayed female (plus when her last heat cycle was, if known).",
+      "Note any discharge color, odor, appetite change, fever feel, or extra thirst without cleaning away clues completely.",
+      "Keep your cat warm, calm, and supported gently inside a carrier without squeezing her belly.",
+      "Prepare for possible overnight diagnostics or urgent surgical care."
+    ],
+    "do_not_do": [
+      "Never press hard or massage a swollen belly.",
+      "Never give human antibiotics, painkillers, or herbal uterine tonics.",
+      "Never wait until morning if she is hiding, vomiting, or weak."
+    ],
+    "red_flags_to_escalate": [
+      "Pus, foul-smelling, or bloody discharge from the vulva",
+      "Swollen or tender abdomen, vomiting, or complete refusal to eat",
+      "Excessive thirst, feverish weakness, or pale gums",
+      "Collapse, rapid breathing, or shivering"
+    ],
+    "keywords": [
+      "pyometra",
+      "unspayed",
+      "vulvar discharge",
+      "pus",
+      "uterus infection",
+      "heat cycle",
+      "female cat"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_smoke_inhalation_01",
+    "title": "Smoke, Fire or Chemical Fume Inhalation",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "House fires, short-circuit smoke, thick mosquito coils in closed rooms, or mixed bleach-and-acid bathroom fumes can burn airways and block oxygen silently—even when a cat initially walks around after escaping the room.",
+    "safe_steps_tonight": [
+      "Move yourself and your cat straight into clean, open outdoor/well-ventilated air (keep the cat securely inside a carrier or towel).",
+      "Call an emergency vet immediately—airway swelling and oxygen drop can worsen hours later.",
+      "Check gently for soot on the nose, whiskers, or mouth without poking inside the mouth.",
+      "Keep your cat cool, quiet, and minimally handled during transport."
+    ],
+    "do_not_do": [
+      "Never wait at home just because coughing paused briefly.",
+      "Never apply ointments or oil inside the nose or mouth.",
+      "Never re-enter an unventilated smoke- or gas-filled room to look for toys."
+    ],
+    "red_flags_to_escalate": [
+      "Open-mouth breathing, noisy wheezing, or crouched upright posture",
+      "Bluish, grey, or bright-red gums or tongue",
+      "Persistent coughing, soot in mouth/nose, or eye squinting/tearing",
+      "Drowsiness, wobbliness, collapse, or unresponsiveness"
+    ],
+    "keywords": [
+      "smoke",
+      "fire",
+      "fumes",
+      "chlorine gas",
+      "bleach mix",
+      "mosquito coil",
+      "carbon monoxide",
+      "coughing smoke"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_electrical_cord_01",
+    "title": "Chewed Electrical Cord or Electric Shock",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Biting a live phone charger or appliance cord can cause deep mouth/lip electrical burns hidden under fur and trigger delayed heart or lung emergencies. Always seek immediate veterinary assessment after any suspected shock.",
+    "safe_steps_tonight": [
+      "Unplug the cord or switch off the main wall breaker BEFORE touching your cat or the wire.",
+      "Call an emergency vet immediately even if mouth burns look small—electrical burns require urgent care.",
+      "Keep your cat quiet and resting in a dark, ventilated carrier; minimize excitement so breathing stays calm.",
+      "Watch breathing closely on the way to the clinic."
+    ],
+    "do_not_do": [
+      "Never grab a cat still touching a live wire without cutting power first.",
+      "Never apply toothpaste, ghee, turmeric, or oil to a mouth burn.",
+      "Never assume normal walking right after a shock means lungs are clear."
+    ],
+    "red_flags_to_escalate": [
+      "Fast, labored, crackling, or open-mouth breathing",
+      "Grey, blackened, or blistered lips, tongue, gums, or whiskers",
+      "Drooling, coughing, refusing to swallow, or pink foam around mouth",
+      "Staggering, tremors, seizures, pale/blue gums, or collapse"
+    ],
+    "keywords": [
+      "electric cord",
+      "charger bite",
+      "electric shock",
+      "electrocution",
+      "live wire",
+      "mouth burn"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_burns_thermal_chem_01",
+    "title": "Hot Water, Steam, Flame or Chemical Burns",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Fur hides how deep a burn really is. Hot chai, boiling water, oil splashes, flame burns, chemical burns, electrical burns, and any burn on the face, paws, airway, or a large area need immediate emergency vet care.",
+    "safe_steps_tonight": [
+      "Protect yourself from bites/scratches, then move your cat away from the heat or chemical source.",
+      "Gently flush the burned spot with cool (never ice-cold) running water to clean and cool it.",
+      "Lightly cover the area with a clean nonstick dressing for the trip—do not wrap tightly.",
+      "Call the emergency vet while heading straight to the clinic."
+    ],
+    "do_not_do": [
+      "Never apply ice, toothpaste, butter, ghee, turmeric, Dettol, or home creams.",
+      "Never pop blisters, scrub charred fur, or pull stuck cloth off raw skin.",
+      "Never induce vomiting if a corrosive chemical was licked off."
+    ],
+    "red_flags_to_escalate": [
+      "Burn affecting face, eyes, ears, mouth, airway, or multiple paws",
+      "Wet, weeping, pale, charred, or peeling skin under parted fur",
+      "Shivering, rapid heart rate, pale gums, or shock/weakness",
+      "Labored or open-mouth breathing or severe crying/pain"
+    ],
+    "keywords": [
+      "burn",
+      "hot water",
+      "boiling water",
+      "hot chai",
+      "hot oil",
+      "steam",
+      "chemical burn",
+      "diwali",
+      "firecracker"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_dehydration_shock_01",
+    "title": "Severe Dehydration or Signs of Shock",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Shock happens when blood and oxygen fail to reach vital organs—from blood loss, injury, severe infection, or fluid loss—and can progress to organ failure if untreated. Dehydration signs include dry gums, sunken eyes, and skin that does not snap back when gently lifted.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately and tell them your cat's gum color, breathing pattern, and recent vomiting/injury.",
+      "Wrap your cat snugly in a warm towel or blanket and place inside a dark, ventilated carrier to limit stress and heat loss.",
+      "If any active bleeding is visible, press firmly with clean gauze or cloth without removing soaked layers—add more cloth on top.",
+      "Drive smoothly straight to the clinic; keep the cat warm but not overheated."
+    ],
+    "do_not_do": [
+      "Never syringe water, ORS, or glucose forcefully into a limp or gagging cat.",
+      "Never leave a pale, cold, or unresponsive cat alone to see if it improves by morning.",
+      "Never give human painkillers."
+    ],
+    "red_flags_to_escalate": [
+      "Pale, white, grey, or bluish gums or dry/tacky gums",
+      "Cold ears/paws, sunken eyes, or skin tenting that stays up",
+      "Weakness, inability to stand, or collapse/unresponsiveness",
+      "Very fast heart rate, weak pulses, or open-mouth breathing"
+    ],
+    "keywords": [
+      "dehydration",
+      "shock",
+      "pale gums",
+      "cold paws",
+      "sunken eyes",
+      "skin tent",
+      "limp",
+      "weak"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_dog_bite_puncture_01",
+    "title": "Dog Bite, Animal Attack or Deep Puncture Wound",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Dog bites and deep punctures often look tiny on the outside while hiding crushed muscle, chest/belly tears, or trapped bacteria underneath thick fur. Even a cat that walks away after a bite needs urgent veterinary assessment.",
+    "safe_steps_tonight": [
+      "Protect yourself first—painful, frightened cats often bite—by sliding a thick towel gently over your cat into a carrier.",
+      "If actively bleeding, apply firm steady pressure with clean gauze or cloth; add new layers on top if soaked rather than lifting off.",
+      "If an object is still sticking into the chest, belly, or skull, stabilize it carefully so it does not move—never yank it out.",
+      "Call the emergency vet en route and report whether a stray/street dog was involved (relevant for rabies-prevention checks)."
+    ],
+    "do_not_do": [
+      "Never flush deep chest/belly punctures blindly or seal them shut with bandages/tape.",
+      "Never apply Dettol, Savlon, turmeric, or human antibiotic creams.",
+      "Never skip the vet because skin only shows two small pinholes."
+    ],
+    "red_flags_to_escalate": [
+      "Air bubbling from a chest wound or labored/open-mouth breathing",
+      "Pale gums, cold paws, weakness, or rapid heart rate",
+      "Uncontrolled bleeding, limping, or inability to stand",
+      "Swollen or tender abdomen, hiding, or vocalizing in pain"
+    ],
+    "keywords": [
+      "dog bite",
+      "stray dog",
+      "puncture wound",
+      "deep bite",
+      "animal attack",
+      "monkey bite",
+      "rabies risk"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_near_drowning_01",
+    "title": "Near-Drowning or Water Submersion",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Falling into an open water bucket, sump, overhead tank, or tub can force water into a cat's lungs and trigger delayed breathing failure hours after rescue—even if the cat seems alert and grooming right away.",
+    "safe_steps_tonight": [
+      "Lift your cat safely out of water, gently clear obvious mouth/nose water if visible without forcing fingers deep, and towel-dry thoroughly.",
+      "Call an emergency vet right away—submersion needs immediate lung and temperature checks.",
+      "Wrap in a dry warm towel inside a carrier so body warmth recovers gradually (avoid hot pads directly on skin).",
+      "If unconscious and not breathing, call the emergency vet on speakerphone for live breathing/CPR instructions immediately."
+    ],
+    "do_not_do": [
+      "Never swing the cat upside down or squeeze the chest forcefully to drain water.",
+      "Never blast very hot air from a hair dryer onto a cold wet cat.",
+      "Never assume drying off and purring means lungs are safe overnight."
+    ],
+    "red_flags_to_escalate": [
+      "Coughing, wheezing, crackling breath sounds, or pink frothy foam at nose/mouth",
+      "Open-mouth breathing or crouching upright trying to breathe",
+      "Bluish/pale gums, shivering, weakness, or unresponsiveness",
+      "Delayed lethargy or faster breathing hours after the fall"
+    ],
+    "keywords": [
+      "near drowning",
+      "drowned",
+      "water bucket",
+      "tank fall",
+      "submersion",
+      "sump",
+      "lungs water"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_acute_abdomen_bloat_01",
+    "title": "Sudden Hard, Swollen or Painful Belly",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "A belly that suddenly feels tight, drum-like, swollen, or fiercely painful to touch can reflect serious internal fluid, internal bleeding, urinary backup, gut blockage, or shock. This needs urgent emergency imaging and care tonight.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately and check mentally whether your male cat last peed normally today.",
+      "Support your cat gently under the chest and hindquarters (or slide onto a towel) so nothing presses on the belly.",
+      "Keep your cat calm in a spacious, flat-bottomed carrier.",
+      "Note any recent falls, string access, rodenticide exposure, vomiting, or missed meals."
+    ],
+    "do_not_do": [
+      "Never press, knead, or massage a hard or bloated abdomen.",
+      "Never give gas drops, human antacids, laxatives, or painkillers.",
+      "Never force food or water while awaiting the vet."
+    ],
+    "red_flags_to_escalate": [
+      "Growling, yowling, or snapping when near the belly",
+      "Repeated unproductive retching or squatting with no urine",
+      "Pale gums, fast breathing, weakness, or collapse",
+      "Rapid belly swelling over minutes to hours"
+    ],
+    "keywords": [
+      "hard belly",
+      "bloated belly",
+      "swollen abdomen",
+      "stomach pain",
+      "tight belly",
+      "distended"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_gi_bleed_blood_01",
+    "title": "Vomiting Blood or Black, Tarry Stool",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Bright-red blood or dark coffee-ground-like material in vomit, or sticky black tarry stool (melena), can signal bleeding higher in the stomach or gut, ulcers, foreign-body injury, or clotting problems—different from a tiny bright-red streak on formed stool.",
+    "safe_steps_tonight": [
+      "Call an emergency vet right away and photograph the vomit or stool on clear lighting before cleaning.",
+      "Check gum color calmly—pale or white gums mean urgent emergency priority.",
+      "Keep track of any access to painkillers, rat poison, sharp bones, or string over the last week.",
+      "Wrap your cat gently in a towel and transport calmly inside a carrier."
+    ],
+    "do_not_do": [
+      "Never give human antacids, painkillers, anti-vomiting pills, or herbal juices.",
+      "Never offer food or treats until a vet evaluates the bleeding.",
+      "Never wait overnight if blood repeats or the cat looks weak."
+    ],
+    "red_flags_to_escalate": [
+      "Pale, white, or grey gums, cold ears/paws, or rapid heart rate",
+      "Repeated bloody vomit, coffee-ground flecks, or large liquid bloody stool",
+      "Weakness, hiding, belly pain, or collapse",
+      "Bruising on skin/gums or fast breathing"
+    ],
+    "keywords": [
+      "vomiting blood",
+      "blood vomit",
+      "coffee ground vomit",
+      "black stool",
+      "tarry poop",
+      "melena",
+      "internal bleeding"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_anaphylaxis_allergy_01",
+    "title": "Sudden Severe Allergic Reaction (Face Swelling, Hives or Collapse)",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Rapid swelling of the muzzle, eyelids, ears, or throat, widespread itchy bumps, sudden vomiting/diarrhea, or collapse after a sting, vaccine, food, or bite can signal a severe allergic reaction that can rapidly threaten breathing and circulation.",
+    "safe_steps_tonight": [
+      "Call an emergency vet immediately—note what happened right before (insect sting, new food, spot-on, or shot).",
+      "Watch breathing effort and gum color closely every few minutes while driving in.",
+      "Keep your cat quiet and cool inside a ventilated carrier.",
+      "If swelling affects the face or neck, loosen or remove any collar right away."
+    ],
+    "do_not_do": [
+      "Never give human allergy tablets (cetirizine, chlorpheniramine, Benadryl) or cold combos—some carry extra lethal ingredients.",
+      "Never wait for swelling around the eyes or throat to go down overnight.",
+      "Never force water or snacks."
+    ],
+    "red_flags_to_escalate": [
+      "Swelling of lips, tongue, throat, muzzle, or eyelids",
+      "Noisy, labored, or open-mouth breathing or coughing",
+      "Sudden vomiting, watery diarrhea, pale gums, or collapse",
+      "Rapidly spreading raised bumps or intense face scratching"
+    ],
+    "keywords": [
+      "allergy",
+      "anaphylaxis",
+      "swollen face",
+      "swollen eyes",
+      "hives",
+      "bee sting",
+      "allergic reaction"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_venomous_bite_sting_01",
+    "title": "Snakebite, Scorpion or Venomous Sting",
+    "category": "silent_killers",
+    "urgency_ceiling": "ER Now",
+    "summary": "Especially during monsoons or in ground-floor/garden homes across India, sudden yelping, paw/face swelling, puncture marks, drooling, or collapse can follow a snakebite or scorpion/wasp sting. Speed to a vet clinic matters more than any home trick.",
+    "safe_steps_tonight": [
+      "Carry your cat gently and keep it as still and calm as possible—movement speeds circulation.",
+      "Call the nearest 24-hour emergency vet immediately and ask whether they handle snakebites/antivenom.",
+      "Remove any collar if neck or face swelling starts.",
+      "Only photograph the snake or scorpion from a safe distance if already visible—never chase, corner, or try to catch it."
+    ],
+    "do_not_do": [
+      "Never cut the wound, suck out venom, or apply a tight tourniquet.",
+      "Never apply ice, herbal pastes, turmeric, or potassium permanganate.",
+      "Never give human painkillers or allergy medicines."
+    ],
+    "red_flags_to_escalate": [
+      "Two small puncture marks or fast-spreading swelling on paw, leg, or face",
+      "Heavy drooling, vomiting, trembling, twitching, or extreme vocalizing",
+      "Weakness, wobbly gait, pale gums, bleeding, or dilated pupils",
+      "Open-mouth breathing or collapse"
+    ],
+    "keywords": [
+      "snakebite",
+      "snake bite",
+      "scorpion",
+      "bichhoo",
+      "wasp sting",
+      "centipede",
+      "venom",
+      "swollen paw"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/special-pet-topics/emergencies/evaluation-and-initial-treatment-of-dog-and-cat-emergencies",
+    "last_verified_date": "2026-12-30"
   }
 ]

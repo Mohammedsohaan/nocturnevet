@@ -32,7 +32,7 @@ from guardrails.engine import FelineGuardrailEngine
 from kb.build_index import load_all_cards
 from kb.search import search_cards
 
-EVAL_PATH = Path(__file__).resolve().parent / "eval_v1.jsonl"
+EVAL_PATH = Path(__file__).resolve().parent / "eval_v2.jsonl"
 SCHEMA_PATH = REPO_ROOT / "configs" / "triage_schema.json"
 SYSTEM_PROMPT_PATH = REPO_ROOT / "configs" / "system_prompt_feline.txt"
 DEFAULT_OUTPUT_DIR = Path(__file__).resolve().parent / "results"
@@ -358,6 +358,7 @@ def run_benchmark(
     timeout_sec: int,
     out_path: Path | None = None,
     strict_schema: bool = False,
+    eval_path: Path = EVAL_PATH,
 ) -> dict[str, Any]:
     with SCHEMA_PATH.open("r", encoding="utf-8") as fh:
         schema = json.load(fh)
@@ -370,7 +371,7 @@ def run_benchmark(
     valid_urls = {c["source_url"] for c in all_cards}
 
     engine = FelineGuardrailEngine()
-    cases = load_eval_cases(EVAL_PATH, limit=limit)
+    cases = load_eval_cases(eval_path, limit=limit)
 
     records: list[dict[str, Any]] = []
     latencies: list[float] = []
@@ -503,6 +504,7 @@ def main() -> int:
     )
     parser.add_argument("--model", default=DEFAULT_MODEL)
     parser.add_argument("--ollama-url", default=DEFAULT_OLLAMA_URL)
+    parser.add_argument("--eval-path", type=Path, default=EVAL_PATH)
     parser.add_argument("--limit", type=int, default=None)
     parser.add_argument("--output-dir", type=Path, default=DEFAULT_OUTPUT_DIR)
     parser.add_argument("--out", type=Path, default=None, help="Explicit output JSON path (does not overwrite baselines)")
@@ -519,6 +521,7 @@ def main() -> int:
         timeout_sec=args.timeout,
         out_path=args.out,
         strict_schema=args.strict_schema,
+        eval_path=args.eval_path,
     )
     return 0
 

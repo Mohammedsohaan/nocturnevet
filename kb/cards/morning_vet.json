@@ -19,7 +19,17 @@
       "Repeated vomiting, hiding, or severe lethargy",
       "Not eating paired with straining in the litter box"
     ],
-    "keywords": ["not eating", "stopped eating", "skipped dinner", "anorexia", "fatty liver", "hepatic lipidosis", "no appetite", "khana nahi khaya", "refusing food"],
+    "keywords": [
+      "not eating",
+      "stopped eating",
+      "skipped dinner",
+      "anorexia",
+      "fatty liver",
+      "hepatic lipidosis",
+      "no appetite",
+      "khana nahi khaya",
+      "refusing food"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/hepatic-lipidosis",
     "last_verified_date": "2026-12-28"
@@ -44,7 +54,17 @@
       "Heavy yellow/green pus, bleeding, or severe swelling",
       "Sudden blindness or bumping into furniture"
     ],
-    "keywords": ["squinting", "watery eye", "eye discharge", "yellow crust", "conjunctivitis", "eye infection", "blinking", "aankh", "teary eye"],
+    "keywords": [
+      "squinting",
+      "watery eye",
+      "eye discharge",
+      "yellow crust",
+      "conjunctivitis",
+      "eye infection",
+      "blinking",
+      "aankh",
+      "teary eye"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/eye-problems-in-cats/",
     "last_verified_date": "2026-12-28"
@@ -69,7 +89,16 @@
       "Loud crying, severe swelling, or bone visibly misaligned",
       "Heavy bleeding or bite puncture wound"
     ],
-    "keywords": ["slight limp", "mild limp", "limping", "front paw", "sprain", "jumping off chair", "langda", "sore paw"],
+    "keywords": [
+      "slight limp",
+      "mild limp",
+      "limping",
+      "front paw",
+      "sprain",
+      "jumping off chair",
+      "langda",
+      "sore paw"
+    ],
     "source_org": "Cats Protection",
     "source_url": "https://www.cats.org.uk/help-and-advice/health",
     "last_verified_date": "2026-12-28"
@@ -94,7 +123,16 @@
       "Blood in stool or black tarry stool",
       "Repeated vomiting alongside diarrhea, especially in a kitten"
     ],
-    "keywords": ["soft stool", "mild diarrhea", "loose motion", "diarrhea", "tummy upset", "stool", "poop", "dast"],
+    "keywords": [
+      "soft stool",
+      "mild diarrhea",
+      "loose motion",
+      "diarrhea",
+      "tummy upset",
+      "stool",
+      "poop",
+      "dast"
+    ],
     "source_org": "Merck Veterinary Manual",
     "source_url": "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/diarrhea-in-cats",
     "last_verified_date": "2026-12-28"
@@ -119,7 +157,16 @@
       "Extreme pain when touching near the ear base",
       "Rapidly swelling warm ear flap (hematoma)"
     ],
-    "keywords": ["ear wax", "dark brown wax", "head shaking", "ear mites", "ear infection", "scratching ears", "kaan", "otitis"],
+    "keywords": [
+      "ear wax",
+      "dark brown wax",
+      "head shaking",
+      "ear mites",
+      "ear infection",
+      "scratching ears",
+      "kaan",
+      "otitis"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
     "last_verified_date": "2026-12-28"
@@ -144,7 +191,16 @@
       "Rapid swelling, heat, pus, or foul odor",
       "Fever, hiding, or refusal to eat"
     ],
-    "keywords": ["minor wound", "small cut", "scratch", "superficial scratch", "bite mark", "abscess", "skin patch", "bald patch"],
+    "keywords": [
+      "minor wound",
+      "small cut",
+      "scratch",
+      "superficial scratch",
+      "bite mark",
+      "abscess",
+      "skin patch",
+      "bald patch"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/cat-fight-wounds-and-abscesses/",
     "last_verified_date": "2026-12-28"
@@ -169,7 +225,16 @@
       "Visible bright red blood in urine",
       "Vomiting, hiding, or lethargy"
     ],
-    "keywords": ["urinary frequency", "peed on bath mat", "inappropriate urination", "normal puddle", "zero straining", "uti", "cystitis", "litter box"],
+    "keywords": [
+      "urinary frequency",
+      "peed on bath mat",
+      "inappropriate urination",
+      "normal puddle",
+      "zero straining",
+      "uti",
+      "cystitis",
+      "litter box"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center/health-information/feline-health-topics/feline-lower-urinary-tract-disease",
     "last_verified_date": "2026-12-28"
@@ -194,7 +259,15 @@
       "Blood, dark coffee-ground appearance, or string/plastic visible",
       "Suspected plant/medication ingestion or marked lethargy"
     ],
-    "keywords": ["vomited twice", "clear foam", "repeated vomiting", "threw up", "ulti", "nausea", "vomit"],
+    "keywords": [
+      "vomited twice",
+      "clear foam",
+      "repeated vomiting",
+      "threw up",
+      "ulti",
+      "nausea",
+      "vomit"
+    ],
     "source_org": "Cornell Feline Health Center",
     "source_url": "https://www.vet.cornell.edu/departments-centers-and-institutes/cornell-feline-health-center",
     "last_verified_date": "2026-12-28"
@@ -219,7 +292,16 @@
       "Stoppage of eating or drinking",
       "Pale or blue gums"
     ],
-    "keywords": ["mild congestion", "sneezing three days", "runny nose", "uri", "cat cold", "stuffy nose", "zukaam", "chheenk"],
+    "keywords": [
+      "mild congestion",
+      "sneezing three days",
+      "runny nose",
+      "uri",
+      "cat cold",
+      "stuffy nose",
+      "zukaam",
+      "chheenk"
+    ],
     "source_org": "International Cat Care",
     "source_url": "https://icatcare.org/advice/cat-flu-upper-respiratory-infection/",
     "last_verified_date": "2026-12-28"
@@ -244,9 +326,546 @@
       "Complete refusal to eat or drink",
       "Repeated vomiting"
     ],
-    "keywords": ["thinner", "weight loss", "drinking more water", "senior cat", "thirst", "polydipsia", "overgrooming", "dental", "bad breath", "bump"],
+    "keywords": [
+      "thinner",
+      "weight loss",
+      "drinking more water",
+      "senior cat",
+      "thirst",
+      "polydipsia",
+      "overgrooming",
+      "dental",
+      "bad breath",
+      "bump"
+    ],
     "source_org": "AAHA",
     "source_url": "https://www.aaha.org/resources/2021-aaha-aahfp-feline-life-stage-guidelines/",
     "last_verified_date": "2026-12-28"
+  },
+  {
+    "card_id": "cat_dental_drool_pawing_01",
+    "title": "Drooling or Pawing at Mouth (Possible Tooth/Oral Pain)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Drooling, chattering jaws, dropping kibble, chewing on one side, or pawing at the face often points to tooth pain, gum disease, mouth sores, or something wedged between teeth. If your cat still breathes easily and no toxin/string is suspected, book a morning vet check.",
+    "safe_steps_tonight": [
+      "Check briefly from the outside whether your cat has access to toxic plants, cleaners, batteries, or string.",
+      "Offer soft, room-temperature wet food or broth-moistened food tonight—do not force feeding.",
+      "Wipe excess drool softly off the chin with a plain damp cloth if your cat enjoys it.",
+      "Book a morning dental/oral exam and write down any foul odor or one-sided chewing."
+    ],
+    "do_not_do": [
+      "Never pry jaws open forcefully to look inside—risk of bites or injuring a sore jaw.",
+      "Never pull any string or sharp bone visible inside the mouth.",
+      "Never give human painkillers (paracetamol/ibuprofen) or clove oil for toothache."
+    ],
+    "red_flags_to_escalate": [
+      "Sudden gasping, choking, open-mouth breathing, or bluish gums",
+      "Visible string, needle, or bone wedged under tongue",
+      "Rapid facial swelling, eye bulging, bleeding from mouth, or zero eating/drinking",
+      "Suspected toxin/cleaner/plant contact causing sudden drooling"
+    ],
+    "keywords": [
+      "drooling",
+      "pawing mouth",
+      "tooth pain",
+      "bad breath",
+      "mouth sore",
+      "dropping food",
+      "gum pain"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_bite_abscess_lump_01",
+    "title": "Cat-Fight Lump, Swelling or Draining Abscess",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "A warm, sore lump or pus-oozing bump on the face, legs, neck, or tail base after a scrap with another cat is often a bite-wound abscess. Cat-to-cat bites can also pass viruses like FIV through saliva, so a vet check is important even if the lump bursts.",
+    "safe_steps_tonight": [
+      "Keep your cat strictly indoors in a quiet room overnight and note appetite, energy, and litter box use.",
+      "If the lump is oozing and your cat allows gentle touch, dab away surface pus lightly with clean plain gauze and warm water without squeezing.",
+      "Use a soft cone if you have one and it keeps your cat from licking the wound.",
+      "Book a morning vet visit for proper wound flushing, pain control, and bite-disease guidance."
+    ],
+    "do_not_do": [
+      "Never squeeze, pop, or lance a swelling yourself.",
+      "Never apply Dettol, Savlon, turmeric, human antibiotic ointments, or hydrogen peroxide.",
+      "Never give leftover antibiotics or human pain tablets."
+    ],
+    "red_flags_to_escalate": [
+      "Rapidly spreading swelling around throat, face, or eye",
+      "Extreme lethargy, refusal to eat/drink, shaking, or collapse",
+      "Pale gums, heavy breathing, or hot swollen leg unable to bear weight",
+      "Suspected dog bite or deep chest/belly puncture"
+    ],
+    "keywords": [
+      "abscess",
+      "cat fight",
+      "lump",
+      "pus",
+      "swelling",
+      "bite wound",
+      "fiv",
+      "oozing bump"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/cat-owners/immune-disorders-of-cats/immune-deficiency-diseases-in-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_fleas_ticks_01",
+    "title": "Fleas or Ticks (Dog-Product Toxicity Warning)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Scratching, tiny moving bugs, or black pepper-like flea dirt mean parasites need a cat-labeled vet product tomorrow. Wait until morning—rushing at night to grab a dog spot-on, spray, or shampoo is one of the most dangerous mistakes owners make.",
+    "safe_steps_tonight": [
+      "Leave the cat dry and comfortable tonight; gently comb out loose fleas into a bowl of soapy water if your cat enjoys brushing.",
+      "Vacuum/wash bedding tomorrow and separate freshly treated dogs from cats completely.",
+      "If you see a tick and know safe fine-tip technique without squeezing, ask your morning vet to remove it cleanly if unsure.",
+      "Schedule a morning vet appointment to get a weight-matched, cat-only parasite preventive."
+    ],
+    "do_not_do": [
+      "Never apply dog flea/tick spot-ons, dog collars, dog sprays, or permethrin products to a cat—even a fraction of a tube.",
+      "Never pour essential oils, neem oil, Dettol, kerosene, or medicated human shampoos on a cat.",
+      "Never burn a tick off or smother it in petrol/oil."
+    ],
+    "red_flags_to_escalate": [
+      "Tremors, ear twitching, drooling, stumbling, or seizures (especially after any dog product)",
+      "Pale/white gums, severe weakness, or heavy breathing (heavy flea burden in kittens)",
+      "Facial swelling or vomiting after any skin spray/powder"
+    ],
+    "keywords": [
+      "fleas",
+      "ticks",
+      "scratching",
+      "flea dirt",
+      "dog spot-on",
+      "tick fever",
+      "bugs on cat"
+    ],
+    "source_org": "VCA Animal Hospitals",
+    "source_url": "https://vcahospitals.com/know-your-pet/household-hazards-toxic-hazards-for-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_visible_worms_01",
+    "title": "Visible Worms in Stool or Around Tail (Human-Dewormer Warning)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Spaghetti-like strands or rice-grain segments in poop or stuck to tail fur point to intestinal worms. Adult cats acting bright and playful can safely wait for a morning vet check and a proper feline dewormer.",
+    "safe_steps_tonight": [
+      "Snap a clear photo (or seal a fresh stool sample in a clean disposable container) to show the vet tomorrow.",
+      "Scoop litter promptly and wash hands thoroughly with soap and water afterward.",
+      "Keep water fresh and feed normal meals tonight if appetite is good.",
+      "Ask the morning vet about flea control too, since fleas spread certain tapeworms."
+    ],
+    "do_not_do": [
+      "Never give human deworming tablets/syrups (such as albendazole or ivermectin) or dog dewormers.",
+      "Never feed garlic, papaya seeds, neem, or home remedies.",
+      "Never ignore weight loss or pot-bellied appearance in young kittens."
+    ],
+    "red_flags_to_escalate": [
+      "Pale gums, extreme weakness, or collapse (especially in young kittens)",
+      "Repeated vomiting, bloody/black diarrhea, or zero eating",
+      "Tight, swollen, painful belly"
+    ],
+    "keywords": [
+      "worms",
+      "tapeworm",
+      "roundworm",
+      "rice grain poop",
+      "white worm",
+      "dewormer",
+      "stool worms"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_mild_constipation_01",
+    "title": "Mild Constipation or Straining (Confirm Urination First)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Hard, dry pellets or skipping stool for a day in an otherwise bright cat warrants a morning vet visit. Always confirm your cat is still peeing normal clumps first—a urinary blockage can look identical to constipation straining.",
+    "safe_steps_tonight": [
+      "Inspect the litter box right now and confirm normal-sized wet urine clumps within the last 12-18 hours.",
+      "Offer extra fresh water bowls and wet food tonight to gently support hydration.",
+      "Track how often your cat visits the box and photograph what comes out.",
+      "Book a morning vet appointment if stool stays hard or absent past 48 hours."
+    ],
+    "do_not_do": [
+      "Never assume straining in a male cat is just constipation without confirming pee output.",
+      "Never give human laxatives, phosphate enemas (fatal in cats), castor oil, or liquid paraffin orally.",
+      "Never squeeze the belly to push stool out."
+    ],
+    "red_flags_to_escalate": [
+      "Repeated squatting with little/no urine, crying in box, or licking penis (ER urinary blockage)",
+      "Vomiting, hiding, refusal to eat, or hunched painful posture",
+      "Hard, swollen abdomen or lethargy"
+    ],
+    "keywords": [
+      "constipation",
+      "hard poop",
+      "straining",
+      "not pooping",
+      "dry stool",
+      "litter box straining"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_third_eyelid_01",
+    "title": "Showing Third Eyelid (Inner Corner Film)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Cats have a pale inner eyelid that normally stays tucked away while awake. When both third eyelids show persistently (without recent sleepiness), it is a classic nonspecific clue of discomfort, gut upset, stress, or illness needing a morning vet check.",
+    "safe_steps_tonight": [
+      "Check both eyes gently in soft light for squinting, thick discharge, cloudiness, or uneven pupils—do not touch the eye.",
+      "Notice appetite, hydration, litter-box urine/stool, and overall energy tonight.",
+      "Take a clear flash-free photo to compare tomorrow morning.",
+      "Book a morning vet exam if the film stays visible while your cat is wide awake."
+    ],
+    "do_not_do": [
+      "Never touch, wipe inside, or try to push the inner eyelid back.",
+      "Never apply human eye drops, rose water, or leftover pet ointments.",
+      "Never wait if only one eye shows swelling, redness, or tight squinting."
+    ],
+    "red_flags_to_escalate": [
+      "Heavy squinting, cloudiness, eye bleeding, or protruding eyeball",
+      "Uneven pupil sizes, wobbliness, head tilt, or sudden blindness",
+      "Lethargy, vomiting, fever feel, hiding, or refusal to eat",
+      "Any breathing trouble or suspected toxin contact"
+    ],
+    "keywords": [
+      "third eyelid",
+      "haw",
+      "white film eye",
+      "inner eyelid",
+      "eye corner",
+      "sick eye"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_ringworm_spots_01",
+    "title": "Round Bald, Scaly Spots (Possible Ringworm)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Circular patchy hair loss, broken stubs, or flaky crusts—often on ears, face, or paws—can be caused by fungal ringworm (which can also spread to people and other pets), allergies, or mites. It is not a midnight emergency when your cat acts bright.",
+    "safe_steps_tonight": [
+      "Wash your hands thoroughly with soap and water after petting; keep spots covered from kids and immunocompromised family members.",
+      "Keep your cat off pillows/sofas or throw a washable sheet over favorite sleeping spots tonight.",
+      "If you have other pets, separate shared bedding and brushes until the vet checks.",
+      "Book a morning vet visit for a proper skin exam and safe antifungal plan."
+    ],
+    "do_not_do": [
+      "Never apply human antifungal/steroid combo creams, Dettol, Savlon, or coconut-turmeric pastes—cats lick them off and steroids worsen fungal spots.",
+      "Never diagnose bald patches purely by sight or online photos.",
+      "Never bathe in harsh human medicated shampoos."
+    ],
+    "red_flags_to_escalate": [
+      "Rapidly spreading raw, bleeding, or pus-oozing skin sores",
+      "Severe facial swelling, extreme distress, or feverish lethargy",
+      "Sudden refusal to eat or hiding"
+    ],
+    "keywords": [
+      "ringworm",
+      "bald spot",
+      "round hair loss",
+      "scaly patch",
+      "fungal",
+      "crusty ear",
+      "skin patch"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/cat-owners/immune-disorders-of-cats/immune-deficiency-diseases-in-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_scooting_01",
+    "title": "Scooting or Dragging Bottom on Floor",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Rubbing the rear end along the floor usually signals itchy skin around the tail base, full anal glands, stuck stool/hair, or worms. If your cat eats, plays, and pees normally, book a morning vet check.",
+    "safe_steps_tonight": [
+      "Lift the tail gently (only if comfortable) to check visually for stuck stool, redness, swelling, or rice-grain segments.",
+      "If plain poop is stuck in fur, dab cleanly with warm water on disposable tissue—never pull knotted hair hard.",
+      "Confirm normal urine clumps in the litter box tonight.",
+      "Wash hands after checking and schedule a morning vet visit."
+    ],
+    "do_not_do": [
+      "Never squeeze anal glands yourself at home.",
+      "Never give human dewormers, anti-itch pills, or petroleum creams.",
+      "Never ignore a string sticking out from under the tail."
+    ],
+    "red_flags_to_escalate": [
+      "String, ribbon, or thread hanging from the rear end (never pull)",
+      "Active bleeding, ruptured painful abscess near the anus, or foul pus",
+      "Straining repeatedly in the box with zero urine",
+      "Severe crying, lethargy, or vomiting"
+    ],
+    "keywords": [
+      "scooting",
+      "butt drag",
+      "anal gland",
+      "itchy bottom",
+      "dragging rear",
+      "poop stuck"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_stool_red_streak_01",
+    "title": "Tiny Bright-Red Streak on Formed Stool",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "A single tiny streak of bright-red blood or mucus on the outside of an otherwise formed stool often reflects mild irritation or inflammation in the lower bowel (colitis). In an alert, eating, drinking cat, this can usually be checked at a morning vet visit.",
+    "safe_steps_tonight": [
+      "Photograph the stool clearly and seal a small fresh sample in a clean disposable box for the morning vet.",
+      "Check energy, appetite, gum color, and confirm normal urination in the box.",
+      "Keep diet steady with fresh water tonight—avoid sudden rich treats.",
+      "Book a morning vet appointment and note any recent diet changes, stress, or missed deworming."
+    ],
+    "do_not_do": [
+      "Never give human stomach pills, anti-diarrhea tablets, or painkillers.",
+      "Never confuse bright-red surface flecks with black tarry stool or large liquid blood pools (those are ER_NOW).",
+      "Never fast a young kitten overnight without vet guidance."
+    ],
+    "red_flags_to_escalate": [
+      "Large pools of blood, bloody diarrhea, or black tarry stool",
+      "Vomiting blood, pale gums, weakness, or feverish hiding",
+      "Straining repeatedly with zero urine or refusal to eat",
+      "Bloody diarrhea in an unvaccinated or young kitten"
+    ],
+    "keywords": [
+      "blood in poop",
+      "red streak",
+      "colitis",
+      "mucus stool",
+      "bright red blood",
+      "poop blood"
+    ],
+    "source_org": "Merck Veterinary Manual",
+    "source_url": "https://www.merckvetmanual.com/cat-owners/digestive-disorders-of-cats/disorders-of-the-stomach-and-intestines-in-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_broken_nail_01",
+    "title": "Broken, Split or Torn Claw",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "A snagged claw that bled briefly and stopped usually hurts sharply tonight and risks infection if the raw quick stays exposed or licked. Once bleeding stops and your cat walks mostly okay, book a morning vet check.",
+    "safe_steps_tonight": [
+      "If slight oozing continues, wrap a towel calmly around your cat and hold firm gentle pressure with clean plain gauze for several minutes.",
+      "Keep your cat indoors off rough balcony floors or dirty litter dust where possible (paper-pellet or shredded-paper litter helps temporarily).",
+      "Do not cut deeper into the pink quick; leave loose split nail pieces dangling gently for the vet if bleeding restarted or your cat pulls away.",
+      "Call for a morning vet trim and wound check."
+    ],
+    "do_not_do": [
+      "Never dip the paw in Dettol, Savlon, turmeric, chilli, or superglue.",
+      "Never wrap tight tape or elastic bands around a toe.",
+      "Never give human painkillers."
+    ],
+    "red_flags_to_escalate": [
+      "Heavy steady bleeding that will not slow after 10 minutes of direct firm pressure",
+      "Whole paw swollen, cold, pale, bent oddly, or complete inability to walk",
+      "Pale gums, extreme crying, hiding, or feverish weakness"
+    ],
+    "keywords": [
+      "broken nail",
+      "torn claw",
+      "bleeding claw",
+      "snagged nail",
+      "dewclaw",
+      "toe bleed"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/special-pet-topics/emergencies/what-to-do-in-a-dog-or-cat-emergency",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_incision_redness_01",
+    "title": "Red, Swollen or Licked Spay/Neuter Stitches",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Mild pink edges right after surgery can be normal, whereas growing redness, mild swelling, bruising, or extra licking needs a morning recheck with the operating clinic. Completely open incisions or bulging tissue require immediate emergency care.",
+    "safe_steps_tonight": [
+      "Put the recovery collar (E-collar) back on immediately and tighten just enough that your cat cannot reach the belly.",
+      "Take a clear flash-free photo tonight to track any overnight change in redness or swelling.",
+      "Confine your cat to a calm room with zero jumping on cupboards, sofas, or beds.",
+      "Send the photo to your vet first thing in the morning."
+    ],
+    "do_not_do": [
+      "Never apply Betadine, Dettol, Savlon, turmeric, coconut oil, or human creams to stitches.",
+      "Never remove the cone just because your cat pouts tonight.",
+      "Never give extra doses of human or pet painkillers."
+    ],
+    "red_flags_to_escalate": [
+      "Stitches torn open, gaping wound, or tissue poking out",
+      "Active bleeding, steady pus/foul fluid, or large hot swelling",
+      "Lethargy, pale gums, repeated vomiting, or refusal to eat"
+    ],
+    "keywords": [
+      "spay stitches",
+      "neuter wound",
+      "incision red",
+      "licked stitches",
+      "surgery wound",
+      "post op"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_senior_night_yowl_01",
+    "title": "Senior Cat Crying or Yowling at Night",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Older cats crying, pacing, or staring at walls after dark can be showing vision loss, high blood pressure, thyroid overactivity, pain, kidney discomfort, or aging brain changes. If breathing, balance, and peeing look normal, schedule a morning senior checkup.",
+    "safe_steps_tonight": [
+      "Switch on a soft plug-in nightlight and place water, food, and a low-sided litter box within easy reach.",
+      "Confirm normal urination clumps and check whether pupils look evenly sized and responsive to room light.",
+      "Keep voice calm and record a short video of the crying/pacing for your vet tomorrow.",
+      "Book a morning senior exam (mention thirst, weight, litter habits, and sleep shifts)."
+    ],
+    "do_not_do": [
+      "Never scold, lock in a dark bathroom, or splash water on a confused senior cat.",
+      "Never give human sleeping pills, melatonin, or calming drops.",
+      "Never dismiss sudden nighttime howling as just stubbornness."
+    ],
+    "red_flags_to_escalate": [
+      "Sudden dragging of back legs, cold back paws, or screaming in pain (ER emergency)",
+      "Sudden blindness, bumping into walls, spinning, head tilt, or seizures",
+      "Straining with no urine, open-mouth breathing, or collapse"
+    ],
+    "keywords": [
+      "senior cat",
+      "old cat crying",
+      "yowling night",
+      "howling",
+      "pacing",
+      "dementia",
+      "confused cat"
+    ],
+    "source_org": "International Cat Care",
+    "source_url": "https://icatcare.org/cat-advice",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_kitten_soft_stool_01",
+    "title": "Weaned Kitten Soft Stool (Bright & Eating)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Digestive infections (viruses, bacteria such as Campylobacter, protozoa, and worms) hit cats under 6 months hardest, so soft poop in a weaned kitten should not drag on. Only if the kitten is bright, playful, eating, and drinking tonight can it wait for a morning vet check.",
+    "safe_steps_tonight": [
+      "Keep fresh clean water accessible at all times and offer familiar, plain kitten food—avoid new treats or milk.",
+      "Check gums briefly: they should feel moist and pink, not dry/tacky or pale.",
+      "Scoop soiled litter promptly and wash hands with soap and water after handling (some gut bacteria spread to humans).",
+      "Bring a fresh stool sample in a clean sealed container to the morning vet."
+    ],
+    "do_not_do": [
+      "Never give cow's milk, human anti-diarrhea meds, antibiotics, or human dewormers.",
+      "Never withhold food overnight from a young kitten.",
+      "Never wait past tomorrow if stool stays watery or energy dips."
+    ],
+    "red_flags_to_escalate": [
+      "Lethargy, sleeping hard, wobbling, cold paws, or zero interest in food",
+      "Watery/bloody/foul-smelling diarrhea or repeated vomiting",
+      "Dry/pale gums, sunken eyes, or skin tenting (kittens dehydrate fast)",
+      "Swollen painful belly or unweaned/very tiny kitten under ~4 weeks"
+    ],
+    "keywords": [
+      "kitten poop",
+      "kitten diarrhea",
+      "soft stool kitten",
+      "loose motion",
+      "weaned kitten",
+      "runny poop"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/cat-owners/digestive-disorders-of-cats/disorders-caused-by-bacteria-of-the-digestive-system-in-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_post_vaccine_sore_01",
+    "title": "Mild Soreness or Sleepiness After Vaccination",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "After a routine vaccine, temporary tiredness, reduced appetite, or tenderness where the shot went in can happen for a day or two. Call the vaccinating clinic in the morning if soreness or sluggishness lingers or worsens.",
+    "safe_steps_tonight": [
+      "Let your cat rest in a quiet, warm corner with fresh water and favorite wet food nearby.",
+      "Leave the injection site untouched tonight—avoid squeezing or massaging it.",
+      "Keep notes on time of vaccine, brand/type from the booklet, and whether appetite returns by morning.",
+      "Check back with your clinic tomorrow if lethargy lasts past 24 hours."
+    ],
+    "do_not_do": [
+      "Never give paracetamol, ibuprofen, or leftover painkillers for vaccine fever/soreness.",
+      "Never apply ice packs or Dettol/balms to the spot.",
+      "Never ignore facial swelling or sudden breathing changes (those are ER_NOW, not morning vet)."
+    ],
+    "red_flags_to_escalate": [
+      "Swelling of face, lips, eyelids, muzzle, or itchy hives",
+      "Repeated vomiting, watery diarrhea, collapse, or pale gums",
+      "Open-mouth, fast, or noisy breathing",
+      "Progressive leg weakness starting days to 2 weeks post-shot"
+    ],
+    "keywords": [
+      "after vaccine",
+      "vaccine sore",
+      "sleepy after shot",
+      "tricat",
+      "rabies vaccine",
+      "injection lump"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/cat-owners/brain-spinal-cord-and-nerve-disorders-of-cats/disorders-of-the-peripheral-nerves-in-cats",
+    "last_verified_date": "2026-12-30"
+  },
+  {
+    "card_id": "cat_occasional_dry_cough_01",
+    "title": "Occasional Dry Cough or Mild Wheeze (Normal Breathing Between)",
+    "category": "morning_vet",
+    "urgency_ceiling": "Morning Vet",
+    "summary": "Repeated occasional dry coughing (often crouched low with neck stretched, sometimes mistaken for a hairball) can relate to airway irritation, smoke/incense dust, asthma, or infection. Only if breathing returns completely smooth and normal afterward can it wait for morning.",
+    "safe_steps_tonight": [
+      "Turn off agarbatti (incense), dhoop, room fresheners, plug-in oils, and mosquito coils; open windows safely behind netting.",
+      "Record a quick phone video of the next cough—cats rarely cough on command at the clinic.",
+      "Count resting breaths while asleep to verify calm, smooth chest movement.",
+      "Book a morning vet exam to listen to lungs and heart."
+    ],
+    "do_not_do": [
+      "Never give human cough syrups, honey-ginger home mixes, or steam with eucalyptus/Vicks oils.",
+      "Never brush off repeated nightly coughing as just hairballs.",
+      "Never delay if breathing looks labored between coughs."
+    ],
+    "red_flags_to_escalate": [
+      "Open-mouth breathing, panting at rest, or neck stretched struggling for air",
+      "Bluish, grey, or pale gums or sitting crouched refusing to lie down",
+      "Rapid chest heave between coughing fits or fainting/collapse",
+      "Sudden cough right after smoke/fumes or suspected choking"
+    ],
+    "keywords": [
+      "dry cough",
+      "cat coughing",
+      "wheeze",
+      "asthma",
+      "fake hairball",
+      "agarbatti cough",
+      "neck stretch"
+    ],
+    "source_org": "MSD Veterinary Manual",
+    "source_url": "https://www.msdvetmanual.com/cat-owners/lung-and-airway-disorders-of-cats/feline-respiratory-disease-complex-feline-viral-rhinotracheitis-feline-calicivirus",
+    "last_verified_date": "2026-12-30"
   }
 ]
