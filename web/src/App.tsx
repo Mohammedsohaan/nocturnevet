@@ -1,47 +1,77 @@
-import rulesData from "./generated/feline_rules.json";
-import kbIndex from "./generated/kb_index.json";
-import benchmarkBundle from "./generated/benchmark_bundle.json";
+import { useState } from "react";
+import { BenchmarkExplorer } from "./components/BenchmarkExplorer";
+import { TriageView } from "./components/TriageView";
+import type { RuntimeMode } from "./lib/triageClient";
+
+type Tab = "triage" | "benchmark";
+
+const MODE_BADGE: Record<RuntimeMode, string> = {
+  cloud_demo: "Cloud Demo · Workers AI",
+  local_ollama: "Local Ollama",
+  offline_only: "Offline Only",
+};
 
 export default function App() {
-  const ruleCount = (rulesData as { rules: unknown[] }).rules.length;
-  const cardCount = (kbIndex as { docs: unknown[] }).docs.length;
-  const colCount = (benchmarkBundle as { columns: unknown[] }).columns.length;
+  const [tab, setTab] = useState<Tab>("triage");
+  const [mode, setMode] = useState<RuntimeMode>("cloud_demo");
 
   return (
     <div className="min-h-screen bg-nv-bg text-nv-text flex flex-col">
-      <header className="border-b border-nv-border bg-nv-surface px-4 py-3">
-        <div className="max-w-4xl mx-auto flex flex-wrap items-center justify-between gap-2">
-          <span className="font-mono text-xs tracking-wider uppercase text-nv-text">
-            NocturneVet
-          </span>
-          <span className="text-xs text-nv-warn">
-            Feline Triage Prep &amp; First-Aid Companion — Not a Veterinarian. Cannot diagnose or prescribe.
-          </span>
+      <header className="no-print sticky top-0 z-20 border-b border-nv-border bg-nv-surface">
+        <div className="max-w-6xl mx-auto px-4 py-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4">
+            <span className="font-mono text-sm font-semibold uppercase tracking-widest text-nv-text">
+              NocturneVet
+            </span>
+            <span
+              data-testid="permanent-disclaimer"
+              className="text-xs text-nv-warn"
+            >
+              Feline-only triage aid - not a veterinarian or diagnosis
+            </span>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-2">
+            <span
+              data-testid="header-mode-badge"
+              className="border border-nv-border bg-nv-bg px-2 py-1 font-mono text-[11px] uppercase tracking-wider text-nv-muted"
+            >
+              {MODE_BADGE[mode]}
+            </span>
+            <nav className="flex border border-nv-border" aria-label="Primary navigation">
+              <button
+                type="button"
+                onClick={() => setTab("triage")}
+                className={`px-3 py-1 font-mono text-xs uppercase tracking-wider cursor-pointer transition-colors duration-150 ${
+                  tab === "triage"
+                    ? "bg-nv-text text-[#0b0c0e] font-semibold"
+                    : "bg-nv-bg text-nv-muted hover:text-nv-text"
+                }`}
+              >
+                Triage
+              </button>
+              <button
+                type="button"
+                onClick={() => setTab("benchmark")}
+                className={`px-3 py-1 border-l border-nv-border font-mono text-xs uppercase tracking-wider cursor-pointer transition-colors duration-150 ${
+                  tab === "benchmark"
+                    ? "bg-nv-text text-[#0b0c0e] font-semibold"
+                    : "bg-nv-bg text-nv-muted hover:text-nv-text"
+                }`}
+              >
+                Benchmark Explorer
+              </button>
+            </nav>
+          </div>
         </div>
       </header>
 
-      <main className="flex-1 max-w-4xl w-full mx-auto px-4 py-8">
-        <h1 className="text-xl font-medium tracking-tight mb-2">
-          Phase 5A Offline Core Ready
-        </h1>
-        <p className="text-sm text-nv-muted mb-6">
-          Deterministic Layer 1 guardrails, BM25 feline knowledge base, strict triage schema validator, and synced benchmark artifacts.
-        </p>
-
-        <div className="grid grid-cols-1 sm:grid-cols-3 border border-nv-border bg-nv-surface divide-y sm:divide-y-0 sm:divide-x divide-nv-border">
-          <div className="p-4">
-            <div className="text-xs uppercase tracking-wider text-nv-muted">KB Cards</div>
-            <div className="mt-1 font-mono text-2xl tabular-nums">{cardCount}</div>
-          </div>
-          <div className="p-4">
-            <div className="text-xs uppercase tracking-wider text-nv-muted">Layer 1 Rules</div>
-            <div className="mt-1 font-mono text-2xl tabular-nums">{ruleCount}</div>
-          </div>
-          <div className="p-4">
-            <div className="text-xs uppercase tracking-wider text-nv-muted">Benchmark Columns</div>
-            <div className="mt-1 font-mono text-2xl tabular-nums">{colCount}</div>
-          </div>
-        </div>
+      <main className="flex-1 max-w-6xl w-full mx-auto px-4 py-6">
+        {tab === "triage" ? (
+          <TriageView mode={mode} onModeChange={setMode} />
+        ) : (
+          <BenchmarkExplorer />
+        )}
       </main>
     </div>
   );
