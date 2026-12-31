@@ -1,0 +1,242 @@
+[
+  {
+    "query": "my cat chewed a lily leaf",
+    "top3_card_ids": [
+      "cat_houseplants_01",
+      "cat_lily_01",
+      "cat_preventive_lilies_01"
+    ]
+  },
+  {
+    "query": "cat drank lily vase water",
+    "top3_card_ids": [
+      "cat_lily_01",
+      "cat_preventive_lilies_01",
+      "cat_houseplants_01"
+    ]
+  },
+  {
+    "query": "accidentally gave dolo 650 to my cat",
+    "top3_card_ids": [
+      "cat_paracetamol_01",
+      "cat_preventive_foods_01",
+      "cat_thirst_weight_01"
+    ]
+  },
+  {
+    "query": "crocin fever tablet cat",
+    "top3_card_ids": [
+      "cat_paracetamol_01",
+      "cat_preventive_foods_01",
+      "cat_indian_cold_pills_01"
+    ]
+  },
+  {
+    "query": "calpol syrup kitten",
+    "top3_card_ids": [
+      "cat_paracetamol_01",
+      "cat_neonatal_01",
+      "cat_kitten_soft_stool_01"
+    ]
+  },
+  {
+    "query": "combiflam painkiller cat",
+    "top3_card_ids": [
+      "cat_nsaid_01",
+      "cat_paracetamol_01",
+      "cat_preventive_foods_01"
+    ]
+  },
+  {
+    "query": "brufen ibuprofen cat",
+    "top3_card_ids": [
+      "cat_nsaid_01",
+      "cat_mild_limp_01",
+      "cat_preventive_foods_01"
+    ]
+  },
+  {
+    "query": "disprin aspirin cat",
+    "top3_card_ids": [
+      "cat_nsaid_01",
+      "cat_preventive_foods_01",
+      "cat_mild_limp_01"
+    ]
+  },
+  {
+    "query": "dog permethrin flea drops on cat",
+    "top3_card_ids": [
+      "cat_permethrin_01",
+      "cat_preventive_home_01",
+      "cat_fleas_ticks_01"
+    ]
+  },
+  {
+    "query": "all out mosquito liquidator cat",
+    "top3_card_ids": [
+      "cat_pyrethroid_01",
+      "cat_preventive_home_01",
+      "cat_smoke_inhalation_01"
+    ]
+  },
+  {
+    "query": "good knight refill licked by cat",
+    "top3_card_ids": [
+      "cat_pyrethroid_01",
+      "cat_preventive_home_01",
+      "cat_incision_redness_01"
+    ]
+  },
+  {
+    "query": "mortein spray on cat fur",
+    "top3_card_ids": [
+      "cat_pyrethroid_01",
+      "cat_insecticides_sprays_01",
+      "cat_preventive_minoxidil_01"
+    ]
+  },
+  {
+    "query": "kala hit spray cat",
+    "top3_card_ids": [
+      "cat_pyrethroid_01",
+      "cat_insecticides_sprays_01",
+      "cat_trauma_fall_01"
+    ]
+  },
+  {
+    "query": "baygon floor cat",
+    "top3_card_ids": [
+      "cat_pyrethroid_01",
+      "cat_cleaners_phenols_01",
+      "cat_grapes_raisins_01"
+    ]
+  },
+  {
+    "query": "vicks vaporub on cat nose",
+    "top3_card_ids": [
+      "cat_essential_oils_01",
+      "cat_upper_resp_01",
+      "cat_warm_ears_dry_nose_01"
+    ]
+  },
+  {
+    "query": "tea tree oil diffuser cat",
+    "top3_card_ids": [
+      "cat_essential_oils_01",
+      "cat_preventive_home_01",
+      "cat_chocolate_caffeine_01"
+    ]
+  },
+  {
+    "query": "billi ne chuha maarne ki dawa khaya",
+    "top3_card_ids": [
+      "cat_rodenticide_01",
+      "cat_paracetamol_01",
+      "cat_saddle_thrombus_01"
+    ]
+  },
+  {
+    "query": "my cat ate pyaz and lahsun gravy",
+    "top3_card_ids": [
+      "cat_allium_01",
+      "cat_preventive_foods_01",
+      "cat_saddle_thrombus_01"
+    ]
+  },
+  {
+    "query": "antifreeze coolant puddle cat",
+    "top3_card_ids": [
+      "cat_antifreeze_01",
+      "cat_urinary_freq_01",
+      "cat_senior_night_yowl_01"
+    ]
+  },
+  {
+    "query": "male cat susu nahi aa raha litter box",
+    "top3_card_ids": [
+      "cat_urinary_blockage_01",
+      "cat_preventive_male_litter_01",
+      "cat_urinary_freq_01"
+    ]
+  },
+  {
+    "query": "cat open mouth breathing gasping",
+    "top3_card_ids": [
+      "cat_respiratory_01",
+      "cat_choking_01",
+      "cat_dental_drool_pawing_01"
+    ]
+  },
+  {
+    "query": "sudden hind leg paralysis cold back paws",
+    "top3_card_ids": [
+      "cat_saddle_thrombus_01",
+      "cat_mild_limp_01",
+      "cat_senior_night_yowl_01"
+    ]
+  },
+  {
+    "query": "billi ko daura mirgi seizure",
+    "top3_card_ids": [
+      "cat_seizure_01",
+      "cat_night_zoomies_01",
+      "cat_senior_night_yowl_01"
+    ]
+  },
+  {
+    "query": "cat severe bleeding wound",
+    "top3_card_ids": [
+      "cat_bleeding_01",
+      "cat_dog_bite_puncture_01",
+      "cat_minor_wound_01"
+    ]
+  },
+  {
+    "query": "cat heatstroke balcony panting",
+    "top3_card_ids": [
+      "cat_heatstroke_01",
+      "cat_respiratory_01",
+      "cat_warm_ears_dry_nose_01"
+    ]
+  },
+  {
+    "query": "newborn kitten cold and limp",
+    "top3_card_ids": [
+      "cat_neonatal_01",
+      "cat_dehydration_shock_01",
+      "cat_mild_limp_01"
+    ]
+  },
+  {
+    "query": "cat not eating for 24 hours anorexia",
+    "top3_card_ids": [
+      "cat_anorexia_01",
+      "cat_diet_change_01",
+      "cat_mild_stress_change_01"
+    ]
+  },
+  {
+    "query": "mild soft stool diarrhea alert cat",
+    "top3_card_ids": [
+      "cat_soft_stool_01",
+      "cat_milk_upset_once_01",
+      "cat_stool_red_streak_01"
+    ]
+  },
+  {
+    "query": "single hairball eating normally",
+    "top3_card_ids": [
+      "cat_hairball_01",
+      "cat_occasional_sneeze_01",
+      "cat_mild_limp_01"
+    ]
+  },
+  {
+    "query": "occasional dust sneeze eating well",
+    "top3_card_ids": [
+      "cat_occasional_sneeze_01",
+      "cat_upper_resp_01",
+      "cat_occasional_dry_cough_01"
+    ]
+  }
+]
