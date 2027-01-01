@@ -1,11 +1,24 @@
-const CACHE_NAME = "nocturnevet-static-v1";
-const STATIC_ASSETS = ["/", "/index.html", "/manifest.webmanifest", "/icon.svg"];
+const CACHE_NAME = "nocturnevet-static-v2";
+const PRECACHE_ASSETS = ["/", "/index.html", "/manifest.webmanifest", "/icon.svg"];
+
+function isLocalhost(hostname) {
+  return (
+    hostname === "localhost" ||
+    hostname === "127.0.0.1" ||
+    hostname === "[::1]" ||
+    hostname.endsWith(".local")
+  );
+}
 
 self.addEventListener("install", (event) => {
+  if (isLocalhost(self.location.hostname)) {
+    self.skipWaiting();
+    return;
+  }
   event.waitUntil(
     caches
       .open(CACHE_NAME)
-      .then((cache) => cache.addAll(STATIC_ASSETS))
+      .then((cache) => cache.addAll(PRECACHE_ASSETS))
       .then(() => self.skipWaiting())
   );
 });
@@ -16,7 +29,9 @@ self.addEventListener("activate", (event) => {
       .keys()
       .then((keys) =>
         Promise.all(
-          keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k))
+          keys
+            .filter((k) => isLocalhost(self.location.hostname) || k !== CACHE_NAME)
+            .map((k) => caches.delete(k))
         )
       )
       .then(() => self.clients.claim())
@@ -29,21 +44,42 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML navigations
-  if (request.mode === "navigate" || request.headers.get("accept")?.includes("text/html")) {
+  // Never serve stale bundles on localhost / 127.0.0.1.
+  if (isLocalhost(url.hostname)) return;
+
+  // Never intercept API calls.
+  if (url.pathname.startsWith("/api/")) return;
+
+  const isDocOrCode =
+    request.mode === "navigate" ||
+    request.headers.get("accept")?.includes("text/html") ||
+    url.pathname.endsWith(".html") ||
+    url.pathname.endsWith(".js") ||
+    url.pathname.endsWith(".mjs") ||
+    url.pathname.endsWith(".css") ||
+    url.pathname.endsWith(".webmanifest");
+
+  // Network-first for HTML/CSS/JS so deploys take effect immediately.
+  if (isDocOrCode) {
     event.respondWith(
       fetch(request)
         .then((res) => {
-          const clone = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          if (res.ok) {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(request, clone));
+          }
           return res;
         })
-        .catch(() => caches.match(request).then((c) => c || caches.match("/index.html")))
+        .catch(() =>
+          caches
+            .match(request)
+            .then((cached) => cached || (request.mode === "navigate" ? caches.match("/index.html") : undefined))
+        )
     );
     return;
   }
 
-  // Cache-first for static assets and JSON
+  // Cache-first for offline JSON KB/rules and static icons.
   event.respondWith(
     caches.match(request).then((cached) => {
       if (cached) return cached;

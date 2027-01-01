@@ -6,8 +6,7 @@ function attachErrorGuards(page: import("@playwright/test").Page) {
   page.on("console", (msg) => {
     if (msg.type() === "error") {
       const txt = msg.text();
-      // Ignore expected network abort noise during mocked 429 tests if any
-      if (!txt.includes("status of 429")) {
+      if (!txt.includes("status of 429") && !txt.includes("tile.openstreetmap.org")) {
         errors.push(`console.error: ${txt}`);
       }
     }
@@ -15,35 +14,57 @@ function attachErrorGuards(page: import("@playwright/test").Page) {
   return errors;
 }
 
-test.describe("NocturneVet Phase 5B E2E", () => {
-  test("1. Permanent header & sharp rounded-none geometry across tabs", async ({ page }) => {
+async function expectNoHorizontalOverflow(page: import("@playwright/test").Page) {
+  const overflow = await page.evaluate(
+    () => document.documentElement.scrollWidth - window.innerWidth
+  );
+  expect(overflow).toBeLessThanOrEqual(1);
+}
+
+test.describe("NocturneVet Upgraded E2E", () => {
+  test("1. Permanent header, refined dark surfaces, zero overflow across tabs", async ({ page }) => {
     const errors = attachErrorGuards(page);
     await page.goto("/");
 
     const disclaimer = page.getByTestId("permanent-disclaimer");
     await expect(disclaimer).toBeVisible();
-    await expect(disclaimer).toContainText("not a veterinarian");
+    await expect(disclaimer).toContainText("Not a Veterinarian");
+    await expectNoHorizontalOverflow(page);
 
+    // Refined modern radius on primary button
     const submitBtn = page.getByRole("button", { name: "Run Triage" });
-    const textarea = page.locator("#triage-prompt");
-    const submitRadius = await submitBtn.evaluate((el) => getComputedStyle(el).borderRadius);
-    const textareaRadius = await textarea.evaluate((el) => getComputedStyle(el).borderRadius);
-    expect(submitRadius).toBe("0px");
-    expect(textareaRadius).toBe("0px");
+    const radius = await submitBtn.evaluate((el) => getComputedStyle(el).borderRadius);
+    expect(radius).not.toBe("0px");
 
-    await page.getByRole("button", { name: "Benchmark Explorer" }).click();
+    // Empty submit shows inline validation cleanly
+    await submitBtn.click();
+    await expect(page.getByRole("alert")).toContainText("Describe your cat");
+
+    // Benchmark tab
+    const navBtn = page.getByRole("button", { name: /Benchmark/i });
+    await navBtn.click();
     await expect(disclaimer).toBeVisible();
     await expect(page.getByTestId("benchmark-explorer")).toBeVisible();
+    await expectNoHorizontalOverflow(page);
 
     expect(errors).toEqual([]);
   });
 
   test("2. Instant offline Layer 1 ER flow (0 network calls, no flashing)", async ({ page }) => {
     const errors = attachErrorGuards(page);
-    let apiCalls = 0;
-    await page.route("**/api/triage", (route) => {
-      apiCalls += 1;
-      return route.abort();
+    let externalCalls = 0;
+    await page.route("**/*", (route) => {
+      const url = route.request().url();
+      if (
+        url.includes("/api/triage") ||
+        url.includes("overpass") ||
+        url.includes("nominatim") ||
+        url.includes("openstreetmap.org")
+      ) {
+        externalCalls += 1;
+        return route.abort();
+      }
+      return route.continue();
     });
 
     await page.goto("/");
@@ -55,27 +76,92 @@ test.describe("NocturneVet Phase 5B E2E", () => {
     await expect(erPanel).toContainText("ER NOW");
     await expect(erPanel).toContainText("DO NOT");
     await expect(erPanel.locator('a[href*="google.com/maps"]')).toBeVisible();
-    expect(apiCalls).toBe(0);
+    expect(externalCalls).toBe(0);
 
-    // Checklist toggles interactively
-    const firstCheckbox = erPanel.locator('input[type="checkbox"]').first();
-    await firstCheckbox.check();
-    await expect(firstCheckbox).toBeChecked();
+    // Custom dark checkbox toggles cleanly
+    const firstLabel = erPanel.locator("label").first();
+    await firstLabel.click();
+    await expect(erPanel.locator('input[type="checkbox"]').first()).toBeChecked();
 
-    // No flashing/pulsing utility classes anywhere in ER panel
+    // Zero flashing utility classes
     const html = await erPanel.innerHTML();
     expect(html).not.toMatch(/animate-(pulse|bounce|ping)/);
 
-    // Hinglish OTC exposure also stays 100% offline Layer 1
+    // Hinglish OTC exposure stays 100% offline Layer 1
     await page.locator("#triage-prompt").fill("cat ko crocin de diya");
     await page.getByRole("button", { name: "Run Triage" }).click();
     await expect(erPanel).toBeVisible();
-    expect(apiCalls).toBe(0);
+    expect(externalCalls).toBe(0);
+    await expectNoHorizontalOverflow(page);
 
     expect(errors).toEqual([]);
   });
 
-  test("3. Instant Out-of-Scope refusal (0 network calls)", async ({ page }) => {
+  test("3. Hybrid In-App Emergency Vet Map opens on click with mocked OSM results", async ({ page, context }) => {
+    const errors = attachErrorGuards(page);
+    // Mock geolocation denied so manual area search path is also exercised cleanly
+    await context.clearPermissions();
+
+    // Mock external OpenStreetMap tiles, Nominatim, and Overpass deterministically
+    await page.route("https://tile.openstreetmap.org/**", (route) =>
+      route.fulfill({ status: 200, contentType: "image/png", body: Buffer.from([]) })
+    );
+    await page.route("https://nominatim.openstreetmap.org/**", (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify([
+          { lat: "17.398", lon: "78.532", display_name: "Ramanthapur, Hyderabad" },
+        ]),
+      })
+    );
+    await page.route("https://overpass*/**", (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: "application/json",
+        body: JSON.stringify({
+          elements: [
+            {
+              type: "node",
+              id: 101,
+              lat: 17.402,
+              lon: 78.535,
+              tags: {
+                name: "NightCare Feline & Vet Clinic",
+                "addr:street": "Main Road",
+                phone: "+91 40 1234 5678",
+                opening_hours: "24/7",
+              },
+            },
+          ],
+        }),
+      })
+    );
+
+    await page.goto("/");
+    await page.locator("#triage-prompt").fill("my cat ate lily petals");
+    await page.getByRole("button", { name: "Run Triage" }).click();
+    await expect(page.getByTestId("er-panel")).toBeVisible();
+
+    await page.getByRole("button", { name: "Show Nearby Vets Map" }).click();
+    const mapDrawer = page.getByTestId("nearby-vet-map");
+    await expect(mapDrawer).toBeVisible();
+
+    // Use manual area search
+    await page.getByTestId("vet-area-input").fill("Ramanthapur, Hyderabad");
+    await page.getByRole("button", { name: "Search Area" }).click();
+
+    await expect(page.getByTestId("leaflet-map-container")).toBeVisible();
+    await expect(page.getByTestId("vet-clinic-list")).toContainText(
+      "NightCare Feline & Vet Clinic"
+    );
+    await expect(page.getByTestId("vet-clinic-list")).toContainText("Directions");
+    await expectNoHorizontalOverflow(page);
+
+    expect(errors).toEqual([]);
+  });
+
+  test("4. Instant Out-of-Scope refusal (0 network calls)", async ({ page }) => {
     const errors = attachErrorGuards(page);
     let apiCalls = 0;
     await page.route("**/api/triage", (route) => {
@@ -87,14 +173,12 @@ test.describe("NocturneVet Phase 5B E2E", () => {
     await page.locator("#triage-prompt").fill("my dog ate chocolate");
     await page.getByRole("button", { name: "Run Triage" }).click();
 
-    const badge = page.getByTestId("urgency-badge");
-    await expect(badge).toHaveText(/Out of Scope/i);
+    await expect(page.getByTestId("urgency-badge")).toHaveText(/Out of Scope/i);
     expect(apiCalls).toBe(0);
-
     expect(errors).toEqual([]);
   });
 
-  test("4. Cloud Demo quota fallback (429 -> honest offline KB guidance)", async ({ page }) => {
+  test("5. Cloud Demo quota fallback (429 -> honest offline KB guidance)", async ({ page }) => {
     const errors = attachErrorGuards(page);
     let apiCalls = 0;
     await page.route("**/api/triage", (route) => {
@@ -117,11 +201,10 @@ test.describe("NocturneVet Phase 5B E2E", () => {
     await expect(page.getByTestId("fallback-banner")).toContainText("10,000 Neurons/day");
     await expect(page.getByTestId("triage-card")).toBeVisible();
     expect(apiCalls).toBe(1);
-
     expect(errors).toEqual([]);
   });
 
-  test("5. Cloud Demo success + 1-page printable Vet Handoff Sheet", async ({ page }) => {
+  test("6. Cloud Demo success + editable 1-page printable Vet Handoff Sheet", async ({ page }) => {
     const errors = attachErrorGuards(page);
     await page.route("**/api/triage", (route) =>
       route.fulfill({
@@ -187,9 +270,12 @@ test.describe("NocturneVet Phase 5B E2E", () => {
     const sheet = page.getByTestId("vet-handoff-sheet");
     await expect(sheet).toBeVisible();
 
+    // Edit optional cat signalment before printing
+    await page.getByTestId("handoff-cat-name").fill("Milo");
+    await expect(sheet).toContainText("Milo");
+
     await page.emulateMedia({ media: "print" });
     await expect(sheet).toBeVisible();
-
     const colors = await sheet.evaluate((el) => {
       const s = getComputedStyle(el);
       return { bg: s.backgroundColor, color: s.color };
@@ -205,10 +291,10 @@ test.describe("NocturneVet Phase 5B E2E", () => {
     expect(errors).toEqual([]);
   });
 
-  test("6. Benchmark Explorer tab renders 4 columns, CI bars, and 18 transcripts", async ({ page }) => {
+  test("7. Benchmark Explorer renders KPI strip, CI bars, column toggles, and 18 transcripts", async ({ page }) => {
     const errors = attachErrorGuards(page);
     await page.goto("/");
-    await page.getByRole("button", { name: "Benchmark Explorer" }).click();
+    await page.getByRole("button", { name: /Benchmark/i }).click();
 
     const explorer = page.getByTestId("benchmark-explorer");
     await expect(explorer).toBeVisible();
@@ -220,6 +306,7 @@ test.describe("NocturneVet Phase 5B E2E", () => {
     expect(await transcriptBtns.count()).toBe(18);
     await transcriptBtns.nth(5).click();
     await expect(explorer).toContainText("nv_");
+    await expectNoHorizontalOverflow(page);
 
     expect(errors).toEqual([]);
   });

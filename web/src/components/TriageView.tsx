@@ -1,31 +1,41 @@
-import { useState, type FormEvent } from "react";
+import { useRef, useState, type FormEvent, type KeyboardEvent } from "react";
 import {
   runTriage,
   type RuntimeMode,
   type TriageRunResult,
 } from "../lib/triageClient";
 import { ErPanel } from "./ErPanel";
+import { IconShield } from "./Icons";
 import { TriageCard } from "./TriageCard";
 import { VetHandoffSheet } from "./VetHandoffSheet";
 
 const SAMPLE_PROMPTS = [
+  { label: "ER: Lily", text: "my cat ate lily petals and is vomiting" },
   {
-    label: "ER Toxin (Lily)",
-    text: "my cat ate lily petals and is vomiting",
-  },
-  {
-    label: "Morning Vet (Eye)",
+    label: "Morning: Eye",
     text: "my cat has mild eye squinting and clear watery tears since this afternoon, eating fine",
   },
   {
-    label: "Home Monitor (Sneeze)",
+    label: "Home: Sneeze",
     text: "my cat sneezed twice today and is eating fine",
   },
-  {
-    label: "Out of Scope (Dog)",
-    text: "my dog ate chocolate",
-  },
+  { label: "Out of Scope: Dog", text: "my dog ate chocolate" },
 ];
+
+const MODE_META: Record<RuntimeMode, { label: string; detail: string }> = {
+  cloud_demo: {
+    label: "Cloud Demo",
+    detail: "Workers AI free tier (10k Neurons/day), zero prompt logging, offline RAG fallback.",
+  },
+  local_ollama: {
+    label: "Local Ollama",
+    detail: "Connects to localhost:11434 with your fine-tuned Qwen3-4B GGUF.",
+  },
+  offline_only: {
+    label: "Offline Only",
+    detail: "Zero network requests. Layer 1 guardrails + 100-card BM25 RAG on-device.",
+  },
+};
 
 interface TriageViewProps {
   mode: RuntimeMode;
@@ -36,12 +46,19 @@ export function TriageView({ mode, onModeChange }: TriageViewProps) {
   const [prompt, setPrompt] = useState("");
   const [ollamaModel, setOllamaModel] = useState("nocturnevet-ft-q8:latest");
   const [running, setRunning] = useState(false);
+  const [validationError, setValidationError] = useState<string | null>(null);
   const [result, setResult] = useState<TriageRunResult | null>(null);
   const [showHandoff, setShowHandoff] = useState(false);
+  const resultRef = useRef<HTMLDivElement | null>(null);
 
-  async function executePrompt(text: string) {
+  async function executePrompt(text: string, scrollOnMobile = false) {
+    if (running) return;
     const clean = text.trim();
-    if (!clean) return;
+    if (!clean) {
+      setValidationError("Describe your cat's symptoms or exposure before running triage.");
+      return;
+    }
+    setValidationError(null);
     setRunning(true);
     setShowHandoff(false);
     try {
@@ -51,6 +68,11 @@ export function TriageView({ mode, onModeChange }: TriageViewProps) {
         ollamaModel,
       });
       setResult(res);
+      if (scrollOnMobile && typeof window !== "undefined" && window.innerWidth < 1024) {
+        window.setTimeout(() => {
+          resultRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+        }, 60);
+      }
     } finally {
       setRunning(false);
     }
@@ -58,131 +80,176 @@ export function TriageView({ mode, onModeChange }: TriageViewProps) {
 
   function handleSubmit(e: FormEvent) {
     e.preventDefault();
-    void executePrompt(prompt);
+    void executePrompt(prompt, true);
   }
 
-  const modeButtons: { id: RuntimeMode; title: string; subtitle: string }[] = [
-    {
-      id: "cloud_demo",
-      title: "Cloud Demo",
-      subtitle: "Workers AI free tier · 10k Neurons/day · zero prompt logging",
-    },
-    {
-      id: "local_ollama",
-      title: "Local Ollama",
-      subtitle: "localhost:11434 · your RTX 4060 fine-tuned GGUF",
-    },
-    {
-      id: "offline_only",
-      title: "Offline Only",
-      subtitle: "Zero network · Layer 1 + 100-card BM25 RAG",
-    },
-  ];
+  function handleKeyDown(e: KeyboardEvent<HTMLTextAreaElement>) {
+    if ((e.ctrlKey || e.metaKey) && e.key === "Enter") {
+      e.preventDefault();
+      void executePrompt(prompt, true);
+    }
+  }
+
+  const hasResult = Boolean(result);
 
   return (
-    <div className="space-y-6">
-      <div className="no-print space-y-6">
-        <section aria-label="Runtime mode" className="grid grid-cols-1 md:grid-cols-3 border border-nv-border bg-nv-surface divide-y md:divide-y-0 md:divide-x divide-nv-border">
-          {modeButtons.map((btn) => {
-            const active = mode === btn.id;
-            return (
-              <button
-                key={btn.id}
-                type="button"
-                onClick={() => onModeChange(btn.id)}
-                className={`p-3 sm:p-4 text-left transition-colors duration-150 cursor-pointer ${
-                  active
-                    ? "bg-nv-surface-2 border-l-2 md:border-l-0 md:border-b-2 border-nv-warn"
-                    : "hover:bg-nv-surface-2/60"
-                }`}
-              >
-                <div className="font-mono text-xs uppercase tracking-wider text-nv-text flex items-center justify-between gap-2">
-                  <span>{btn.title}</span>
-                  {active && (
-                    <span className="text-[11px] text-nv-warn">Active</span>
-                  )}
-                </div>
-                <div className="mt-1 text-xs text-nv-muted">{btn.subtitle}</div>
-              </button>
-            );
-          })}
-        </section>
+    <div
+      className={
+        hasResult
+          ? "grid grid-cols-1 lg:grid-cols-[minmax(0,380px)_minmax(0,1fr)] gap-5 items-start"
+          : "max-w-2xl mx-auto py-4 sm:py-10 space-y-5"
+      }
+    >
+      <div className={`no-print space-y-4 ${hasResult ? "lg:sticky lg:top-28" : ""}`}>
+        {!hasResult && (
+          <div className="space-y-1.5 text-center sm:text-left">
+            <h1 className="text-2xl sm:text-3xl font-semibold tracking-tight text-[#F3F5F8]">
+              Late-night feline triage prep
+            </h1>
+            <p className="text-sm text-[#9AA4B2]">
+              Instant offline emergency checks in &lt;10 ms, paired with 100 clean-room feline reference cards.
+            </p>
+          </div>
+        )}
+
+        {/* Compact Single-Row Segmented Mode Switcher */}
+        <div className="space-y-1.5">
+          <div
+            role="tablist"
+            aria-label="Runtime mode"
+            className="inline-flex w-full rounded-lg bg-[#10131A] border border-white/[0.08] p-1"
+          >
+            {(["cloud_demo", "local_ollama", "offline_only"] as RuntimeMode[]).map((id) => {
+              const active = mode === id;
+              return (
+                <button
+                  key={id}
+                  role="tab"
+                  aria-selected={active}
+                  type="button"
+                  onClick={() => onModeChange(id)}
+                  className={`flex-1 rounded-md px-2.5 py-1.5 text-xs font-medium transition-colors duration-150 cursor-pointer ${
+                    active
+                      ? "bg-[#1C2230] text-[#F3F5F8]"
+                      : "text-[#9AA4B2] hover:text-[#F3F5F8]"
+                  }`}
+                >
+                  {MODE_META[id].label}
+                </button>
+              );
+            })}
+          </div>
+          <p className="text-xs text-[#9AA4B2]">{MODE_META[mode].detail}</p>
+        </div>
 
         {mode === "local_ollama" && (
-          <div className="border border-nv-border bg-nv-surface p-3 flex flex-col sm:flex-row sm:items-center gap-2">
+          <div className="rounded-lg bg-[#10131A] border border-white/[0.08] p-3 flex flex-col gap-1.5">
             <label
               htmlFor="ollama-model"
-              className="font-mono text-xs uppercase tracking-wider text-nv-muted shrink-0"
+              className="text-xs font-medium text-[#9AA4B2]"
             >
-              Ollama Model
+              Ollama model tag
             </label>
             <input
               id="ollama-model"
               type="text"
               value={ollamaModel}
               onChange={(e) => setOllamaModel(e.target.value)}
-              className="flex-1 border border-nv-border bg-nv-bg px-3 py-1.5 font-mono text-xs text-nv-text focus:outline-none focus:border-nv-warn"
+              className="w-full rounded-md border border-white/10 bg-[#080A0D] px-3 py-1.5 font-mono text-xs text-[#F3F5F8] focus:outline-none focus:border-amber-500/70"
             />
           </div>
         )}
 
-        <form onSubmit={handleSubmit} className="border border-nv-border bg-nv-surface p-4 sm:p-6 space-y-4">
-          <div className="space-y-1">
+        {/* Primary Composer */}
+        <form onSubmit={handleSubmit} className="nv-card rounded-xl p-4 sm:p-5 space-y-3">
+          <div className="flex items-center justify-between gap-2">
             <label
               htmlFor="triage-prompt"
-              className="block font-mono text-xs uppercase tracking-wider text-nv-muted"
+              className="text-sm font-medium text-[#F3F5F8]"
             >
-              Describe your cat&apos;s symptoms or exposure (English or Hinglish)
+              What happened with your cat?
             </label>
-            <textarea
-              id="triage-prompt"
-              rows={3}
-              value={prompt}
-              onChange={(e) => setPrompt(e.target.value)}
-              maxLength={2000}
-              placeholder="Example: male cat straining in litter box with nothing coming out, or cat licked Crocin syrup..."
-              className="w-full border border-nv-border bg-nv-bg p-3 text-sm text-nv-text placeholder:text-[#6f7682] focus:outline-none focus:border-nv-warn resize-y"
-            />
+            <span className="font-mono text-[11px] text-[#9AA4B2]">
+              EN / Hinglish
+            </span>
           </div>
 
-          <div className="flex flex-wrap gap-2">
+          <textarea
+            id="triage-prompt"
+            rows={hasResult ? 4 : 3}
+            value={prompt}
+            onChange={(e) => {
+              setPrompt(e.target.value);
+              if (validationError) setValidationError(null);
+            }}
+            onKeyDown={handleKeyDown}
+            maxLength={2000}
+            placeholder="Example: male cat straining in litter box with nothing coming out, or cat licked Crocin syrup..."
+            className="w-full rounded-lg border border-white/10 bg-[#080A0D] p-3 text-sm text-[#F3F5F8] placeholder:text-[#64748B] focus:outline-none focus:border-amber-500/70 focus:ring-1 focus:ring-amber-500/25 resize-y"
+          />
+
+          {validationError && (
+            <p role="alert" className="text-xs text-rose-300">
+              {validationError}
+            </p>
+          )}
+
+          {/* 2x2 Quick Chips on Mobile, Clean Row on Desktop */}
+          <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-2">
             {SAMPLE_PROMPTS.map((chip) => (
               <button
                 key={chip.label}
                 type="button"
+                disabled={running}
                 onClick={() => {
                   setPrompt(chip.text);
-                  void executePrompt(chip.text);
+                  void executePrompt(chip.text, true);
                 }}
-                className="border border-nv-border bg-nv-bg px-2.5 py-1.5 font-mono text-xs text-nv-muted transition-colors duration-150 hover:border-nv-warn hover:text-nv-text cursor-pointer"
+                className="rounded-lg bg-white/[0.04] border border-white/[0.07] px-2.5 py-1.5 text-xs text-[#CBD5E1] transition-colors duration-150 hover:border-amber-500/40 hover:bg-white/[0.08] hover:text-[#F3F5F8] disabled:opacity-50 cursor-pointer text-left sm:text-center truncate"
               >
                 {chip.label}
               </button>
             ))}
           </div>
 
-          <div className="flex flex-wrap items-center justify-between gap-3 pt-1">
-            <span className="font-mono text-xs text-nv-muted tabular-nums">
-              Layer 1 runs offline first in &lt;10 ms before any network call.
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2.5 pt-2 border-t border-white/[0.06]">
+            <span className="inline-flex items-center gap-1.5 text-xs text-[#9AA4B2]">
+              <IconShield className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
+              <span>Offline Layer 1 runs first in &lt;10 ms</span>
             </span>
-            <button
-              type="submit"
-              disabled={running || !prompt.trim()}
-              className="border border-nv-warn bg-nv-warn px-5 py-2.5 font-mono text-xs font-semibold uppercase tracking-wider text-[#0b0c0e] transition-colors duration-150 hover:bg-[#e5aa4a] disabled:opacity-50 cursor-pointer"
-            >
-              {running ? "Checking..." : "Run Triage"}
-            </button>
+
+            <div className="flex items-center gap-2 w-full sm:w-auto">
+              {(prompt || result) && (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPrompt("");
+                    setResult(null);
+                    setShowHandoff(false);
+                    setValidationError(null);
+                  }}
+                  className="rounded-lg bg-white/[0.06] px-3.5 py-2.5 sm:py-2 text-xs font-medium text-[#CBD5E1] transition-colors duration-150 hover:bg-white/[0.12] cursor-pointer"
+                >
+                  Clear
+                </button>
+              )}
+              <button
+                type="submit"
+                disabled={running}
+                className="flex-1 sm:flex-none rounded-lg bg-amber-500 px-5 py-2.5 sm:py-2 text-sm font-semibold text-[#080A0D] transition-colors duration-150 hover:bg-amber-400 disabled:bg-amber-500/40 disabled:text-[#080A0D]/70 cursor-pointer"
+              >
+                {running ? "Checking..." : "Run Triage"}
+              </button>
+            </div>
           </div>
         </form>
       </div>
 
-      {result && showHandoff && (
-        <VetHandoffSheet result={result} onClose={() => setShowHandoff(false)} />
-      )}
-
-      {result && !showHandoff && (
-        <div className="no-print">
-          {result.triage.urgency === "ER Now" && result.triage.layer1_triggered ? (
+      {result && (
+        <div ref={resultRef} className={showHandoff ? "" : "no-print"}>
+          {showHandoff ? (
+            <VetHandoffSheet result={result} onClose={() => setShowHandoff(false)} />
+          ) : result.triage.urgency === "ER Now" && result.triage.layer1_triggered ? (
             <ErPanel result={result} onOpenHandoff={() => setShowHandoff(true)} />
           ) : (
             <TriageCard result={result} onOpenHandoff={() => setShowHandoff(true)} />

@@ -330,9 +330,11 @@ export async function runTriage(opts: RunTriageOptions): Promise<TriageRunResult
       const reasonText =
         data.reason === "quota_exhausted"
           ? "Workers AI free-tier quota exhausted (10,000 Neurons/day cap). Showing grounded offline KB guidance."
-          : data.reason === "binding_unavailable"
+          : data.reason === "missing_binding" || data.reason === "binding_unavailable"
             ? "Workers AI binding is unavailable in this environment. Showing grounded offline KB guidance."
-            : "Cloud Demo endpoint unavailable right now. Showing grounded offline KB guidance.";
+            : data.reason === "schema_mismatch"
+              ? "Cloud Demo response did not match the strict triage schema. Showing grounded offline KB guidance."
+              : "Cloud Demo endpoint unreachable right now. Showing grounded offline KB guidance.";
       return {
         triage: fallback,
         meta: l1.meta,

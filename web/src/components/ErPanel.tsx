@@ -1,5 +1,7 @@
 import { useState } from "react";
 import { getCardMeta, type TriageRunResult } from "../lib/triageClient";
+import { IconAlert, IconExternal, IconMapPin, IconPrinter } from "./Icons";
+import { NearbyVetMap } from "./NearbyVetMap";
 
 const PACKAGING_ITEMS = [
   { id: "strip", label: "Medication strip/bottle or plant leaf/photo" },
@@ -18,6 +20,7 @@ interface ErPanelProps {
 
 export function ErPanel({ result, onOpenHandoff }: ErPanelProps) {
   const [checked, setChecked] = useState<Record<string, boolean>>({});
+  const [showMap, setShowMap] = useState(false);
   const { triage, meta } = result;
 
   function toggleItem(id: string) {
@@ -28,84 +31,111 @@ export function ErPanel({ result, onOpenHandoff }: ErPanelProps) {
     <section
       aria-label="Emergency triage alert"
       data-testid="er-panel"
-      className="border border-nv-er bg-nv-er-bg p-4 sm:p-6 space-y-6"
+      className="rounded-xl border border-rose-500/25 border-l-4 border-l-rose-500 bg-[#180E10] p-5 sm:p-6 space-y-5"
     >
-      <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between border-b border-nv-er/40 pb-4">
-        <div className="space-y-1">
-          <div className="font-mono text-xs uppercase tracking-widest text-nv-er">
-            Layer 1 Offline Guardrail · {meta.latency_ms.toFixed(2)} ms
-          </div>
-          <h2 className="text-xl font-semibold tracking-tight text-[#fff5f2]">
-            ER NOW: Immediate Vet Care
-          </h2>
-          <p className="text-sm text-[#f1d8d1]">{triage.trigger_reason}</p>
-        </div>
-
-        <div className="flex flex-wrap gap-2 shrink-0">
+      <div className="space-y-2 pb-4 border-b border-white/[0.08]">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="inline-flex items-center gap-1 rounded-md bg-rose-500/15 px-2 py-0.5 font-mono text-[11px] font-medium text-rose-300 tabular-nums">
+            <IconAlert className="h-3.5 w-3.5" />
+            Layer 1 · {meta.latency_ms.toFixed(2)} ms
+          </span>
           {meta.matched_rule_ids.map((rid) => (
             <span
               key={rid}
-              className="border border-nv-er/60 bg-nv-bg px-2 py-1 font-mono text-xs text-nv-er"
+              className="rounded-md bg-white/[0.06] px-2 py-0.5 font-mono text-[11px] text-[#CBD5E1]"
             >
               {rid}
             </span>
           ))}
         </div>
+        <h2 className="text-xl sm:text-2xl font-semibold tracking-tight text-[#FFF5F5]">
+          ER NOW: Immediate Vet Care
+        </h2>
+        <p className="text-sm text-rose-200/90">{triage.trigger_reason}</p>
       </div>
 
-      <p className="text-base font-medium leading-relaxed text-[#fff5f2]">
+      <p className="text-base font-medium leading-relaxed text-[#FFF5F5]">
         {triage.immediate_action}
       </p>
 
-      <div className="flex flex-col sm:flex-row gap-3">
+      {/* Primary Action Bar */}
+      <div className="flex flex-col sm:flex-row sm:flex-nowrap gap-2">
+        <button
+          type="button"
+          onClick={() => setShowMap((prev) => !prev)}
+          className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-rose-500 px-3.5 py-2 text-xs sm:text-[13px] font-semibold text-white whitespace-nowrap transition-colors duration-150 hover:bg-rose-400 cursor-pointer"
+        >
+          <IconMapPin className="h-3.5 w-3.5 shrink-0" />
+          <span>{showMap ? "Hide Nearby Vets Map" : "Show Nearby Vets Map"}</span>
+        </button>
+        <button
+          type="button"
+          onClick={onOpenHandoff}
+          className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-white/[0.08] px-3.5 py-2 text-xs sm:text-[13px] font-medium text-[#F3F5F8] whitespace-nowrap transition-colors duration-150 hover:bg-white/[0.14] cursor-pointer"
+        >
+          <IconPrinter className="h-3.5 w-3.5 shrink-0" />
+          <span>Print 1-Page Vet Handoff</span>
+        </button>
         <a
           href={MAPS_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-flex items-center justify-center border border-nv-er bg-nv-er px-4 py-3 text-sm font-semibold text-[#0b0c0e] transition-colors duration-150 hover:bg-[#ea7d65]"
+          className="inline-flex items-center justify-center gap-1.5 rounded-lg bg-white/[0.04] px-3.5 py-2 text-xs sm:text-[13px] font-medium text-[#CBD5E1] whitespace-nowrap transition-colors duration-150 hover:bg-white/[0.09] hover:text-[#F3F5F8]"
         >
-          Find Nearest 24h Emergency Vet
+          <span>Google Maps 24h</span>
+          <IconExternal className="h-3.5 w-3.5 shrink-0" />
         </a>
-        <button
-          type="button"
-          onClick={onOpenHandoff}
-          className="inline-flex items-center justify-center border border-nv-border bg-nv-surface px-4 py-3 text-sm font-medium text-nv-text transition-colors duration-150 hover:bg-nv-surface-2 cursor-pointer"
-        >
-          Print 1-Page Vet Handoff
-        </button>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-        <div className="border border-nv-warn/50 bg-nv-bg p-4 space-y-2">
-          <h3 className="font-mono text-xs uppercase tracking-wider text-nv-warn">
+      {/* Hybrid In-App Map Drawer (mounts strictly on user click = 0 automatic network calls) */}
+      {showMap && <NearbyVetMap />}
+
+      {/* Clean Tonal Clinical Sections (Zero Box-ception) */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-2 border-t border-white/[0.08]">
+        <div className="rounded-lg bg-amber-500/[0.07] p-4 space-y-2">
+          <h3 className="text-xs font-semibold uppercase tracking-wider text-amber-400">
             DO NOT
           </h3>
-          <ul className="space-y-2 text-sm text-nv-text list-disc pl-4">
+          <ul className="space-y-2 text-sm text-[#EDF0F4] list-disc pl-4">
             {triage.what_not_to_do.map((item, idx) => (
               <li key={idx}>{item}</li>
             ))}
           </ul>
         </div>
 
-        <div className="border border-nv-border bg-nv-bg p-4 space-y-3">
-          <h3 className="font-mono text-xs uppercase tracking-wider text-nv-muted">
-            Bring Strip / Bottle / Packaging
+        <div className="rounded-lg bg-white/[0.03] p-4 space-y-2.5">
+          <h3 className="text-xs font-semibold uppercase tracking-wider text-[#9AA4B2]">
+            Bring to Vet
           </h3>
-          <div className="space-y-2">
+          <div className="space-y-1.5">
             {PACKAGING_ITEMS.map((item) => {
               const isChecked = Boolean(checked[item.id]);
               return (
                 <label
                   key={item.id}
-                  className="flex items-start gap-3 text-sm text-nv-text cursor-pointer select-none"
+                  className={`flex items-center gap-3 rounded-md px-2.5 py-2 text-sm cursor-pointer select-none transition-colors duration-150 ${
+                    isChecked
+                      ? "bg-emerald-500/10 text-[#9AA4B2]"
+                      : "bg-white/[0.03] text-[#F3F5F8] hover:bg-white/[0.07]"
+                  }`}
                 >
                   <input
                     type="checkbox"
                     checked={isChecked}
                     onChange={() => toggleItem(item.id)}
-                    className="mt-0.5 h-4 w-4 accent-[#d99b38] shrink-0"
+                    className="sr-only"
                   />
-                  <span className={isChecked ? "line-through text-nv-muted" : ""}>
+                  <span
+                    aria-hidden="true"
+                    className={`inline-flex h-4 w-4 shrink-0 items-center justify-center rounded border text-[11px] font-bold transition-colors duration-150 ${
+                      isChecked
+                        ? "border-emerald-500 bg-emerald-500 text-[#080A0D]"
+                        : "border-white/30 bg-[#080A0D] text-transparent"
+                    }`}
+                  >
+                    ✓
+                  </span>
+                  <span className={isChecked ? "line-through" : ""}>
                     {item.label}
                   </span>
                 </label>
@@ -116,11 +146,11 @@ export function ErPanel({ result, onOpenHandoff }: ErPanelProps) {
       </div>
 
       {triage.safe_steps_tonight.length > 0 && (
-        <div className="border border-nv-border bg-nv-bg p-4 space-y-2">
-          <h3 className="font-mono text-xs uppercase tracking-wider text-nv-muted">
+        <div className="pt-3 border-t border-white/[0.06] space-y-2">
+          <h3 className="text-xs font-semibold uppercase tracking-wider text-[#9AA4B2]">
             Safe Steps En Route
           </h3>
-          <ul className="space-y-1 text-sm text-nv-text list-disc pl-4">
+          <ul className="space-y-1.5 text-sm text-[#E5E9F0] list-disc pl-4">
             {triage.safe_steps_tonight.map((step, idx) => (
               <li key={idx}>{step}</li>
             ))}
@@ -129,8 +159,8 @@ export function ErPanel({ result, onOpenHandoff }: ErPanelProps) {
       )}
 
       {triage.citations.length > 0 && (
-        <div className="pt-2 border-t border-nv-border/70 flex flex-wrap items-center gap-2 text-xs">
-          <span className="font-mono uppercase text-nv-muted">Sources:</span>
+        <div className="pt-3 border-t border-white/[0.06] flex flex-wrap items-center gap-2 text-xs">
+          <span className="text-[#9AA4B2] font-medium">Sources:</span>
           {triage.citations.map((cid) => {
             const card = getCardMeta(cid);
             return card ? (
@@ -139,14 +169,16 @@ export function ErPanel({ result, onOpenHandoff }: ErPanelProps) {
                 href={card.source_url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="border border-nv-border bg-nv-bg px-2 py-1 font-mono text-nv-text transition-colors duration-150 hover:border-nv-warn"
+                className="inline-flex items-center gap-1 rounded-md bg-white/[0.05] px-2.5 py-1 font-mono text-[11px] text-[#E5E9F0] transition-colors duration-150 hover:bg-white/[0.1]"
               >
-                {cid} ({card.source_org})
+                <span>{cid}</span>
+                <span className="font-sans text-[#9AA4B2]">({card.source_org})</span>
+                <IconExternal className="h-3 w-3 text-[#9AA4B2]" />
               </a>
             ) : (
               <span
                 key={cid}
-                className="border border-nv-border bg-nv-bg px-2 py-1 font-mono text-nv-muted"
+                className="rounded-md bg-white/[0.05] px-2.5 py-1 font-mono text-[11px] text-[#9AA4B2]"
               >
                 {cid}
               </span>
